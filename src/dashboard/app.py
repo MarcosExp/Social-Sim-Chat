@@ -152,8 +152,15 @@ with tab_alumno:
             e if isinstance(e, str) else ("datos insuficientes" if n < ventana else "sin predicción")
             for e, n in zip(ses["etiqueta_predicha"], ses["sesion_num"])
         ]
-        if ses["es_estancamiento_operacional"].fillna(False).astype(bool).any():
-            st.warning("Alerta operacional: 3 sesiones consecutivas predichas como no-progreso (estancamiento o regresión).")
+        orden = ses.sort_values("sesion_num")
+        alertas = orden["es_estancamiento_operacional"].fillna(False).astype(bool)
+        if alertas.any():
+            if alertas.iloc[-1]:
+                st.warning("Alerta operacional: 3 sesiones consecutivas predichas como no-progreso (estancamiento o regresión).")
+            else:
+                ultima = int(orden.loc[alertas.values, "sesion_num"].iloc[-1])
+                st.info(f"Hubo una alerta operacional hasta la sesión {ultima} (3 sesiones consecutivas predichas como "
+                        "no-progreso), pero la última sesión ya no la cumple: no está vigente.")
         fig = go.Figure()
         for col, nombre in METRICAS.items():
             v = ses[col].astype(float)
