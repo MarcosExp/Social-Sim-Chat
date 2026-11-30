@@ -40,7 +40,7 @@ La primera pantalla la rellena una persona adulta, no el menor.
 ## 4. Cómo se juega (menor)
 
 - El personaje (Mona, Nico o Teo, según la edad) saluda y pregunta si quiere jugar.
-- Después le presenta frases, una a una. El menor escribe su respuesta en la caja y pulsa **Enviar** o la tecla Intro (Mayús + Intro hace un salto de línea). Máximo 500 caracteres.
+- Después le presenta frases, una a una. El menor escribe su respuesta en la caja y pulsa **Enviar** o la tecla Intro (Mayús + Intro hace un salto de línea). Máximo 500 caracteres: bajo la caja hay un contador (por ejemplo, «0 / 500») y, si se pega un texto más largo, se corta en 500 **sin avisar**.
 - Si la respuesta no acierta, el personaje da una **ayuda** y hay **una segunda oportunidad**; después se pasa a la siguiente frase.
 - El chat **nunca enseña la puntuación** al menor.
 - Al terminar aparece «Hemos terminado por hoy». Un adulto puede empezar otra conversación con el botón.
