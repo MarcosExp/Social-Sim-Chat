@@ -19,6 +19,7 @@ Para quien prepara una conversación (adulto), para el menor que juega y para el
 | Documentación de la API | `http://localhost:8010/docs` | Quien mantiene el sistema |
 
 - El chat necesita un modelo de lenguaje funcionando (Ollama con `qwen3:14b`) o el modo simulado (`make up-simulado`).
+- **En modo simulado, las conversaciones son de prueba por defecto**: no crean sesión real y no aparecen en «Sesiones reales» ni en la consola. Para verlas, pon `SIMULADO_REGISTRA_SESIONES=true` en `environment/.env` y reinicia el backend (`docker compose -f environment/docker-compose.yml --env-file environment/.env up -d backend`).
 - El panel no pide clave: la lleva configurada en `environment/.env`.
 - Si se ha instalado con `make up`, ese fichero lo crea el propio sistema y también la clave.
 
@@ -39,7 +40,7 @@ La primera pantalla la rellena una persona adulta, no el menor.
 ## 4. Cómo se juega (menor)
 
 - El personaje (Mona, Nico o Teo, según la edad) saluda y pregunta si quiere jugar.
-- Después le presenta frases, una a una. El menor escribe su respuesta en la caja y pulsa **Enviar** o la tecla Intro (Mayús + Intro hace un salto de línea). Máximo 500 caracteres.
+- Después le presenta frases, una a una. El menor escribe su respuesta en la caja y pulsa **Enviar** o la tecla Intro (Mayús + Intro hace un salto de línea). Máximo 500 caracteres: bajo la caja hay un contador (por ejemplo, «0 / 500») y, si se pega un texto más largo, se corta en 500 **sin avisar**.
 - Si la respuesta no acierta, el personaje da una **ayuda** y hay **una segunda oportunidad**; después se pasa a la siguiente frase.
 - El chat **nunca enseña la puntuación** al menor.
 - Al terminar aparece «Hemos terminado por hoy». Un adulto puede empezar otra conversación con el botón.
@@ -88,7 +89,7 @@ Seis pestañas:
 **Corregir una puntuación (pestaña «Consola del terapeuta»)**
 
 1. Escribe tu nombre en **Terapeuta (quién corrige)**. Se guarda en el historial, pero **no se verifica**.
-2. Elige la sesión real y, en el apartado 1, el turno del menor y la valoración correcta (0, 1, 2 o quitar la corrección).
+2. Elige la sesión real y, en el apartado 1, el turno del menor y la valoración correcta (0, 1, 2 o «Dejar la del evaluador», que quita la corrección).
 3. Pulsa **Guardar corrección del turno**. Las métricas de la sesión se recalculan y el valor original **se conserva**.
 4. En el apartado 2 puedes poner una **etiqueta corregida** y una **nota clínica** (máximo 2.000 caracteres). La nota es un dato sensible: solo se ve en esta consola y **no está cifrada**.
 5. El apartado 3 lista quién cambió qué y cuándo (hora peninsular). De la nota solo consta que cambió.
