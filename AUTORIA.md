@@ -36,8 +36,8 @@ este. El NF2 ya lo declaró en su anexo B como origen del código del chat y del
 El NF2 (secciones 1 y 11) asignó a Marcos la plataforma (backend, base de datos, Docker Compose, API, conversación, puntuación
 0/1/2, métricas, entrenamiento y predicción) además del generador y el clasificador, y a Álvaro el dominio pedagógico, las
 métricas, el dashboard y el chat. En NF3 la plataforma la aporta Álvaro, desde ese repositorio y con ayuda de Claude, y Marcos
-aporta el generador de corpus, las features, el clasificador, `generar_turnos.py` y `nivel_ruido`. El detalle por bloque está en
-el apartado de reparto de trabajo de la memoria.
+aporta el generador de corpus, las features y su validación (`src/ml/`), `generar_turnos.py` y `nivel_ruido`, y Álvaro el
+entrenamiento integrado y las predicciones. El detalle por bloque está en el apartado de reparto de trabajo de la memoria.
 
 Motivo del cambio, según Álvaro y confirmado por Marcos el 27/10/2026: Álvaro había avanzado en paralelo en el desarrollo de
 la aplicación sobre su pila local (Docker con Ollama y `qwen3:14b`), donde hizo todas las pruebas, de modo que cuando se repartió

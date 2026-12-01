@@ -35,8 +35,7 @@ flowchart TD
     Back --> Guarda
     Back <-->|valoración 0/1/2 y frase| LLM
     Back <-->|SQL| DB
-    Modelo -->|carga el modelo de servicio sin %DET| Back
-    Back -->|sirve metrics.json| Modelo
+    Modelo -->|el backend carga el modelo de servicio sin %DET y lee metrics.json para servirlo| Back
     Gen -.->|carga el corpus, SQL por lotes| DB
     DB -->|solo origen = sintetico| Train
     Train -.->|guarda modelo y métricas| Modelo

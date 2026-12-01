@@ -152,8 +152,15 @@ with tab_alumno:
             e if isinstance(e, str) else ("datos insuficientes" if n < ventana else "sin predicción")
             for e, n in zip(ses["etiqueta_predicha"], ses["sesion_num"])
         ]
-        if ses["es_estancamiento_operacional"].fillna(False).astype(bool).any():
-            st.warning("Alerta operacional: 3 sesiones consecutivas predichas como no-progreso (estancamiento o regresión).")
+        orden = ses.sort_values("sesion_num")
+        alertas = orden["es_estancamiento_operacional"].fillna(False).astype(bool)
+        if alertas.any():
+            if alertas.iloc[-1]:
+                st.warning("Alerta operacional: 3 sesiones consecutivas predichas como no-progreso (estancamiento o regresión).")
+            else:
+                ultima = int(orden.loc[alertas.values, "sesion_num"].iloc[-1])
+                st.info(f"Hubo una alerta operacional hasta la sesión {ultima} (3 sesiones consecutivas predichas como "
+                        "no-progreso), pero la última sesión ya no la cumple: no está vigente.")
         fig = go.Figure()
         for col, nombre in METRICAS.items():
             v = ses[col].astype(float)
@@ -281,8 +288,10 @@ with tab_real:
         figs = real["n_figuras"].dropna().astype(int)
         if not figs.empty:
             saltos = sorted({round(100 / n) for n in figs if n})
-            st.caption(f"**Granularidad:** {figs.min()}-{figs.max()} figuras por sesión (columna `n_figuras`): PEPE y %DET dan "
-                       f"saltos de {saltos[0]}-{saltos[-1]} puntos de la escala (100 / nº de figuras); comparar con un "
+            n_figs = f"{figs.min()}" if figs.min() == figs.max() else f"{figs.min()}-{figs.max()}"
+            n_saltos = f"{saltos[0]}" if saltos[0] == saltos[-1] else f"{saltos[0]}-{saltos[-1]}"
+            st.caption(f"**Granularidad:** {n_figs} figuras por sesión (columna `n_figuras`): PEPE y %DET dan "
+                       f"saltos de {n_saltos} puntos de la escala (100 / nº de figuras); comparar con un "
                        "corpus continuo es sobre todo cualitativo.")
         st.caption("**%DET es provisional:** hoy es el % de turnos valorados con 2, no el determinismo RQA entre sesiones "
                    "del diseño (necesita varias sesiones por alumno). No es entrada del clasificador sobre sesiones reales.")
@@ -316,7 +325,8 @@ with tab_real:
         else:
             st.info("Sin corpus sintético con el que comparar. Ejecuta `make seed`.")
         if len(real) < 20:
-            st.caption(f"Con {len(real)} sesiones reales la comparación es orientativa (conviene ≥ 20).")
+            plural = "sesión real" if len(real) == 1 else "sesiones reales"
+            st.caption(f"Con {len(real)} {plural} la comparación es orientativa (conviene ≥ 20).")
 
 # ------------------------------------------------------- Consola del terapeuta
 with tab_consola:
