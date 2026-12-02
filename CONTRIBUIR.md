@@ -5,7 +5,7 @@
 | Repositorio | Papel | Regla |
 |---|---|---|
 | `cCoolBoox/social-sim-chat-nf3` (privado) | Tronco | Todo el código compartido se escribe aquí. |
-| `MarcosExp/Social-Sim-Chat` (público) | Espejo de entrega | Solo recibe la rama `entrega-nf3` (fusión de `nf3/main`, ver «Entrega»), la memoria en PDF y el tag `fase2_grupo12`. |
+| `MarcosExp/Social-Sim-Chat` (público) | Espejo de entrega | Solo recibe las ramas de entrega (fusión de `nf3/main`, ver «Entrega»), la memoria en PDF y los tags: `fase2_grupo12` (NF3) y `v1.0.x` (NF4). |
 | Copia de Soultech Labs (privada) | Tronco + material interno | Se actualiza con `git merge nf3/main`; nada compartido se edita primero allí. |
 
 ## Flujo
@@ -20,7 +20,9 @@
 |---|---|
 | 27/10 | Se congela el tronco: todo lo que depende de Marcos fusionado y `docker compose up` funcionando en `main`. |
 | 28/10 - 09/11 | Solo arreglos de Álvaro. |
-| 12/11 | Entrega: PR `entrega-nf3` → `main` en `MarcosExp/Social-Sim-Chat`, `fase2_grupo12.pdf` y tag `fase2_grupo12`. |
+| 12/11 | Entrega NF3: PR `entrega-nf3` → `main` en `MarcosExp/Social-Sim-Chat`, `fase2_grupo12.pdf` y tag `fase2_grupo12`. |
+| 01/12 | Entrega NF4: PR `entrega-nf4-2` → `main` en `MarcosExp/Social-Sim-Chat` (mismo procedimiento, ya con historial común) y tag `v1.0.0`. |
+| 10/12 | Fecha límite de NF4 (`fase3_grupo12.pdf`); sin cambios en el repositorio después. |
 
 ## Entrega al repo académico
 `nf3` y `MarcosExp/Social-Sim-Chat` **no comparten historial** (nf3 nació como repo nuevo), así que GitHub no permite un PR de `nf3/main` hacia el otro repo. Se hace dentro del repo académico, con una rama que fusiona los dos historiales:
