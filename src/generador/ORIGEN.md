@@ -18,8 +18,8 @@ agrupan por alumno y competencia; informe por semilla en reports/»; `main` del 
 **Cambio del 26/10/2026 (hecho en nf3 por Marcos, autor del fichero):** `generador_corpus_sintetico.py` añade la columna
 `nivel_ruido` a `corpus_meta.csv` (`alto` en Deixis, `medio` en el resto; punto 5 de la llamada). Es un valor derivado de la
 competencia, sin tiradas aleatorias: `corpus_train.csv` sale idéntico byte a byte con las semillas 42, 7 y 123, y
-`corpus_meta.csv` solo gana la columna. Este cambio todavía no está en el repo de Marcos: se lleva allí con la entrega
-(rama `entrega-nf3`), y hasta entonces este fichero es la versión de referencia.
+`corpus_meta.csv` solo gana la columna. Este cambio llegó al repo de Marcos con la entrega del NF3
+(rama `entrega-nf3`, tag `fase2_grupo12`).
 
 Salvo el cambio de `nivel_ruido` de arriba, cualquier cambio se hace fuera de estos ficheros (adaptadores como
 `src/app/ml_config.py`) para poder reabsorber futuras versiones de Marcos sin conflictos.
