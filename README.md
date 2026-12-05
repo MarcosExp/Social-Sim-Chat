@@ -1,4 +1,4 @@
-# SOCIAL-SIM Chat — prototipo para la entrega NF3 (Grupo 12)
+# SOCIAL-SIM Chat — prototipo académico (Grupo 12), entrega final NF4
 
 Entrenador conversacional y *learning analytics* para menores con TEA / síndrome de Asperger (6-12 años).
 Módulo C088 · Curso de Especialización en IA y Big Data (iFP) · Grupo 12: Álvaro García Puche y Marcos Expósito Flox.
@@ -35,6 +35,8 @@ Módulo C088 · Curso de Especialización en IA y Big Data (iFP) · Grupo 12: Á
 ## Arrancarlo sin GPU (solo con este README)
 
 Requisitos: Docker (con Compose v2). Linux/macOS/WSL: `make`. Windows sin make: ver más abajo.
+
+**Con un solo comando:** `make demo` hace `make up`, espera al backend y ejecuta `make seed` y `make train`. Los pasos sueltos son estos:
 
 ```bash
 git clone https://github.com/MarcosExp/Social-Sim-Chat && cd Social-Sim-Chat
@@ -73,7 +75,7 @@ src/dashboard/ dashboard Streamlit (solo vía API, ADR-003)
 src/generador/ src/ml/   corpus sintético y features antifuga (Marcos; ver src/generador/ORIGEN.md)
 src/scripts/   seed_corpus, train_classifier, metricas_reales, bateria_valoracion, smoke_conversacion, mock_api_chat
 src/tests/     pytest (contrato, ER v2, dashboard, límites, métricas, chat estático)
-docs/          ER v2 (anotado, contrastado con el esquema real), arquitectura v2, ADR-001/002/003 (docs/adr/), contrato de las APIs,
+docs/          ER v2 (anotado, contrastado con el esquema real), arquitectura v2, ADR-001 a 004 (docs/adr/), contrato de las APIs,
                métricas reales, informe de validación, escalado a Kafka y Spark (solo diseño), informes de Marcos y réplica
 scripts/       instalación y comprobación (setup-local.*, test-local.ps1, comprobar-stack.ps1)
 ```
