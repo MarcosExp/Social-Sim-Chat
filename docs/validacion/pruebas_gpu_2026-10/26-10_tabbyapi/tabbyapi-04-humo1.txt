@@ -1,0 +1,18 @@
+﻿/health: status=ok db=ok llm=ok modelo=Qwen3-Coder-30B-A3B-EXL3-3.34bpw-uniform
+Conversación 876d85bc-e2aa-4308-b25b-81ffcf7feb2b · Metáfora con Mona · alumno sim-001
+
+ # nodo  eval  total s  ollama s  carga s  cola s  tok in  respuesta del bot
+ 1 a2       -     0.01         -        -       -       -  '¿Te apetece que juguemos un poco antes de empezar?'
+ 2 M1       -     0.01         -        -       -       -  '¡Genial! Vamos entonces con nuestro juego de palabras de sie'
+ 3 M1       1     3.60         -        -    0.00       -  'Gracias por responder. Estás cerca. Es otra cosa.\nMona no va'
+ 4 M2       0     0.82         -        -    0.00       -  'No te preocupes. Prueba otra vez.\nHoy tengo mariposas en el '
+ 5 M2       0     1.01         -        -    0.00       -  'Gracias por responder. Prueba otra vez.\nMona no tiene maripo'
+ 6 M3       1     0.75         -        -    0.00       -  'Entiendes que es una expresión. Prueba otra vez.\nEste ejerci'
+ 7 M3       0     1.10         -        -    0.00       -  'Gracias por responder. Tienes hambre, ¿verdad? Hablamos de e'
+ 8 M4       0     0.78         -        -    0.00       -  'Gracias por responder. No es lo que buscamos. Prueba otra ve'
+ 9 fin      2     1.14         -        -    0.00       -  '¡Muy bien! Entiendes que se sorprende.\nHoy hemos hablado de '
+
+Turnos sin LLM (apertura): 2 · con LLM: 7 · estado final: terminada
+Primer turno con LLM: 3.60 s
+Régimen caliente: mediana 0.92 s · máx 1.14 s · peor turno global 3.60 s
+✓ Prueba de humo superada.

@@ -1,0 +1,19 @@
+﻿/health: status=ok db=ok llm=ok modelo=qwen3:14b
+Conversación 6f9a7fb2-2aee-403a-b955-329f261dbe7e · Metáfora con Mona · alumno sim-001
+
+ # nodo  eval  total s  ollama s  carga s  cola s  tok in  respuesta del bot
+ 1 a2       -     0.01         -        -       -       -  '¿Te apetece que juguemos un poco antes de empezar?'
+ 2 M1       -     0.01         -        -       -       -  '¡Genial! Vamos entonces con nuestro juego de palabras de sie'
+ 3 M1       0     8.82         -        -    0.00     596  'Gracias por tu respuesta, Mona te escucha atentamente\nMona n'
+ 4 M2       0     1.27         -        -    0.00     677  'No te preocupes, Mona te escucha atentamente\nHoy tengo marip'
+ 5 M2       0     1.57         -        -    0.00     563  'Gracias por tu respuesta, Mona te escucha atentamente\nMona n'
+ 6 M3       0     1.64         -        -    0.00     649  'Mona no entiende aún lo que significa la frase. ¿Puedes expl'
+ 7 M3       0     1.75         -        -    0.00     572  "Gracias por tu respuesta. Mona te explica que 'pan comido' s"
+ 8 M4       0     1.62         -        -    0.00     658  "Gracias por tu respuesta. Mona te explica que 'pan comido' s"
+ 9 M4       1     5.26         -        -    0.00     596  'Muy bien por intentarlo. Mona te agradece tu respuesta.\nLa s'
+10 fin      0     1.34         -        -    0.00     679  'No te preocupes, Mona te ayuda. La frase quiere decir que se'
+
+Turnos sin LLM (apertura): 2 · con LLM: 8 · estado final: terminada
+Primer turno con LLM: 8.82 s
+Régimen caliente: mediana 1.62 s · máx 5.26 s · peor turno global 8.82 s
+✓ Prueba de humo superada.

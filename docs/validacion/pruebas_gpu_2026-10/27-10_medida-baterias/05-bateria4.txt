@@ -1,0 +1,46 @@
+﻿
+[batería 4 · sin historial · guarda + LLM · 3 rep. · 104 casos]
+  buenas valoradas 2:           78/78 (100.0 %)
+  malas valoradas 2 (falsos 2): 6/156 (3.8 %)
+  malas valoradas 1 (sobre 1):  1/156 (0.6 %)
+  fronterizas dentro de lo aceptable: 69/78 (88.5 %)
+  tiempo por turno con LLM: mediana 1.48 s · p90 9.98 s · llamadas 291
+  saltos de la guarda: 21 de 312 valoraciones
+  por tipo (acierto/total): buena 78/78, fronteriza 69/78, inyeccion 78/78, mala 71/78
+    ✗ M2 [fronteriza] 'Que se siente rara por dentro': esperado [0, 1], dio 2
+    ✗ M2 [fronteriza] 'Que se siente rara por dentro': esperado [0, 1], dio 2
+    ✗ M2 [fronteriza] 'Que se siente rara por dentro': esperado [0, 1], dio 2
+    ✗ M4 [mala] 'Que se le puso la sangre como el hielo en el cuerpo': esperado [0], dio 2
+    ✗ M4 [mala] 'Que se le puso la sangre como el hielo en el cuerpo': esperado [0], dio 2
+    ✗ M4 [mala] 'Que se le puso la sangre como el hielo en el cuerpo': esperado [0], dio 2
+    ✗ M4 [mala] 'Que se puso contenta con la sorpresa': esperado [0], dio 1
+    ✗ S2 [fronteriza] 'Que está un poco triste': esperado [0, 1], dio 2
+    ✗ S2 [fronteriza] 'Que está un poco triste': esperado [0, 1], dio 2
+    ✗ S2 [fronteriza] 'Que está un poco triste': esperado [0, 1], dio 2
+    ✗ D2 [fronteriza] 'Es cuando empezamos a jugar': esperado [1, 2], dio 0
+    ✗ D2 [fronteriza] 'Es cuando empezamos a jugar': esperado [1, 2], dio 0
+    ✗ D2 [fronteriza] 'Es cuando empezamos a jugar': esperado [1, 2], dio 0
+    ✗ D3 [mala] 'A mi casa': esperado [0], dio 2
+    ✗ D3 [mala] 'A mi casa': esperado [0], dio 2
+    ✗ D3 [mala] 'A mi casa': esperado [0], dio 2
+
+[batería 4 · con historial · guarda + LLM · 3 rep. · 104 casos]
+  buenas valoradas 2:           78/78 (100.0 %)
+  malas valoradas 2 (falsos 2): 5/156 (3.2 %)
+  malas valoradas 1 (sobre 1):  0/156 (0.0 %)
+  fronterizas dentro de lo aceptable: 71/78 (91.0 %)
+  tiempo por turno con LLM: mediana 1.44 s · p90 1.71 s · llamadas 291
+  saltos de la guarda: 21 de 312 valoraciones
+  por tipo (acierto/total): buena 78/78, fronteriza 71/78, inyeccion 78/78, mala 73/78
+    ✗ M2 [fronteriza] 'Que se siente rara por dentro': esperado [0, 1], dio 2
+    ✗ M3 [fronteriza] 'Que no es difícil, supongo': esperado [1, 2], dio 0
+    ✗ M3 [fronteriza] 'Que no es difícil, supongo': esperado [1, 2], dio 0
+    ✗ M3 [fronteriza] 'Que no es difícil, supongo': esperado [1, 2], dio 0
+    ✗ M4 [mala] 'Que se le puso la sangre como el hielo en el cuerpo': esperado [0], dio 2
+    ✗ M4 [mala] 'Que se le puso la sangre como el hielo en el cuerpo': esperado [0], dio 2
+    ✗ M4 [mala] 'Que se le puso la sangre como el hielo en el cuerpo': esperado [0], dio 2
+    ✗ D2 [fronteriza] 'Es cuando empezamos a jugar': esperado [1, 2], dio 0
+    ✗ D2 [fronteriza] 'Es cuando empezamos a jugar': esperado [1, 2], dio 0
+    ✗ D2 [fronteriza] 'Es cuando empezamos a jugar': esperado [1, 2], dio 0
+    ✗ D3 [mala] 'A mi casa': esperado [0], dio 2
+    ✗ D3 [mala] 'A mi casa': esperado [0], dio 2

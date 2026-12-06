@@ -1,0 +1,102 @@
+﻿From https://github.com/cCoolBoox/social-sim-chat-nf3
+   b4779ed..6317eb3  chore/requirements-nf2  -> origin/chore/requirements-nf2
+ * [new branch]      docs/ajustes-tras-revision-baterias -> origin/docs/ajustes-tras-revision-baterias
+ * [new branch]      docs/autoria-memoria    -> origin/docs/autoria-memoria
+ * [new branch]      docs/escalado-y-autoria -> origin/docs/escalado-y-autoria
+ * [new branch]      docs/historial-git      -> origin/docs/historial-git
+ * [new branch]      docs/revision-baterias-3-4 -> origin/docs/revision-baterias-3-4
+ * [new branch]      docs/tras-7-y-9         -> origin/docs/tras-7-y-9
+ * [new branch]      feature/generar-turnos-bd -> origin/feature/generar-turnos-bd
+ * [new branch]      feature/limite-sesiones-semana -> origin/feature/limite-sesiones-semana
+   d68b438..7302f6d  feature/modo-simulado   -> origin/feature/modo-simulado
+ * [new branch]      feature/nivel-ruido-generador -> origin/feature/nivel-ruido-generador
+   b629c13..62abc32  feature/turnos-sinteticos -> origin/feature/turnos-sinteticos
+ * [new branch]      fix/datos-insuficientes-sesiones-1-3 -> origin/fix/datos-insuficientes-sesiones-1-3
+ * [new branch]      fix/texto-alerta-dashboard -> origin/fix/texto-alerta-dashboard
+   d77a976..cb12423  main                    -> origin/main
+Switched to branch 'main'
+Your branch is behind 'origin/main' by 69 commits, and can be fast-forwarded.
+  (use "git pull" to update your local branch)
+Updating d77a976..cb12423
+Fast-forward
+ AUTORIA.md                                         |   58 +-
+ CONTRIBUIR.md                                      |    2 +-
+ LICENSE                                            |   75 ++
+ Makefile                                           |   12 +-
+ README.md                                          |   37 +-
+ data/init-db/007_guarda_inyeccion.sql              |   14 +-
+ data/init-db/008_er_v2.sql                         |   13 +-
+ data/init-db/009_vista_turn_data.sql               |    3 +-
+ data/init-db/013_turnos_sinteticos.sql             |   52 +
+ docs/adr/ADR-001_session_data_unica_con_origen.md  |   19 +-
+ docs/adr/ADR-002_turn_data_vista_sobre_intentos.md |    4 +-
+ docs/adr/ADR-004_puntuacion_012_solo_llm.md        |   65 ++
+ docs/api-conversacion.md                           |   25 +-
+ docs/er_v2.mmd                                     |    9 +-
+ docs/er_v2.png                                     |  Bin 349788 -> 358074 bytes
+ docs/escalado.md                                   |   28 +
+ docs/informe-validacion-metricas-reales.md         |    2 +-
+ docs/modo-simulado.md                              |  116 ++
+ docs/revision-bateria-3.md                         |  181 +++
+ docs/revision-bateria-4.md                         |  180 +++
+ docs/versiones.md                                  |  185 +++
+ environment/.env.example                           |   20 +-
+ environment/Dockerfile.backend                     |    7 +-
+ environment/Dockerfile.dashboard                   |    7 +-
+ environment/docker-compose.yml                     |   15 +-
+ scripts/comprobar-stack.ps1                        |   14 +-
+ scripts/test-local.ps1                             |    2 +-
+ src/app/config.py                                  |   22 +
+ src/app/conversacion.py                            |   58 +-
+ src/app/llm_client.py                              |    9 +
+ src/app/routers/conversaciones.py                  |    5 +-
+ src/app/schemas.py                                 |    2 +-
+ src/app/simulado.py                                |  279 +++++
+ src/app/static/chat/chat.js                        |    6 +
+ src/constraints.txt                                |   71 ++
+ src/dashboard/app.py                               |   37 +-
+ src/dashboard/requirements.txt                     |    9 +-
+ src/generador/ORIGEN.md                            |   10 +-
+ src/generador/generador_corpus_sintetico.py        |    3 +-
+ src/requirements.txt                               |   10 +-
+ src/scripts/bateria_valoracion.py                  |   32 +-
+ src/scripts/generador_corpus_sintetico.py          |    2 +-
+ src/scripts/generar_turnos.py                      |  320 ++++++
+ src/scripts/resumen_modelo.py                      |   16 +
+ src/scripts/seed_corpus.py                         |   27 +-
+ src/scripts/smoke_conversacion.py                  |   21 +-
+ src/tests/conftest.py                              |    7 +
+ src/tests/data/bateria_valoracion_3.json           |  213 ++--
+ src/tests/data/bateria_valoracion_4.json           | 1180 ++++++++++++++++++++
+ src/tests/test_api_conversacion.py                 |    4 +
+ src/tests/test_bateria_valoracion.py               |    4 +-
+ src/tests/test_dashboard_api.py                    |   20 +-
+ src/tests/test_er_v2.py                            |   98 ++
+ src/tests/test_generar_turnos.py                   |  157 +++
+ src/tests/test_limites.py                          |  121 +-
+ src/tests/test_migraciones.py                      |   20 +-
+ src/tests/test_proveedor_openai.py                 |   20 +
+ src/tests/test_resumen_modelo.py                   |   18 +
+ src/tests/test_seed_nivel_ruido.py                 |   57 +
+ src/tests/test_simulado.py                         |  211 ++++
+ src/tests/test_versiones.py                        |  199 ++++
+ 61 files changed, 4178 insertions(+), 235 deletions(-)
+ create mode 100644 LICENSE
+ create mode 100644 data/init-db/013_turnos_sinteticos.sql
+ create mode 100644 docs/adr/ADR-004_puntuacion_012_solo_llm.md
+ create mode 100644 docs/escalado.md
+ create mode 100644 docs/modo-simulado.md
+ create mode 100644 docs/revision-bateria-3.md
+ create mode 100644 docs/revision-bateria-4.md
+ create mode 100644 docs/versiones.md
+ create mode 100644 src/app/simulado.py
+ create mode 100644 src/constraints.txt
+ create mode 100644 src/scripts/generar_turnos.py
+ create mode 100644 src/scripts/resumen_modelo.py
+ create mode 100644 src/tests/data/bateria_valoracion_4.json
+ create mode 100644 src/tests/test_generar_turnos.py
+ create mode 100644 src/tests/test_resumen_modelo.py
+ create mode 100644 src/tests/test_seed_nivel_ruido.py
+ create mode 100644 src/tests/test_simulado.py
+ create mode 100644 src/tests/test_versiones.py
+cb12423 Merge pull request #17 from cCoolBoox/docs/ajustes-tras-revision-baterias

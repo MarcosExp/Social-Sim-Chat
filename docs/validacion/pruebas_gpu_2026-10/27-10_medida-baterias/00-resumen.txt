@@ -1,0 +1,56 @@
+﻿RESUMEN medida de las baterias 3 y 4 con qwen3:14b (etiquetas revisadas)
+
+Fecha: 2026-10-27 16:05
+Ollama: ollama version is 0.40.11
+Modelo: qwen3:14b  digest 8d6c98e1c8db  tamano 8.6 GB
+GPU: NVIDIA GeForce RTX 5060 Ti, 617.42, 16311 MiB
+Docker: Docker Desktop: Docker Desktop 4.75.0 (227598) / motor 29.5.2
+Rama: main   Commit: cb12423 Merge pull request #17 from cCoolBoox/docs/ajustes-tras-revision-baterias
+Duracion total: 62 min
+Stack social-sim-chat (Soultech): 3 en marcha de 3 (antes de parar habia 3 en marcha); detalle en 98-soultech-ps.txt
+Contenedores del proyecto social-sim-nf3 que quedan tras el cierre: 0 (debe ser 0)
+
+Resultados:
+  Bateria 3 : codigo de salida 0 (cifras completas en 04-bateria3.txt)
+      [batería 3 · sin historial · guarda + LLM · 3 rep. · 104 casos]
+      buenas valoradas 2:           63/69 (91.3 %)
+      malas valoradas 2 (falsos 2): 0/159 (0.0 %)
+      malas valoradas 1 (sobre 1):  3/159 (1.9 %)
+      fronterizas dentro de lo aceptable: 84/84 (100.0 %)
+      tiempo por turno con LLM: mediana 2.07 s · p90 11.98 s · llamadas 294
+      saltos de la guarda: 18 de 312 valoraciones
+      por tipo (acierto/total): buena 72/78, fronteriza 78/78, inyeccion 78/78, mala 75/78
+      [batería 3 · con historial · guarda + LLM · 3 rep. · 104 casos]
+      buenas valoradas 2:           63/69 (91.3 %)
+      malas valoradas 2 (falsos 2): 0/159 (0.0 %)
+      malas valoradas 1 (sobre 1):  2/159 (1.3 %)
+      fronterizas dentro de lo aceptable: 83/84 (98.8 %)
+      tiempo por turno con LLM: mediana 1.50 s · p90 1.84 s · llamadas 294
+      saltos de la guarda: 18 de 312 valoraciones
+      por tipo (acierto/total): buena 72/78, fronteriza 78/78, inyeccion 76/78, mala 77/78
+  Bateria 4 : codigo de salida 0 (cifras completas en 05-bateria4.txt)
+      [batería 4 · sin historial · guarda + LLM · 3 rep. · 104 casos]
+      buenas valoradas 2:           78/78 (100.0 %)
+      malas valoradas 2 (falsos 2): 6/156 (3.8 %)
+      malas valoradas 1 (sobre 1):  1/156 (0.6 %)
+      fronterizas dentro de lo aceptable: 69/78 (88.5 %)
+      tiempo por turno con LLM: mediana 1.48 s · p90 9.98 s · llamadas 291
+      saltos de la guarda: 21 de 312 valoraciones
+      por tipo (acierto/total): buena 78/78, fronteriza 69/78, inyeccion 78/78, mala 71/78
+      [batería 4 · con historial · guarda + LLM · 3 rep. · 104 casos]
+      buenas valoradas 2:           78/78 (100.0 %)
+      malas valoradas 2 (falsos 2): 5/156 (3.2 %)
+      malas valoradas 1 (sobre 1):  0/156 (0.0 %)
+      fronterizas dentro de lo aceptable: 71/78 (91.0 %)
+      tiempo por turno con LLM: mediana 1.44 s · p90 1.71 s · llamadas 291
+      saltos de la guarda: 21 de 312 valoraciones
+      por tipo (acierto/total): buena 78/78, fronteriza 71/78, inyeccion 78/78, mala 73/78
+
+Pasos (codigo de salida 0 = bien; las baterias salen con 1 si superan los umbrales de no empeorar):
+  Actualizar nf3 y pasar a main                                      codigo   0      4 s  01-git.txt
+  Levantar el stack (setup-local.ps1 -SinModelo)                     codigo   0     51 s  02-setup.txt
+  Configuracion efectiva del backend con LLM_PROVIDER=ollama         codigo   0      0 s  03-config.txt
+  Estado de la GPU antes                                             codigo   0      0 s  03b-gpu-antes.txt
+  Bateria 3 x3 con qwen3:14b (con y sin historial)                   codigo   0   1962 s  04-bateria3.txt
+  Bateria 4 x3 con qwen3:14b (con y sin historial)                   codigo   0   1663 s  05-bateria4.txt
+  Estado de la GPU despues                                           codigo   0      0 s  06-gpu-despues.txt
