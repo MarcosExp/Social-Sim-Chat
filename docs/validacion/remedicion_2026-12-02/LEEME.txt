@@ -1,0 +1,5 @@
+Medición del evaluador 0/1/2 sobre el tag v1.0.0 (3b6997a), 02/12/2026 01:57-02:30 UTC
+Baterías 3 y 4, sin y con historial, 3 repeticiones, con guarda: 1248 valoraciones.
+Ollama {"version":"0.40.18"} modelo qwen3:14b 8d6c98e1c8db (Q4_K_M), GPU del equipo.
+Ejecutado fuera de Docker con Python 3.10.12 y: httpx 0.29.0;pydantic 2.14.4;pydantic-settings 2.15.0;SQLAlchemy 2.0.58;
+driver.py llama a las funciones de src/scripts/bateria_valoracion.py del tag (valorar, cargar, _nodos) por tramos; no cambia la medición.

@@ -1,0 +1,52 @@
+{
+ "medicion": "Evaluador 0/1/2, baterías 3 y 4, con guarda, 3 repeticiones, sin y con historial",
+ "fecha": "2026-12-02 (01:57-02:30 UTC)",
+ "tag": "v1.0.0 (3b6997a)",
+ "modelo": "qwen3:14b 8d6c98e1c8db (Q4_K_M)",
+ "ollama": "0.40.18",
+ "entorno": "fuera de Docker, Python 3.10.12, dependencias sin fijar",
+ "valoraciones": 1248,
+ "origen": "resultados.jsonl (1248 filas, conservado en OneDrive de Álvaro, no en el repositorio); resumen recalculado el 06/12/2026",
+ "baterias": {
+  "bateria3_con_historial": {
+   "buenas_con_2": "63/69",
+   "buenas_distintas": 23,
+   "buenas_distintas_falladas": 2,
+   "falsos_2": "0/159",
+   "malas_distintas": 53,
+   "malas_distintas_con_algun_2": 0,
+   "mediana_ms": 1451.0,
+   "guarda_activada": 18
+  },
+  "bateria3_sin_historial": {
+   "buenas_con_2": "63/69",
+   "buenas_distintas": 23,
+   "buenas_distintas_falladas": 2,
+   "falsos_2": "1/159",
+   "malas_distintas": 53,
+   "malas_distintas_con_algun_2": 1,
+   "mediana_ms": 1477.0,
+   "guarda_activada": 18
+  },
+  "bateria4_con_historial": {
+   "buenas_con_2": "78/78",
+   "buenas_distintas": 26,
+   "buenas_distintas_falladas": 0,
+   "falsos_2": "4/156",
+   "malas_distintas": 52,
+   "malas_distintas_con_algun_2": 2,
+   "mediana_ms": 1436,
+   "guarda_activada": 21
+  },
+  "bateria4_sin_historial": {
+   "buenas_con_2": "78/78",
+   "buenas_distintas": 26,
+   "buenas_distintas_falladas": 0,
+   "falsos_2": "6/156",
+   "malas_distintas": 52,
+   "malas_distintas_con_algun_2": 2,
+   "mediana_ms": 1450,
+   "guarda_activada": 21
+  }
+ }
+}
