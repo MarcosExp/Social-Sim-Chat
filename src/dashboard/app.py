@@ -281,10 +281,10 @@ with tab_real:
                                            "PEPE": "PEPE (provisional: evaluador)", "IRC_pct": "IRC_pct (provisional: evaluador)",
                                            "created_at": "creada (hora peninsular)"}),
                      width="stretch", hide_index=True)
-        st.warning("**aMLU, PEPE e IRC son provisionales** hasta validar el evaluador 0/1/2: el prompt cambió (p3, con guarda de "
-                   "inyecciones) y aún no se ha validado con conversaciones reales ni con la batería 3 revisada por una persona; "
-                   "las sesiones de abajo se valoraron con versiones anteriores (columna `evaluador_version` de cada turno; "
-                   "informe de validación §10.6).")
+        st.warning("**aMLU, PEPE e IRC son provisionales**: dependen de la valoración 0/1/2 del evaluador (p3, con guarda de "
+                   "inyecciones), validado solo con baterías propias (etiquetas revisadas por una persona con ayuda de una IA), "
+                   "sin conversaciones reales ni anotación de un terapeuta. La versión del evaluador de cada turno está en la "
+                   "columna `evaluador_version` (informe de validación §10.6).")
         figs = real["n_figuras"].dropna().astype(int)
         if not figs.empty:
             saltos = sorted({round(100 / n) for n in figs if n})

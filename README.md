@@ -1,6 +1,6 @@
 # SOCIAL-SIM Chat — prototipo académico (Grupo 12), entrega final NF4
 
-Entrenador conversacional y *learning analytics* para menores con TEA / síndrome de Asperger (6-12 años).
+Herramienta de práctica y seguimiento de competencias pragmáticas del lenguaje para menores con TEA / síndrome de Asperger (6-12 años).
 Módulo C088 · Curso de Especialización en IA y Big Data (iFP) · Grupo 12: Álvaro García Puche y Marcos Expósito Flox.
 
 > **Prototipo académico, sin validez clínica.** Los datos del clasificador son sintéticos; las sesiones «reales» son
