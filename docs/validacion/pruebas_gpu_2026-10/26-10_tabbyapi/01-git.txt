@@ -1,0 +1,16 @@
+﻿From https://github.com/cCoolBoox/social-sim-chat-nf3
+   224791e..528f751  integracion/pr-1-a-6   -> origin/integracion/pr-1-a-6
+   d4e9bad..b4779ed  chore/requirements-nf2 -> origin/chore/requirements-nf2
+   34c4254..d68b438  feature/modo-simulado  -> origin/feature/modo-simulado
+Already on 'integracion/pr-1-a-6'
+Your branch is behind 'origin/integracion/pr-1-a-6' by 6 commits, and can be fast-forwarded.
+  (use "git pull" to update your local branch)
+Updating 224791e..528f751
+Fast-forward
+ docs/adr/ADR-004_puntuacion_012_solo_llm.md |  6 ++++--
+ docs/api-conversacion.md                    |  2 +-
+ docs/modo-simulado.md                       |  6 +++++-
+ docs/versiones.md                           | 13 +++++++------
+ src/scripts/bateria_valoracion.py           |  3 ++-
+ 5 files changed, 19 insertions(+), 11 deletions(-)
+528f751 Merge origin/chore/requirements-nf2 (confirmación de Marcos) en la rama de integración

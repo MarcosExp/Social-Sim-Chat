@@ -1,0 +1,6 @@
+LLM_PROVIDER=openai
+LLM_COMPAT_URL=http://host.docker.internal:5000
+LLM_COMPAT_MODEL=Qwen3-Coder-30B-A3B-EXL3-3.34bpw-uniform
+LLM_COMPAT_RESPONSE_FORMAT=true
+LLM_COMPAT_REASONING_EFFORT=none
+LLM_COMPAT_API_KEY=(puesta, no se registra)

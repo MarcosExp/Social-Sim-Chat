@@ -36,7 +36,7 @@ app = FastAPI(
     lifespan=lifespan,
     title="SOCIAL-SIM Chat API",
     description=(
-        "Backend del entrenador conversacional y learning analytics "
+        "Backend de la herramienta de práctica y seguimiento de competencias pragmáticas "
         "para menores con TEA/síndrome de Asperger. "
         "Ver /health para comprobar la conexión a Postgres y Ollama."
     ),

@@ -1,0 +1,26 @@
+﻿RESUMEN pruebas openai con servidores distintos de Ollama
+
+Fecha: 2026-10-26 06:24
+GPU: NVIDIA GeForce RTX 5060 Ti, 617.42, 16311 MiB
+Docker: Docker Desktop: Docker Desktop 4.75.0 (227598) / motor 29.5.2
+Servidor tabbyapi: puerto 5000, modelo Qwen3-Coder-30B-A3B-EXL3-3.34bpw-uniform
+Rama: integracion/pr-1-a-6   Commit: 528f751 Merge origin/chore/requirements-nf2 (confirmación de Marcos) en la rama de integración
+Duración total: 21 min
+Stack social-sim-chat (Soultech): 3 en marcha de 3 (antes de parar había 3 en marcha); detalle en 98-soultech-ps.txt
+Contenedores del proyecto social-sim-nf3 que quedan tras el cierre: 0 (debe ser 0)
+
+Resultados por servidor:
+  - tabbyapi (Qwen3-Coder-30B-A3B-EXL3-3.34bpw-uniform): humo superado en el intento 1 (response_format=true, reasoning_effort='none')
+  - tabbyapi (Qwen3-Coder-30B-A3B-EXL3-3.34bpw-uniform): batería 3, código de salida 1, response_format=true, reasoning_effort='none' (cifras en tabbyapi-05-bateria3.txt)
+  - tabbyapi (Qwen3-Coder-30B-A3B-EXL3-3.34bpw-uniform): batería 4, código de salida 1, response_format=true, reasoning_effort='none' (cifras en tabbyapi-05-bateria4.txt)
+
+Pasos (código de salida 0 = bien):
+  Clonar/actualizar nf3 y pasar a la rama de integración             código   0      3 s  01-git.txt
+  Levantar el stack (setup-local.ps1 -SinModelo)                     código   0     38 s  02-setup.txt
+  Recrear backend con LLM_PROVIDER=openai (tabbyapi)                 código   0      1 s  tabbyapi-02-recrear.txt
+  ¿Alcanza el backend a tabbyapi desde Docker?                       código   0      0 s  tabbyapi-03-alcance.txt
+  Estado de la GPU antes (tabbyapi)                                  código   0      0 s  tabbyapi-03b-gpu.txt
+  Humo de la conversación real (openai · tabbyapi · intento 1)       código   0     10 s  tabbyapi-04-humo1.txt
+  Batería 3 x3 (openai · tabbyapi · Qwen3-Coder-30B-A3B-EXL3-3.34bpw-uniform) código   1    677 s  tabbyapi-05-bateria3.txt
+  Batería 4 x3 (openai · tabbyapi · Qwen3-Coder-30B-A3B-EXL3-3.34bpw-uniform) código   1    458 s  tabbyapi-05-bateria4.txt
+  Estado de la GPU después (tabbyapi)                                código   0      0 s  tabbyapi-06-gpu.txt

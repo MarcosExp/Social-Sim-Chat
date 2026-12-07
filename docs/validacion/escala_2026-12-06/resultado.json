@@ -1,0 +1,52 @@
+{
+  "semilla": 42,
+  "repeticiones": 3,
+  "equipo": {
+    "so": "Windows-11-10.0.22631-SP0",
+    "python": "3.14.7",
+    "scikit-learn": "1.9.1",
+    "cpu_logicas": 16
+  },
+  "mediciones": [
+    {
+      "factor": 1,
+      "alumnos": 100,
+      "sesiones": 1500,
+      "filas_con_features": 1200,
+      "s_generar": 0.03,
+      "s_features": 0.44,
+      "s_validacion_cruzada": 2.44,
+      "s_total": 2.96,
+      "f1_macro": 0.797,
+      "memoria_pico_mb": null,
+      "total_respecto_a_1x": 1.0
+    },
+    {
+      "factor": 5,
+      "alumnos": 500,
+      "sesiones": 7500,
+      "filas_con_features": 6000,
+      "s_generar": 0.16,
+      "s_features": 2.18,
+      "s_validacion_cruzada": 3.07,
+      "s_total": 5.45,
+      "f1_macro": 0.814,
+      "memoria_pico_mb": null,
+      "total_respecto_a_1x": 1.8
+    },
+    {
+      "factor": 10,
+      "alumnos": 1000,
+      "sesiones": 15000,
+      "filas_con_features": 12000,
+      "s_generar": 0.33,
+      "s_features": 4.35,
+      "s_validacion_cruzada": 4.26,
+      "s_total": 8.98,
+      "f1_macro": 0.807,
+      "memoria_pico_mb": null,
+      "total_respecto_a_1x": 3.0
+    }
+  ],
+  "nota": "Sin base de datos: mide generar + features + validación cruzada del RandomForest (cv_predict de src/ml). No mide la carga en PostgreSQL ni la API."
+}

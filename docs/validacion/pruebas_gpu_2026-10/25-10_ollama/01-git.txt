@@ -1,0 +1,4 @@
+﻿Cloning into 'C:\Users\<usuario>\social-sim-chat-nf3'...
+Switched to a new branch 'integracion/pr-1-a-6'
+branch 'integracion/pr-1-a-6' set up to track 'origin/integracion/pr-1-a-6'.
+224791e Merge remote-tracking branch 'origin/chore/requirements-nf2' into orden

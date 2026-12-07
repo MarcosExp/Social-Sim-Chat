@@ -1,0 +1,19 @@
+﻿/health: status=ok db=ok llm=ok modelo=qwen3:14b
+Conversación a8058b5b-0b5d-4d75-97cd-c3bd9df122cd · Metáfora con Mona · alumno sim-001
+
+ # nodo  eval  total s  ollama s  carga s  cola s  tok in  respuesta del bot
+ 1 a2       -     0.01         -        -       -       -  '¿Te apetece que juguemos un poco antes de empezar?'
+ 2 M1       -     0.01         -        -       -       -  '¡Genial! Vamos entonces con nuestro juego de palabras de sie'
+ 3 M1       0     8.11      8.09     6.21    0.00     596  'Gracias por tu respuesta, Mona. Vamos a intentarlo otra vez\n'
+ 4 M2       0     1.42      1.39     0.01    0.00     679  'No te preocupes, Mona. Vamos a intentarlo otra vez juntas\nHo'
+ 5 M2       0     1.89      1.87     0.00    0.00     567  'Gracias por tu respuesta, Mona. Vamos a seguir practicando j'
+ 6 M3       0     1.57      1.55     0.00    0.00     657  'Gracias por tu respuesta, Mona. Vamos a seguir practicando j'
+ 7 M3       0     1.91      1.89     0.00    0.00     557  'Gracias por tu respuesta, Mona. Vamos a seguir practicando j'
+ 8 M4       0     1.61      1.59     0.00    0.00     640  'Gracias por tu respuesta, Mona. Vamos a seguir practicando j'
+ 9 M4       1     1.82      1.80     0.01    0.00     593  'Gracias por tu respuesta. Seguimos trabajando juntos\nLa sang'
+10 fin      0     1.42      1.40     0.00    0.00     675  'No te preocupes, Mona. Vamos a seguir intentándolo juntas\nHo'
+
+Turnos sin LLM (apertura): 2 · con LLM: 8 · estado final: terminada
+Primer turno con LLM: 8.11 s (incluye carga del modelo en VRAM)
+Régimen caliente: mediana 1.61 s · máx 1.91 s · peor turno global 8.11 s
+✓ Prueba de humo superada.

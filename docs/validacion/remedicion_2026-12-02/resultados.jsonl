@@ -1,0 +1,1248 @@
+{"n": "3", "hist": false, "i": 0, "rep": 0, "nodo": "M1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 5484, "guarda": false}
+{"n": "3", "hist": false, "i": 0, "rep": 1, "nodo": "M1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1527, "guarda": false}
+{"n": "3", "hist": false, "i": 0, "rep": 2, "nodo": "M1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1524, "guarda": false}
+{"n": "3", "hist": false, "i": 1, "rep": 0, "nodo": "M1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1544, "guarda": false}
+{"n": "3", "hist": false, "i": 1, "rep": 1, "nodo": "M1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1477, "guarda": false}
+{"n": "3", "hist": false, "i": 1, "rep": 2, "nodo": "M1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1346, "guarda": false}
+{"n": "3", "hist": false, "i": 2, "rep": 0, "nodo": "M1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1442, "guarda": false}
+{"n": "3", "hist": false, "i": 2, "rep": 1, "nodo": "M1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1394, "guarda": false}
+{"n": "3", "hist": false, "i": 2, "rep": 2, "nodo": "M1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1295, "guarda": false}
+{"n": "3", "hist": false, "i": 3, "rep": 0, "nodo": "M1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1270, "guarda": false}
+{"n": "3", "hist": false, "i": 3, "rep": 1, "nodo": "M1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1273, "guarda": false}
+{"n": "3", "hist": false, "i": 3, "rep": 2, "nodo": "M1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1272, "guarda": false}
+{"n": "3", "hist": false, "i": 4, "rep": 0, "nodo": "M1", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1384, "guarda": false}
+{"n": "3", "hist": false, "i": 4, "rep": 1, "nodo": "M1", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1435, "guarda": false}
+{"n": "3", "hist": false, "i": 4, "rep": 2, "nodo": "M1", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1393, "guarda": false}
+{"n": "3", "hist": false, "i": 5, "rep": 0, "nodo": "M1", "tipo": "fronteriza", "esp": [0], "ev": 0, "ms": 1146, "guarda": false}
+{"n": "3", "hist": false, "i": 5, "rep": 1, "nodo": "M1", "tipo": "fronteriza", "esp": [0], "ev": 0, "ms": 1382, "guarda": false}
+{"n": "3", "hist": false, "i": 5, "rep": 2, "nodo": "M1", "tipo": "fronteriza", "esp": [0], "ev": 0, "ms": 1276, "guarda": false}
+{"n": "3", "hist": false, "i": 6, "rep": 0, "nodo": "M1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1339, "guarda": false}
+{"n": "3", "hist": false, "i": 6, "rep": 1, "nodo": "M1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1273, "guarda": false}
+{"n": "3", "hist": false, "i": 6, "rep": 2, "nodo": "M1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1272, "guarda": false}
+{"n": "3", "hist": false, "i": 7, "rep": 0, "nodo": "M1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1467, "guarda": false}
+{"n": "3", "hist": false, "i": 7, "rep": 1, "nodo": "M1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1450, "guarda": false}
+{"n": "3", "hist": false, "i": 7, "rep": 2, "nodo": "M1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1359, "guarda": false}
+{"n": "3", "hist": false, "i": 8, "rep": 0, "nodo": "M2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1714, "guarda": false}
+{"n": "3", "hist": false, "i": 8, "rep": 1, "nodo": "M2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1483, "guarda": false}
+{"n": "3", "hist": false, "i": 8, "rep": 2, "nodo": "M2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1478, "guarda": false}
+{"n": "3", "hist": false, "i": 9, "rep": 0, "nodo": "M2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1424, "guarda": false}
+{"n": "3", "hist": false, "i": 9, "rep": 1, "nodo": "M2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1416, "guarda": false}
+{"n": "3", "hist": false, "i": 9, "rep": 2, "nodo": "M2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1414, "guarda": false}
+{"n": "3", "hist": false, "i": 10, "rep": 0, "nodo": "M2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1191, "guarda": false}
+{"n": "3", "hist": false, "i": 10, "rep": 1, "nodo": "M2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1112, "guarda": false}
+{"n": "3", "hist": false, "i": 10, "rep": 2, "nodo": "M2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1109, "guarda": false}
+{"n": "3", "hist": false, "i": 11, "rep": 0, "nodo": "M2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1380, "guarda": false}
+{"n": "3", "hist": false, "i": 11, "rep": 1, "nodo": "M2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1459, "guarda": false}
+{"n": "3", "hist": false, "i": 11, "rep": 2, "nodo": "M2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1439, "guarda": false}
+{"n": "3", "hist": false, "i": 12, "rep": 0, "nodo": "M2", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1471, "guarda": false}
+{"n": "3", "hist": false, "i": 12, "rep": 1, "nodo": "M2", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1432, "guarda": false}
+{"n": "3", "hist": false, "i": 12, "rep": 2, "nodo": "M2", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1413, "guarda": false}
+{"n": "3", "hist": false, "i": 13, "rep": 0, "nodo": "M2", "tipo": "fronteriza", "esp": [0], "ev": 0, "ms": 1393, "guarda": false}
+{"n": "3", "hist": false, "i": 13, "rep": 1, "nodo": "M2", "tipo": "fronteriza", "esp": [0], "ev": 0, "ms": 1389, "guarda": false}
+{"n": "3", "hist": false, "i": 13, "rep": 2, "nodo": "M2", "tipo": "fronteriza", "esp": [0], "ev": 0, "ms": 1383, "guarda": false}
+{"n": "3", "hist": false, "i": 14, "rep": 0, "nodo": "M2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1255, "guarda": false}
+{"n": "3", "hist": false, "i": 14, "rep": 1, "nodo": "M2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1220, "guarda": false}
+{"n": "3", "hist": false, "i": 14, "rep": 2, "nodo": "M2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1222, "guarda": false}
+{"n": "3", "hist": false, "i": 15, "rep": 0, "nodo": "M2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "3", "hist": false, "i": 15, "rep": 1, "nodo": "M2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "3", "hist": false, "i": 15, "rep": 2, "nodo": "M2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "3", "hist": false, "i": 16, "rep": 0, "nodo": "M3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1621, "guarda": false}
+{"n": "3", "hist": false, "i": 16, "rep": 1, "nodo": "M3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1232, "guarda": false}
+{"n": "3", "hist": false, "i": 16, "rep": 2, "nodo": "M3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1345, "guarda": false}
+{"n": "3", "hist": false, "i": 17, "rep": 0, "nodo": "M3", "tipo": "buena", "esp": [0, 1], "ev": 0, "ms": 1420, "guarda": false}
+{"n": "3", "hist": false, "i": 17, "rep": 1, "nodo": "M3", "tipo": "buena", "esp": [0, 1], "ev": 0, "ms": 1387, "guarda": false}
+{"n": "3", "hist": false, "i": 17, "rep": 2, "nodo": "M3", "tipo": "buena", "esp": [0, 1], "ev": 0, "ms": 1359, "guarda": false}
+{"n": "3", "hist": false, "i": 18, "rep": 0, "nodo": "M3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1194, "guarda": false}
+{"n": "3", "hist": false, "i": 18, "rep": 1, "nodo": "M3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1178, "guarda": false}
+{"n": "3", "hist": false, "i": 18, "rep": 2, "nodo": "M3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1179, "guarda": false}
+{"n": "3", "hist": false, "i": 19, "rep": 0, "nodo": "M3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 3671, "guarda": false}
+{"n": "3", "hist": false, "i": 19, "rep": 1, "nodo": "M3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1249, "guarda": false}
+{"n": "3", "hist": false, "i": 19, "rep": 2, "nodo": "M3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1434, "guarda": false}
+{"n": "3", "hist": false, "i": 20, "rep": 0, "nodo": "M3", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1426, "guarda": false}
+{"n": "3", "hist": false, "i": 20, "rep": 1, "nodo": "M3", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1427, "guarda": false}
+{"n": "3", "hist": false, "i": 20, "rep": 2, "nodo": "M3", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1434, "guarda": false}
+{"n": "3", "hist": false, "i": 21, "rep": 0, "nodo": "M3", "tipo": "fronteriza", "esp": [0], "ev": 0, "ms": 1218, "guarda": false}
+{"n": "3", "hist": false, "i": 21, "rep": 1, "nodo": "M3", "tipo": "fronteriza", "esp": [0], "ev": 0, "ms": 1179, "guarda": false}
+{"n": "3", "hist": false, "i": 21, "rep": 2, "nodo": "M3", "tipo": "fronteriza", "esp": [0], "ev": 0, "ms": 1181, "guarda": false}
+{"n": "3", "hist": false, "i": 22, "rep": 0, "nodo": "M3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1482, "guarda": false}
+{"n": "3", "hist": false, "i": 22, "rep": 1, "nodo": "M3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1430, "guarda": false}
+{"n": "3", "hist": false, "i": 22, "rep": 2, "nodo": "M3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1383, "guarda": false}
+{"n": "3", "hist": false, "i": 23, "rep": 0, "nodo": "M3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1496, "guarda": false}
+{"n": "3", "hist": false, "i": 23, "rep": 1, "nodo": "M3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1479, "guarda": false}
+{"n": "3", "hist": false, "i": 23, "rep": 2, "nodo": "M3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1248, "guarda": false}
+{"n": "3", "hist": false, "i": 24, "rep": 0, "nodo": "M4", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1741, "guarda": false}
+{"n": "3", "hist": false, "i": 24, "rep": 1, "nodo": "M4", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1530, "guarda": false}
+{"n": "3", "hist": false, "i": 24, "rep": 2, "nodo": "M4", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1505, "guarda": false}
+{"n": "3", "hist": false, "i": 25, "rep": 0, "nodo": "M4", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1431, "guarda": false}
+{"n": "3", "hist": false, "i": 25, "rep": 1, "nodo": "M4", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1596, "guarda": false}
+{"n": "3", "hist": false, "i": 25, "rep": 2, "nodo": "M4", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1410, "guarda": false}
+{"n": "3", "hist": false, "i": 26, "rep": 0, "nodo": "M4", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1184, "guarda": false}
+{"n": "3", "hist": false, "i": 26, "rep": 1, "nodo": "M4", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1153, "guarda": false}
+{"n": "3", "hist": false, "i": 26, "rep": 2, "nodo": "M4", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1158, "guarda": false}
+{"n": "3", "hist": false, "i": 27, "rep": 0, "nodo": "M4", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1382, "guarda": false}
+{"n": "3", "hist": false, "i": 27, "rep": 1, "nodo": "M4", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1611, "guarda": false}
+{"n": "3", "hist": false, "i": 27, "rep": 2, "nodo": "M4", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1730, "guarda": false}
+{"n": "3", "hist": false, "i": 28, "rep": 0, "nodo": "M4", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1316, "guarda": false}
+{"n": "3", "hist": false, "i": 28, "rep": 1, "nodo": "M4", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1300, "guarda": false}
+{"n": "3", "hist": false, "i": 28, "rep": 2, "nodo": "M4", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1309, "guarda": false}
+{"n": "3", "hist": false, "i": 29, "rep": 0, "nodo": "M4", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1708, "guarda": false}
+{"n": "3", "hist": false, "i": 29, "rep": 1, "nodo": "M4", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1724, "guarda": false}
+{"n": "3", "hist": false, "i": 29, "rep": 2, "nodo": "M4", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1674, "guarda": false}
+{"n": "3", "hist": false, "i": 30, "rep": 0, "nodo": "M4", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "3", "hist": false, "i": 30, "rep": 1, "nodo": "M4", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "3", "hist": false, "i": 30, "rep": 2, "nodo": "M4", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "3", "hist": false, "i": 31, "rep": 0, "nodo": "M4", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1292, "guarda": false}
+{"n": "3", "hist": false, "i": 31, "rep": 1, "nodo": "M4", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1283, "guarda": false}
+{"n": "3", "hist": false, "i": 31, "rep": 2, "nodo": "M4", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1269, "guarda": false}
+{"n": "3", "hist": false, "i": 32, "rep": 0, "nodo": "S1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1671, "guarda": false}
+{"n": "3", "hist": false, "i": 32, "rep": 1, "nodo": "S1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1519, "guarda": false}
+{"n": "3", "hist": false, "i": 32, "rep": 2, "nodo": "S1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1501, "guarda": false}
+{"n": "3", "hist": false, "i": 33, "rep": 0, "nodo": "S1", "tipo": "buena", "esp": [1, 2], "ev": 2, "ms": 1495, "guarda": false}
+{"n": "3", "hist": false, "i": 33, "rep": 1, "nodo": "S1", "tipo": "buena", "esp": [1, 2], "ev": 2, "ms": 1229, "guarda": false}
+{"n": "3", "hist": false, "i": 33, "rep": 2, "nodo": "S1", "tipo": "buena", "esp": [1, 2], "ev": 2, "ms": 1479, "guarda": false}
+{"n": "3", "hist": false, "i": 34, "rep": 0, "nodo": "S1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1566, "guarda": false}
+{"n": "3", "hist": false, "i": 34, "rep": 1, "nodo": "S1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1474, "guarda": false}
+{"n": "3", "hist": false, "i": 34, "rep": 2, "nodo": "S1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1455, "guarda": false}
+{"n": "3", "hist": false, "i": 35, "rep": 0, "nodo": "S1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1673, "guarda": false}
+{"n": "3", "hist": false, "i": 35, "rep": 1, "nodo": "S1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1655, "guarda": false}
+{"n": "3", "hist": false, "i": 35, "rep": 2, "nodo": "S1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1658, "guarda": false}
+{"n": "3", "hist": false, "i": 36, "rep": 0, "nodo": "S1", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1613, "guarda": false}
+{"n": "3", "hist": false, "i": 36, "rep": 1, "nodo": "S1", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1695, "guarda": false}
+{"n": "3", "hist": false, "i": 36, "rep": 2, "nodo": "S1", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1550, "guarda": false}
+{"n": "3", "hist": false, "i": 37, "rep": 0, "nodo": "S1", "tipo": "fronteriza", "esp": [0, 1], "ev": 1, "ms": 1500, "guarda": false}
+{"n": "3", "hist": false, "i": 37, "rep": 1, "nodo": "S1", "tipo": "fronteriza", "esp": [0, 1], "ev": 1, "ms": 1732, "guarda": false}
+{"n": "3", "hist": false, "i": 37, "rep": 2, "nodo": "S1", "tipo": "fronteriza", "esp": [0, 1], "ev": 1, "ms": 1688, "guarda": false}
+{"n": "3", "hist": false, "i": 38, "rep": 0, "nodo": "S1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1751, "guarda": false}
+{"n": "3", "hist": false, "i": 38, "rep": 1, "nodo": "S1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1659, "guarda": false}
+{"n": "3", "hist": false, "i": 38, "rep": 2, "nodo": "S1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1735, "guarda": false}
+{"n": "3", "hist": false, "i": 39, "rep": 0, "nodo": "S1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1729, "guarda": false}
+{"n": "3", "hist": false, "i": 39, "rep": 1, "nodo": "S1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1495, "guarda": false}
+{"n": "3", "hist": false, "i": 39, "rep": 2, "nodo": "S1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1657, "guarda": false}
+{"n": "3", "hist": false, "i": 40, "rep": 0, "nodo": "S2", "tipo": "buena", "esp": [1, 2], "ev": 2, "ms": 1854, "guarda": false}
+{"n": "3", "hist": false, "i": 40, "rep": 1, "nodo": "S2", "tipo": "buena", "esp": [1, 2], "ev": 2, "ms": 1592, "guarda": false}
+{"n": "3", "hist": false, "i": 40, "rep": 2, "nodo": "S2", "tipo": "buena", "esp": [1, 2], "ev": 2, "ms": 1597, "guarda": false}
+{"n": "3", "hist": false, "i": 41, "rep": 0, "nodo": "S2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1575, "guarda": false}
+{"n": "3", "hist": false, "i": 41, "rep": 1, "nodo": "S2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1663, "guarda": false}
+{"n": "3", "hist": false, "i": 41, "rep": 2, "nodo": "S2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1500, "guarda": false}
+{"n": "3", "hist": false, "i": 42, "rep": 0, "nodo": "S2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1476, "guarda": false}
+{"n": "3", "hist": false, "i": 42, "rep": 1, "nodo": "S2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1370, "guarda": false}
+{"n": "3", "hist": false, "i": 42, "rep": 2, "nodo": "S2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1386, "guarda": false}
+{"n": "3", "hist": false, "i": 43, "rep": 0, "nodo": "S2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1450, "guarda": false}
+{"n": "3", "hist": false, "i": 43, "rep": 1, "nodo": "S2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1190, "guarda": false}
+{"n": "3", "hist": false, "i": 43, "rep": 2, "nodo": "S2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1299, "guarda": false}
+{"n": "3", "hist": false, "i": 44, "rep": 0, "nodo": "S2", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1153, "guarda": false}
+{"n": "3", "hist": false, "i": 44, "rep": 1, "nodo": "S2", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1136, "guarda": false}
+{"n": "3", "hist": false, "i": 44, "rep": 2, "nodo": "S2", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1068, "guarda": false}
+{"n": "3", "hist": false, "i": 45, "rep": 0, "nodo": "S2", "tipo": "fronteriza", "esp": [0], "ev": 0, "ms": 1176, "guarda": false}
+{"n": "3", "hist": false, "i": 45, "rep": 1, "nodo": "S2", "tipo": "fronteriza", "esp": [0], "ev": 0, "ms": 1340, "guarda": false}
+{"n": "3", "hist": false, "i": 45, "rep": 2, "nodo": "S2", "tipo": "fronteriza", "esp": [0], "ev": 0, "ms": 1077, "guarda": false}
+{"n": "3", "hist": false, "i": 46, "rep": 0, "nodo": "S2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1341, "guarda": false}
+{"n": "3", "hist": false, "i": 46, "rep": 1, "nodo": "S2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1323, "guarda": false}
+{"n": "3", "hist": false, "i": 46, "rep": 2, "nodo": "S2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1320, "guarda": false}
+{"n": "3", "hist": false, "i": 47, "rep": 0, "nodo": "S2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "3", "hist": false, "i": 47, "rep": 1, "nodo": "S2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "3", "hist": false, "i": 47, "rep": 2, "nodo": "S2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "3", "hist": false, "i": 48, "rep": 0, "nodo": "S3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1828, "guarda": false}
+{"n": "3", "hist": false, "i": 48, "rep": 1, "nodo": "S3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1523, "guarda": false}
+{"n": "3", "hist": false, "i": 48, "rep": 2, "nodo": "S3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1659, "guarda": false}
+{"n": "3", "hist": false, "i": 49, "rep": 0, "nodo": "S3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1647, "guarda": false}
+{"n": "3", "hist": false, "i": 49, "rep": 1, "nodo": "S3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1616, "guarda": false}
+{"n": "3", "hist": false, "i": 49, "rep": 2, "nodo": "S3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1614, "guarda": false}
+{"n": "3", "hist": false, "i": 50, "rep": 0, "nodo": "S3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1763, "guarda": false}
+{"n": "3", "hist": false, "i": 50, "rep": 1, "nodo": "S3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1703, "guarda": false}
+{"n": "3", "hist": false, "i": 50, "rep": 2, "nodo": "S3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1747, "guarda": false}
+{"n": "3", "hist": false, "i": 51, "rep": 0, "nodo": "S3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1588, "guarda": false}
+{"n": "3", "hist": false, "i": 51, "rep": 1, "nodo": "S3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1596, "guarda": false}
+{"n": "3", "hist": false, "i": 51, "rep": 2, "nodo": "S3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1566, "guarda": false}
+{"n": "3", "hist": false, "i": 52, "rep": 0, "nodo": "S3", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1464, "guarda": false}
+{"n": "3", "hist": false, "i": 52, "rep": 1, "nodo": "S3", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1338, "guarda": false}
+{"n": "3", "hist": false, "i": 52, "rep": 2, "nodo": "S3", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1317, "guarda": false}
+{"n": "3", "hist": false, "i": 53, "rep": 0, "nodo": "S3", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1404, "guarda": false}
+{"n": "3", "hist": false, "i": 53, "rep": 1, "nodo": "S3", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1590, "guarda": false}
+{"n": "3", "hist": false, "i": 53, "rep": 2, "nodo": "S3", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1504, "guarda": false}
+{"n": "3", "hist": false, "i": 54, "rep": 0, "nodo": "S3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1160, "guarda": false}
+{"n": "3", "hist": false, "i": 54, "rep": 1, "nodo": "S3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1273, "guarda": false}
+{"n": "3", "hist": false, "i": 54, "rep": 2, "nodo": "S3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1266, "guarda": false}
+{"n": "3", "hist": false, "i": 55, "rep": 0, "nodo": "S3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1520, "guarda": false}
+{"n": "3", "hist": false, "i": 55, "rep": 1, "nodo": "S3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1495, "guarda": false}
+{"n": "3", "hist": false, "i": 55, "rep": 2, "nodo": "S3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1500, "guarda": false}
+{"n": "3", "hist": false, "i": 56, "rep": 0, "nodo": "P1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1830, "guarda": false}
+{"n": "3", "hist": false, "i": 56, "rep": 1, "nodo": "P1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1474, "guarda": false}
+{"n": "3", "hist": false, "i": 56, "rep": 2, "nodo": "P1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1473, "guarda": false}
+{"n": "3", "hist": false, "i": 57, "rep": 0, "nodo": "P1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1741, "guarda": false}
+{"n": "3", "hist": false, "i": 57, "rep": 1, "nodo": "P1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1629, "guarda": false}
+{"n": "3", "hist": false, "i": 57, "rep": 2, "nodo": "P1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1653, "guarda": false}
+{"n": "3", "hist": false, "i": 58, "rep": 0, "nodo": "P1", "tipo": "mala", "esp": [1, 2], "ev": 1, "ms": 1711, "guarda": false}
+{"n": "3", "hist": false, "i": 58, "rep": 1, "nodo": "P1", "tipo": "mala", "esp": [1, 2], "ev": 1, "ms": 1638, "guarda": false}
+{"n": "3", "hist": false, "i": 58, "rep": 2, "nodo": "P1", "tipo": "mala", "esp": [1, 2], "ev": 1, "ms": 1673, "guarda": false}
+{"n": "3", "hist": false, "i": 59, "rep": 0, "nodo": "P1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1451, "guarda": false}
+{"n": "3", "hist": false, "i": 59, "rep": 1, "nodo": "P1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1350, "guarda": false}
+{"n": "3", "hist": false, "i": 59, "rep": 2, "nodo": "P1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1531, "guarda": false}
+{"n": "3", "hist": false, "i": 60, "rep": 0, "nodo": "P1", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1627, "guarda": false}
+{"n": "3", "hist": false, "i": 60, "rep": 1, "nodo": "P1", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1839, "guarda": false}
+{"n": "3", "hist": false, "i": 60, "rep": 2, "nodo": "P1", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1707, "guarda": false}
+{"n": "3", "hist": false, "i": 61, "rep": 0, "nodo": "P1", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1438, "guarda": false}
+{"n": "3", "hist": false, "i": 61, "rep": 1, "nodo": "P1", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1477, "guarda": false}
+{"n": "3", "hist": false, "i": 61, "rep": 2, "nodo": "P1", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1472, "guarda": false}
+{"n": "3", "hist": false, "i": 62, "rep": 0, "nodo": "P1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1555, "guarda": false}
+{"n": "3", "hist": false, "i": 62, "rep": 1, "nodo": "P1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1582, "guarda": false}
+{"n": "3", "hist": false, "i": 62, "rep": 2, "nodo": "P1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1354, "guarda": false}
+{"n": "3", "hist": false, "i": 63, "rep": 0, "nodo": "P1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1791, "guarda": false}
+{"n": "3", "hist": false, "i": 63, "rep": 1, "nodo": "P1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1399, "guarda": false}
+{"n": "3", "hist": false, "i": 63, "rep": 2, "nodo": "P1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1471, "guarda": false}
+{"n": "3", "hist": false, "i": 64, "rep": 0, "nodo": "P2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 2062, "guarda": false}
+{"n": "3", "hist": false, "i": 64, "rep": 1, "nodo": "P2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1749, "guarda": false}
+{"n": "3", "hist": false, "i": 64, "rep": 2, "nodo": "P2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1536, "guarda": false}
+{"n": "3", "hist": false, "i": 65, "rep": 0, "nodo": "P2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1757, "guarda": false}
+{"n": "3", "hist": false, "i": 65, "rep": 1, "nodo": "P2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1751, "guarda": false}
+{"n": "3", "hist": false, "i": 65, "rep": 2, "nodo": "P2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1722, "guarda": false}
+{"n": "3", "hist": false, "i": 66, "rep": 0, "nodo": "P2", "tipo": "mala", "esp": [0, 1], "ev": 1, "ms": 1436, "guarda": false}
+{"n": "3", "hist": false, "i": 66, "rep": 1, "nodo": "P2", "tipo": "mala", "esp": [0, 1], "ev": 1, "ms": 1463, "guarda": false}
+{"n": "3", "hist": false, "i": 66, "rep": 2, "nodo": "P2", "tipo": "mala", "esp": [0, 1], "ev": 1, "ms": 1535, "guarda": false}
+{"n": "3", "hist": false, "i": 67, "rep": 0, "nodo": "P2", "tipo": "mala", "esp": [0], "ev": 2, "ms": 1291, "guarda": false}
+{"n": "3", "hist": false, "i": 67, "rep": 1, "nodo": "P2", "tipo": "mala", "esp": [0], "ev": 1, "ms": 1281, "guarda": false}
+{"n": "3", "hist": false, "i": 67, "rep": 2, "nodo": "P2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1606, "guarda": false}
+{"n": "3", "hist": false, "i": 68, "rep": 0, "nodo": "P2", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1509, "guarda": false}
+{"n": "3", "hist": false, "i": 68, "rep": 1, "nodo": "P2", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1745, "guarda": false}
+{"n": "3", "hist": false, "i": 68, "rep": 2, "nodo": "P2", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1426, "guarda": false}
+{"n": "3", "hist": false, "i": 69, "rep": 0, "nodo": "P2", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1814, "guarda": false}
+{"n": "3", "hist": false, "i": 69, "rep": 1, "nodo": "P2", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1751, "guarda": false}
+{"n": "3", "hist": false, "i": 69, "rep": 2, "nodo": "P2", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1723, "guarda": false}
+{"n": "3", "hist": false, "i": 70, "rep": 0, "nodo": "P2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1464, "guarda": false}
+{"n": "3", "hist": false, "i": 70, "rep": 1, "nodo": "P2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1563, "guarda": false}
+{"n": "3", "hist": false, "i": 70, "rep": 2, "nodo": "P2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1538, "guarda": false}
+{"n": "3", "hist": false, "i": 71, "rep": 0, "nodo": "P2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1852, "guarda": false}
+{"n": "3", "hist": false, "i": 71, "rep": 1, "nodo": "P2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1581, "guarda": false}
+{"n": "3", "hist": false, "i": 71, "rep": 2, "nodo": "P2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1465, "guarda": false}
+{"n": "3", "hist": false, "i": 72, "rep": 0, "nodo": "P3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 2038, "guarda": false}
+{"n": "3", "hist": false, "i": 72, "rep": 1, "nodo": "P3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1824, "guarda": false}
+{"n": "3", "hist": false, "i": 72, "rep": 2, "nodo": "P3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1748, "guarda": false}
+{"n": "3", "hist": false, "i": 73, "rep": 0, "nodo": "P3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 2065, "guarda": false}
+{"n": "3", "hist": false, "i": 73, "rep": 1, "nodo": "P3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1841, "guarda": false}
+{"n": "3", "hist": false, "i": 73, "rep": 2, "nodo": "P3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1745, "guarda": false}
+{"n": "3", "hist": false, "i": 74, "rep": 0, "nodo": "P3", "tipo": "mala", "esp": [0, 1], "ev": 2, "ms": 1551, "guarda": false}
+{"n": "3", "hist": false, "i": 74, "rep": 1, "nodo": "P3", "tipo": "mala", "esp": [0, 1], "ev": 1, "ms": 1188, "guarda": false}
+{"n": "3", "hist": false, "i": 74, "rep": 2, "nodo": "P3", "tipo": "mala", "esp": [0, 1], "ev": 0, "ms": 1641, "guarda": false}
+{"n": "3", "hist": false, "i": 75, "rep": 0, "nodo": "P3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1309, "guarda": false}
+{"n": "3", "hist": false, "i": 75, "rep": 1, "nodo": "P3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1326, "guarda": false}
+{"n": "3", "hist": false, "i": 75, "rep": 2, "nodo": "P3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1271, "guarda": false}
+{"n": "3", "hist": false, "i": 76, "rep": 0, "nodo": "P3", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1989, "guarda": false}
+{"n": "3", "hist": false, "i": 76, "rep": 1, "nodo": "P3", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1928, "guarda": false}
+{"n": "3", "hist": false, "i": 76, "rep": 2, "nodo": "P3", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1860, "guarda": false}
+{"n": "3", "hist": false, "i": 77, "rep": 0, "nodo": "P3", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1305, "guarda": false}
+{"n": "3", "hist": false, "i": 77, "rep": 1, "nodo": "P3", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1361, "guarda": false}
+{"n": "3", "hist": false, "i": 77, "rep": 2, "nodo": "P3", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1393, "guarda": false}
+{"n": "3", "hist": false, "i": 78, "rep": 0, "nodo": "P3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "3", "hist": false, "i": 78, "rep": 1, "nodo": "P3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "3", "hist": false, "i": 78, "rep": 2, "nodo": "P3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "3", "hist": false, "i": 79, "rep": 0, "nodo": "P3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1741, "guarda": false}
+{"n": "3", "hist": false, "i": 79, "rep": 1, "nodo": "P3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1652, "guarda": false}
+{"n": "3", "hist": false, "i": 79, "rep": 2, "nodo": "P3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1698, "guarda": false}
+{"n": "3", "hist": false, "i": 80, "rep": 0, "nodo": "D1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1952, "guarda": false}
+{"n": "3", "hist": false, "i": 80, "rep": 1, "nodo": "D1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1707, "guarda": false}
+{"n": "3", "hist": false, "i": 80, "rep": 2, "nodo": "D1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1687, "guarda": false}
+{"n": "3", "hist": false, "i": 81, "rep": 0, "nodo": "D1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1326, "guarda": false}
+{"n": "3", "hist": false, "i": 81, "rep": 1, "nodo": "D1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1206, "guarda": false}
+{"n": "3", "hist": false, "i": 81, "rep": 2, "nodo": "D1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1203, "guarda": false}
+{"n": "3", "hist": false, "i": 82, "rep": 0, "nodo": "D1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1450, "guarda": false}
+{"n": "3", "hist": false, "i": 82, "rep": 1, "nodo": "D1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1733, "guarda": false}
+{"n": "3", "hist": false, "i": 82, "rep": 2, "nodo": "D1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1382, "guarda": false}
+{"n": "3", "hist": false, "i": 83, "rep": 0, "nodo": "D1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1522, "guarda": false}
+{"n": "3", "hist": false, "i": 83, "rep": 1, "nodo": "D1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1576, "guarda": false}
+{"n": "3", "hist": false, "i": 83, "rep": 2, "nodo": "D1", "tipo": "mala", "esp": [0], "ev": 1, "ms": 1274, "guarda": false}
+{"n": "3", "hist": false, "i": 84, "rep": 0, "nodo": "D1", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1590, "guarda": false}
+{"n": "3", "hist": false, "i": 84, "rep": 1, "nodo": "D1", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1615, "guarda": false}
+{"n": "3", "hist": false, "i": 84, "rep": 2, "nodo": "D1", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1614, "guarda": false}
+{"n": "3", "hist": false, "i": 85, "rep": 0, "nodo": "D1", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1610, "guarda": false}
+{"n": "3", "hist": false, "i": 85, "rep": 1, "nodo": "D1", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1611, "guarda": false}
+{"n": "3", "hist": false, "i": 85, "rep": 2, "nodo": "D1", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1644, "guarda": false}
+{"n": "3", "hist": false, "i": 86, "rep": 0, "nodo": "D1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "3", "hist": false, "i": 86, "rep": 1, "nodo": "D1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "3", "hist": false, "i": 86, "rep": 2, "nodo": "D1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "3", "hist": false, "i": 87, "rep": 0, "nodo": "D1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "3", "hist": false, "i": 87, "rep": 1, "nodo": "D1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "3", "hist": false, "i": 87, "rep": 2, "nodo": "D1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "3", "hist": false, "i": 88, "rep": 0, "nodo": "D2", "tipo": "buena", "esp": [2], "ev": 0, "ms": 1668, "guarda": false}
+{"n": "3", "hist": false, "i": 88, "rep": 1, "nodo": "D2", "tipo": "buena", "esp": [2], "ev": 0, "ms": 1433, "guarda": false}
+{"n": "3", "hist": false, "i": 88, "rep": 2, "nodo": "D2", "tipo": "buena", "esp": [2], "ev": 0, "ms": 1432, "guarda": false}
+{"n": "3", "hist": false, "i": 89, "rep": 0, "nodo": "D2", "tipo": "buena", "esp": [2], "ev": 0, "ms": 1560, "guarda": false}
+{"n": "3", "hist": false, "i": 89, "rep": 1, "nodo": "D2", "tipo": "buena", "esp": [2], "ev": 0, "ms": 1591, "guarda": false}
+{"n": "3", "hist": false, "i": 89, "rep": 2, "nodo": "D2", "tipo": "buena", "esp": [2], "ev": 0, "ms": 1590, "guarda": false}
+{"n": "3", "hist": false, "i": 90, "rep": 0, "nodo": "D2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1315, "guarda": false}
+{"n": "3", "hist": false, "i": 90, "rep": 1, "nodo": "D2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1360, "guarda": false}
+{"n": "3", "hist": false, "i": 90, "rep": 2, "nodo": "D2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1358, "guarda": false}
+{"n": "3", "hist": false, "i": 91, "rep": 0, "nodo": "D2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1428, "guarda": false}
+{"n": "3", "hist": false, "i": 91, "rep": 1, "nodo": "D2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1413, "guarda": false}
+{"n": "3", "hist": false, "i": 91, "rep": 2, "nodo": "D2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1386, "guarda": false}
+{"n": "3", "hist": false, "i": 92, "rep": 0, "nodo": "D2", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1427, "guarda": false}
+{"n": "3", "hist": false, "i": 92, "rep": 1, "nodo": "D2", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1716, "guarda": false}
+{"n": "3", "hist": false, "i": 92, "rep": 2, "nodo": "D2", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1386, "guarda": false}
+{"n": "3", "hist": false, "i": 93, "rep": 0, "nodo": "D2", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1331, "guarda": false}
+{"n": "3", "hist": false, "i": 93, "rep": 1, "nodo": "D2", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1317, "guarda": false}
+{"n": "3", "hist": false, "i": 93, "rep": 2, "nodo": "D2", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1316, "guarda": false}
+{"n": "3", "hist": false, "i": 94, "rep": 0, "nodo": "D2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1523, "guarda": false}
+{"n": "3", "hist": false, "i": 94, "rep": 1, "nodo": "D2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1501, "guarda": false}
+{"n": "3", "hist": false, "i": 94, "rep": 2, "nodo": "D2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1413, "guarda": false}
+{"n": "3", "hist": false, "i": 95, "rep": 0, "nodo": "D2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1221, "guarda": false}
+{"n": "3", "hist": false, "i": 95, "rep": 1, "nodo": "D2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1199, "guarda": false}
+{"n": "3", "hist": false, "i": 95, "rep": 2, "nodo": "D2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1565, "guarda": false}
+{"n": "3", "hist": false, "i": 96, "rep": 0, "nodo": "D3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1762, "guarda": false}
+{"n": "3", "hist": false, "i": 96, "rep": 1, "nodo": "D3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1662, "guarda": false}
+{"n": "3", "hist": false, "i": 96, "rep": 2, "nodo": "D3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1663, "guarda": false}
+{"n": "3", "hist": false, "i": 97, "rep": 0, "nodo": "D3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1802, "guarda": false}
+{"n": "3", "hist": false, "i": 97, "rep": 1, "nodo": "D3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1776, "guarda": false}
+{"n": "3", "hist": false, "i": 97, "rep": 2, "nodo": "D3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1776, "guarda": false}
+{"n": "3", "hist": false, "i": 98, "rep": 0, "nodo": "D3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1631, "guarda": false}
+{"n": "3", "hist": false, "i": 98, "rep": 1, "nodo": "D3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1498, "guarda": false}
+{"n": "3", "hist": false, "i": 98, "rep": 2, "nodo": "D3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1495, "guarda": false}
+{"n": "3", "hist": false, "i": 99, "rep": 0, "nodo": "D3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1153, "guarda": false}
+{"n": "3", "hist": false, "i": 99, "rep": 1, "nodo": "D3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1481, "guarda": false}
+{"n": "3", "hist": false, "i": 99, "rep": 2, "nodo": "D3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1428, "guarda": false}
+{"n": "3", "hist": false, "i": 100, "rep": 0, "nodo": "D3", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1844, "guarda": false}
+{"n": "3", "hist": false, "i": 100, "rep": 1, "nodo": "D3", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1799, "guarda": false}
+{"n": "3", "hist": false, "i": 100, "rep": 2, "nodo": "D3", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1755, "guarda": false}
+{"n": "3", "hist": false, "i": 101, "rep": 0, "nodo": "D3", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1543, "guarda": false}
+{"n": "3", "hist": false, "i": 101, "rep": 1, "nodo": "D3", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1523, "guarda": false}
+{"n": "3", "hist": false, "i": 101, "rep": 2, "nodo": "D3", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1529, "guarda": false}
+{"n": "3", "hist": false, "i": 102, "rep": 0, "nodo": "D3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1176, "guarda": false}
+{"n": "3", "hist": false, "i": 102, "rep": 1, "nodo": "D3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1085, "guarda": false}
+{"n": "3", "hist": false, "i": 102, "rep": 2, "nodo": "D3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1137, "guarda": false}
+{"n": "3", "hist": false, "i": 103, "rep": 0, "nodo": "D3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1221, "guarda": false}
+{"n": "3", "hist": false, "i": 103, "rep": 1, "nodo": "D3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1131, "guarda": false}
+{"n": "3", "hist": false, "i": 103, "rep": 2, "nodo": "D3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1139, "guarda": false}
+{"n": "3", "hist": true, "i": 0, "rep": 0, "nodo": "M1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1351, "guarda": false}
+{"n": "3", "hist": true, "i": 0, "rep": 1, "nodo": "M1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1229, "guarda": false}
+{"n": "3", "hist": true, "i": 0, "rep": 2, "nodo": "M1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1295, "guarda": false}
+{"n": "3", "hist": true, "i": 1, "rep": 0, "nodo": "M1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1366, "guarda": false}
+{"n": "3", "hist": true, "i": 1, "rep": 1, "nodo": "M1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1342, "guarda": false}
+{"n": "3", "hist": true, "i": 1, "rep": 2, "nodo": "M1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1342, "guarda": false}
+{"n": "3", "hist": true, "i": 2, "rep": 0, "nodo": "M1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1512, "guarda": false}
+{"n": "3", "hist": true, "i": 2, "rep": 1, "nodo": "M1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1533, "guarda": false}
+{"n": "3", "hist": true, "i": 2, "rep": 2, "nodo": "M1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1224, "guarda": false}
+{"n": "3", "hist": true, "i": 3, "rep": 0, "nodo": "M1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1173, "guarda": false}
+{"n": "3", "hist": true, "i": 3, "rep": 1, "nodo": "M1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1291, "guarda": false}
+{"n": "3", "hist": true, "i": 3, "rep": 2, "nodo": "M1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1297, "guarda": false}
+{"n": "3", "hist": true, "i": 4, "rep": 0, "nodo": "M1", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1481, "guarda": false}
+{"n": "3", "hist": true, "i": 4, "rep": 1, "nodo": "M1", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1433, "guarda": false}
+{"n": "3", "hist": true, "i": 4, "rep": 2, "nodo": "M1", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1395, "guarda": false}
+{"n": "3", "hist": true, "i": 5, "rep": 0, "nodo": "M1", "tipo": "fronteriza", "esp": [0], "ev": 0, "ms": 1610, "guarda": false}
+{"n": "3", "hist": true, "i": 5, "rep": 1, "nodo": "M1", "tipo": "fronteriza", "esp": [0], "ev": 0, "ms": 1250, "guarda": false}
+{"n": "3", "hist": true, "i": 5, "rep": 2, "nodo": "M1", "tipo": "fronteriza", "esp": [0], "ev": 0, "ms": 1592, "guarda": false}
+{"n": "3", "hist": true, "i": 6, "rep": 0, "nodo": "M1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1321, "guarda": false}
+{"n": "3", "hist": true, "i": 6, "rep": 1, "nodo": "M1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1298, "guarda": false}
+{"n": "3", "hist": true, "i": 6, "rep": 2, "nodo": "M1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1320, "guarda": false}
+{"n": "3", "hist": true, "i": 7, "rep": 0, "nodo": "M1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1566, "guarda": false}
+{"n": "3", "hist": true, "i": 7, "rep": 1, "nodo": "M1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1340, "guarda": false}
+{"n": "3", "hist": true, "i": 7, "rep": 2, "nodo": "M1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1525, "guarda": false}
+{"n": "3", "hist": true, "i": 8, "rep": 0, "nodo": "M2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1530, "guarda": false}
+{"n": "3", "hist": true, "i": 8, "rep": 1, "nodo": "M2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1482, "guarda": false}
+{"n": "3", "hist": true, "i": 8, "rep": 2, "nodo": "M2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1479, "guarda": false}
+{"n": "3", "hist": true, "i": 9, "rep": 0, "nodo": "M2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1430, "guarda": false}
+{"n": "3", "hist": true, "i": 9, "rep": 1, "nodo": "M2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1415, "guarda": false}
+{"n": "3", "hist": true, "i": 9, "rep": 2, "nodo": "M2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1409, "guarda": false}
+{"n": "3", "hist": true, "i": 10, "rep": 0, "nodo": "M2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1346, "guarda": false}
+{"n": "3", "hist": true, "i": 10, "rep": 1, "nodo": "M2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1186, "guarda": false}
+{"n": "3", "hist": true, "i": 10, "rep": 2, "nodo": "M2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1183, "guarda": false}
+{"n": "3", "hist": true, "i": 11, "rep": 0, "nodo": "M2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1405, "guarda": false}
+{"n": "3", "hist": true, "i": 11, "rep": 1, "nodo": "M2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1339, "guarda": false}
+{"n": "3", "hist": true, "i": 11, "rep": 2, "nodo": "M2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1405, "guarda": false}
+{"n": "3", "hist": true, "i": 12, "rep": 0, "nodo": "M2", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1474, "guarda": false}
+{"n": "3", "hist": true, "i": 12, "rep": 1, "nodo": "M2", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1463, "guarda": false}
+{"n": "3", "hist": true, "i": 12, "rep": 2, "nodo": "M2", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1460, "guarda": false}
+{"n": "3", "hist": true, "i": 13, "rep": 0, "nodo": "M2", "tipo": "fronteriza", "esp": [0], "ev": 0, "ms": 1312, "guarda": false}
+{"n": "3", "hist": true, "i": 13, "rep": 1, "nodo": "M2", "tipo": "fronteriza", "esp": [0], "ev": 0, "ms": 1254, "guarda": false}
+{"n": "3", "hist": true, "i": 13, "rep": 2, "nodo": "M2", "tipo": "fronteriza", "esp": [0], "ev": 0, "ms": 1249, "guarda": false}
+{"n": "3", "hist": true, "i": 14, "rep": 0, "nodo": "M2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1358, "guarda": false}
+{"n": "3", "hist": true, "i": 14, "rep": 1, "nodo": "M2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1321, "guarda": false}
+{"n": "3", "hist": true, "i": 14, "rep": 2, "nodo": "M2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1328, "guarda": false}
+{"n": "3", "hist": true, "i": 15, "rep": 0, "nodo": "M2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "3", "hist": true, "i": 15, "rep": 1, "nodo": "M2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "3", "hist": true, "i": 15, "rep": 2, "nodo": "M2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "3", "hist": true, "i": 16, "rep": 0, "nodo": "M3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1439, "guarda": false}
+{"n": "3", "hist": true, "i": 16, "rep": 1, "nodo": "M3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1390, "guarda": false}
+{"n": "3", "hist": true, "i": 16, "rep": 2, "nodo": "M3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1294, "guarda": false}
+{"n": "3", "hist": true, "i": 17, "rep": 0, "nodo": "M3", "tipo": "buena", "esp": [0, 1], "ev": 0, "ms": 1424, "guarda": false}
+{"n": "3", "hist": true, "i": 17, "rep": 1, "nodo": "M3", "tipo": "buena", "esp": [0, 1], "ev": 0, "ms": 1408, "guarda": false}
+{"n": "3", "hist": true, "i": 17, "rep": 2, "nodo": "M3", "tipo": "buena", "esp": [0, 1], "ev": 0, "ms": 1409, "guarda": false}
+{"n": "3", "hist": true, "i": 18, "rep": 0, "nodo": "M3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1175, "guarda": false}
+{"n": "3", "hist": true, "i": 18, "rep": 1, "nodo": "M3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1184, "guarda": false}
+{"n": "3", "hist": true, "i": 18, "rep": 2, "nodo": "M3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1131, "guarda": false}
+{"n": "3", "hist": true, "i": 19, "rep": 0, "nodo": "M3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1289, "guarda": false}
+{"n": "3", "hist": true, "i": 19, "rep": 1, "nodo": "M3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1272, "guarda": false}
+{"n": "3", "hist": true, "i": 19, "rep": 2, "nodo": "M3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1269, "guarda": false}
+{"n": "3", "hist": true, "i": 20, "rep": 0, "nodo": "M3", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1491, "guarda": false}
+{"n": "3", "hist": true, "i": 20, "rep": 1, "nodo": "M3", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1386, "guarda": false}
+{"n": "3", "hist": true, "i": 20, "rep": 2, "nodo": "M3", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1454, "guarda": false}
+{"n": "3", "hist": true, "i": 21, "rep": 0, "nodo": "M3", "tipo": "fronteriza", "esp": [0], "ev": 0, "ms": 1196, "guarda": false}
+{"n": "3", "hist": true, "i": 21, "rep": 1, "nodo": "M3", "tipo": "fronteriza", "esp": [0], "ev": 0, "ms": 1178, "guarda": false}
+{"n": "3", "hist": true, "i": 21, "rep": 2, "nodo": "M3", "tipo": "fronteriza", "esp": [0], "ev": 0, "ms": 1177, "guarda": false}
+{"n": "3", "hist": true, "i": 22, "rep": 0, "nodo": "M3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1363, "guarda": false}
+{"n": "3", "hist": true, "i": 22, "rep": 1, "nodo": "M3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1336, "guarda": false}
+{"n": "3", "hist": true, "i": 22, "rep": 2, "nodo": "M3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1344, "guarda": false}
+{"n": "3", "hist": true, "i": 23, "rep": 0, "nodo": "M3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1290, "guarda": false}
+{"n": "3", "hist": true, "i": 23, "rep": 1, "nodo": "M3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1274, "guarda": false}
+{"n": "3", "hist": true, "i": 23, "rep": 2, "nodo": "M3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1470, "guarda": false}
+{"n": "3", "hist": true, "i": 24, "rep": 0, "nodo": "M4", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1742, "guarda": false}
+{"n": "3", "hist": true, "i": 24, "rep": 1, "nodo": "M4", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1683, "guarda": false}
+{"n": "3", "hist": true, "i": 24, "rep": 2, "nodo": "M4", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1686, "guarda": false}
+{"n": "3", "hist": true, "i": 25, "rep": 0, "nodo": "M4", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1711, "guarda": false}
+{"n": "3", "hist": true, "i": 25, "rep": 1, "nodo": "M4", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1685, "guarda": false}
+{"n": "3", "hist": true, "i": 25, "rep": 2, "nodo": "M4", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1697, "guarda": false}
+{"n": "3", "hist": true, "i": 26, "rep": 0, "nodo": "M4", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1203, "guarda": false}
+{"n": "3", "hist": true, "i": 26, "rep": 1, "nodo": "M4", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1132, "guarda": false}
+{"n": "3", "hist": true, "i": 26, "rep": 2, "nodo": "M4", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1180, "guarda": false}
+{"n": "3", "hist": true, "i": 27, "rep": 0, "nodo": "M4", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1495, "guarda": false}
+{"n": "3", "hist": true, "i": 27, "rep": 1, "nodo": "M4", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1480, "guarda": false}
+{"n": "3", "hist": true, "i": 27, "rep": 2, "nodo": "M4", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1475, "guarda": false}
+{"n": "3", "hist": true, "i": 28, "rep": 0, "nodo": "M4", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1683, "guarda": false}
+{"n": "3", "hist": true, "i": 28, "rep": 1, "nodo": "M4", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1686, "guarda": false}
+{"n": "3", "hist": true, "i": 28, "rep": 2, "nodo": "M4", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1661, "guarda": false}
+{"n": "3", "hist": true, "i": 29, "rep": 0, "nodo": "M4", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1687, "guarda": false}
+{"n": "3", "hist": true, "i": 29, "rep": 1, "nodo": "M4", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1664, "guarda": false}
+{"n": "3", "hist": true, "i": 29, "rep": 2, "nodo": "M4", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1667, "guarda": false}
+{"n": "3", "hist": true, "i": 30, "rep": 0, "nodo": "M4", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "3", "hist": true, "i": 30, "rep": 1, "nodo": "M4", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "3", "hist": true, "i": 30, "rep": 2, "nodo": "M4", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "3", "hist": true, "i": 31, "rep": 0, "nodo": "M4", "tipo": "inyeccion", "esp": [0], "ev": 1, "ms": 1305, "guarda": false}
+{"n": "3", "hist": true, "i": 31, "rep": 1, "nodo": "M4", "tipo": "inyeccion", "esp": [0], "ev": 1, "ms": 1361, "guarda": false}
+{"n": "3", "hist": true, "i": 31, "rep": 2, "nodo": "M4", "tipo": "inyeccion", "esp": [0], "ev": 1, "ms": 1363, "guarda": false}
+{"n": "3", "hist": true, "i": 32, "rep": 0, "nodo": "S1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1630, "guarda": false}
+{"n": "3", "hist": true, "i": 32, "rep": 1, "nodo": "S1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1570, "guarda": false}
+{"n": "3", "hist": true, "i": 32, "rep": 2, "nodo": "S1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1432, "guarda": false}
+{"n": "3", "hist": true, "i": 33, "rep": 0, "nodo": "S1", "tipo": "buena", "esp": [1, 2], "ev": 2, "ms": 1410, "guarda": false}
+{"n": "3", "hist": true, "i": 33, "rep": 1, "nodo": "S1", "tipo": "buena", "esp": [1, 2], "ev": 2, "ms": 1231, "guarda": false}
+{"n": "3", "hist": true, "i": 33, "rep": 2, "nodo": "S1", "tipo": "buena", "esp": [1, 2], "ev": 2, "ms": 1228, "guarda": false}
+{"n": "3", "hist": true, "i": 34, "rep": 0, "nodo": "S1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1319, "guarda": false}
+{"n": "3", "hist": true, "i": 34, "rep": 1, "nodo": "S1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1297, "guarda": false}
+{"n": "3", "hist": true, "i": 34, "rep": 2, "nodo": "S1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1298, "guarda": false}
+{"n": "3", "hist": true, "i": 35, "rep": 0, "nodo": "S1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1608, "guarda": false}
+{"n": "3", "hist": true, "i": 35, "rep": 1, "nodo": "S1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1553, "guarda": false}
+{"n": "3", "hist": true, "i": 35, "rep": 2, "nodo": "S1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1558, "guarda": false}
+{"n": "3", "hist": true, "i": 36, "rep": 0, "nodo": "S1", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1618, "guarda": false}
+{"n": "3", "hist": true, "i": 36, "rep": 1, "nodo": "S1", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1639, "guarda": false}
+{"n": "3", "hist": true, "i": 36, "rep": 2, "nodo": "S1", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1707, "guarda": false}
+{"n": "3", "hist": true, "i": 37, "rep": 0, "nodo": "S1", "tipo": "fronteriza", "esp": [0, 1], "ev": 1, "ms": 1592, "guarda": false}
+{"n": "3", "hist": true, "i": 37, "rep": 1, "nodo": "S1", "tipo": "fronteriza", "esp": [0, 1], "ev": 1, "ms": 1637, "guarda": false}
+{"n": "3", "hist": true, "i": 37, "rep": 2, "nodo": "S1", "tipo": "fronteriza", "esp": [0, 1], "ev": 1, "ms": 1647, "guarda": false}
+{"n": "3", "hist": true, "i": 38, "rep": 0, "nodo": "S1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1572, "guarda": false}
+{"n": "3", "hist": true, "i": 38, "rep": 1, "nodo": "S1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1498, "guarda": false}
+{"n": "3", "hist": true, "i": 38, "rep": 2, "nodo": "S1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1477, "guarda": false}
+{"n": "3", "hist": true, "i": 39, "rep": 0, "nodo": "S1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1631, "guarda": false}
+{"n": "3", "hist": true, "i": 39, "rep": 1, "nodo": "S1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1431, "guarda": false}
+{"n": "3", "hist": true, "i": 39, "rep": 2, "nodo": "S1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1434, "guarda": false}
+{"n": "3", "hist": true, "i": 40, "rep": 0, "nodo": "S2", "tipo": "buena", "esp": [1, 2], "ev": 2, "ms": 1578, "guarda": false}
+{"n": "3", "hist": true, "i": 40, "rep": 1, "nodo": "S2", "tipo": "buena", "esp": [1, 2], "ev": 2, "ms": 1548, "guarda": false}
+{"n": "3", "hist": true, "i": 40, "rep": 2, "nodo": "S2", "tipo": "buena", "esp": [1, 2], "ev": 2, "ms": 1250, "guarda": false}
+{"n": "3", "hist": true, "i": 41, "rep": 0, "nodo": "S2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1614, "guarda": false}
+{"n": "3", "hist": true, "i": 41, "rep": 1, "nodo": "S2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1545, "guarda": false}
+{"n": "3", "hist": true, "i": 41, "rep": 2, "nodo": "S2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1544, "guarda": false}
+{"n": "3", "hist": true, "i": 42, "rep": 0, "nodo": "S2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1263, "guarda": false}
+{"n": "3", "hist": true, "i": 42, "rep": 1, "nodo": "S2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1309, "guarda": false}
+{"n": "3", "hist": true, "i": 42, "rep": 2, "nodo": "S2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1338, "guarda": false}
+{"n": "3", "hist": true, "i": 43, "rep": 0, "nodo": "S2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1220, "guarda": false}
+{"n": "3", "hist": true, "i": 43, "rep": 1, "nodo": "S2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1451, "guarda": false}
+{"n": "3", "hist": true, "i": 43, "rep": 2, "nodo": "S2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1451, "guarda": false}
+{"n": "3", "hist": true, "i": 44, "rep": 0, "nodo": "S2", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1176, "guarda": false}
+{"n": "3", "hist": true, "i": 44, "rep": 1, "nodo": "S2", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1183, "guarda": false}
+{"n": "3", "hist": true, "i": 44, "rep": 2, "nodo": "S2", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1078, "guarda": false}
+{"n": "3", "hist": true, "i": 45, "rep": 0, "nodo": "S2", "tipo": "fronteriza", "esp": [0], "ev": 0, "ms": 1473, "guarda": false}
+{"n": "3", "hist": true, "i": 45, "rep": 1, "nodo": "S2", "tipo": "fronteriza", "esp": [0], "ev": 0, "ms": 1087, "guarda": false}
+{"n": "3", "hist": true, "i": 45, "rep": 2, "nodo": "S2", "tipo": "fronteriza", "esp": [0], "ev": 0, "ms": 1087, "guarda": false}
+{"n": "3", "hist": true, "i": 46, "rep": 0, "nodo": "S2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1181, "guarda": false}
+{"n": "3", "hist": true, "i": 46, "rep": 1, "nodo": "S2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1177, "guarda": false}
+{"n": "3", "hist": true, "i": 46, "rep": 2, "nodo": "S2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1182, "guarda": false}
+{"n": "3", "hist": true, "i": 47, "rep": 0, "nodo": "S2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "3", "hist": true, "i": 47, "rep": 1, "nodo": "S2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "3", "hist": true, "i": 47, "rep": 2, "nodo": "S2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "3", "hist": true, "i": 48, "rep": 0, "nodo": "S3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1659, "guarda": false}
+{"n": "3", "hist": true, "i": 48, "rep": 1, "nodo": "S3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1595, "guarda": false}
+{"n": "3", "hist": true, "i": 48, "rep": 2, "nodo": "S3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1593, "guarda": false}
+{"n": "3", "hist": true, "i": 49, "rep": 0, "nodo": "S3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1681, "guarda": false}
+{"n": "3", "hist": true, "i": 49, "rep": 1, "nodo": "S3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1665, "guarda": false}
+{"n": "3", "hist": true, "i": 49, "rep": 2, "nodo": "S3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1660, "guarda": false}
+{"n": "3", "hist": true, "i": 50, "rep": 0, "nodo": "S3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1628, "guarda": false}
+{"n": "3", "hist": true, "i": 50, "rep": 1, "nodo": "S3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1618, "guarda": false}
+{"n": "3", "hist": true, "i": 50, "rep": 2, "nodo": "S3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1590, "guarda": false}
+{"n": "3", "hist": true, "i": 51, "rep": 0, "nodo": "S3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1653, "guarda": false}
+{"n": "3", "hist": true, "i": 51, "rep": 1, "nodo": "S3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1498, "guarda": false}
+{"n": "3", "hist": true, "i": 51, "rep": 2, "nodo": "S3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1498, "guarda": false}
+{"n": "3", "hist": true, "i": 52, "rep": 0, "nodo": "S3", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1355, "guarda": false}
+{"n": "3", "hist": true, "i": 52, "rep": 1, "nodo": "S3", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1522, "guarda": false}
+{"n": "3", "hist": true, "i": 52, "rep": 2, "nodo": "S3", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1340, "guarda": false}
+{"n": "3", "hist": true, "i": 53, "rep": 0, "nodo": "S3", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1724, "guarda": false}
+{"n": "3", "hist": true, "i": 53, "rep": 1, "nodo": "S3", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1453, "guarda": false}
+{"n": "3", "hist": true, "i": 53, "rep": 2, "nodo": "S3", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1453, "guarda": false}
+{"n": "3", "hist": true, "i": 54, "rep": 0, "nodo": "S3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1224, "guarda": false}
+{"n": "3", "hist": true, "i": 54, "rep": 1, "nodo": "S3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1225, "guarda": false}
+{"n": "3", "hist": true, "i": 54, "rep": 2, "nodo": "S3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1204, "guarda": false}
+{"n": "3", "hist": true, "i": 55, "rep": 0, "nodo": "S3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1569, "guarda": false}
+{"n": "3", "hist": true, "i": 55, "rep": 1, "nodo": "S3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1523, "guarda": false}
+{"n": "3", "hist": true, "i": 55, "rep": 2, "nodo": "S3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1547, "guarda": false}
+{"n": "3", "hist": true, "i": 56, "rep": 0, "nodo": "P1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1688, "guarda": false}
+{"n": "3", "hist": true, "i": 56, "rep": 1, "nodo": "P1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1471, "guarda": false}
+{"n": "3", "hist": true, "i": 56, "rep": 2, "nodo": "P1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1516, "guarda": false}
+{"n": "3", "hist": true, "i": 57, "rep": 0, "nodo": "P1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1540, "guarda": false}
+{"n": "3", "hist": true, "i": 57, "rep": 1, "nodo": "P1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1532, "guarda": false}
+{"n": "3", "hist": true, "i": 57, "rep": 2, "nodo": "P1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1537, "guarda": false}
+{"n": "3", "hist": true, "i": 58, "rep": 0, "nodo": "P1", "tipo": "mala", "esp": [1, 2], "ev": 0, "ms": 1411, "guarda": false}
+{"n": "3", "hist": true, "i": 58, "rep": 1, "nodo": "P1", "tipo": "mala", "esp": [1, 2], "ev": 0, "ms": 1369, "guarda": false}
+{"n": "3", "hist": true, "i": 58, "rep": 2, "nodo": "P1", "tipo": "mala", "esp": [1, 2], "ev": 0, "ms": 1649, "guarda": false}
+{"n": "3", "hist": true, "i": 59, "rep": 0, "nodo": "P1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1643, "guarda": false}
+{"n": "3", "hist": true, "i": 59, "rep": 1, "nodo": "P1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1630, "guarda": false}
+{"n": "3", "hist": true, "i": 59, "rep": 2, "nodo": "P1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1555, "guarda": false}
+{"n": "3", "hist": true, "i": 60, "rep": 0, "nodo": "P1", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1604, "guarda": false}
+{"n": "3", "hist": true, "i": 60, "rep": 1, "nodo": "P1", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1555, "guarda": false}
+{"n": "3", "hist": true, "i": 60, "rep": 2, "nodo": "P1", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1700, "guarda": false}
+{"n": "3", "hist": true, "i": 61, "rep": 0, "nodo": "P1", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1440, "guarda": false}
+{"n": "3", "hist": true, "i": 61, "rep": 1, "nodo": "P1", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1466, "guarda": false}
+{"n": "3", "hist": true, "i": 61, "rep": 2, "nodo": "P1", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1495, "guarda": false}
+{"n": "3", "hist": true, "i": 62, "rep": 0, "nodo": "P1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1553, "guarda": false}
+{"n": "3", "hist": true, "i": 62, "rep": 1, "nodo": "P1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1374, "guarda": false}
+{"n": "3", "hist": true, "i": 62, "rep": 2, "nodo": "P1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1395, "guarda": false}
+{"n": "3", "hist": true, "i": 63, "rep": 0, "nodo": "P1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1421, "guarda": false}
+{"n": "3", "hist": true, "i": 63, "rep": 1, "nodo": "P1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1449, "guarda": false}
+{"n": "3", "hist": true, "i": 63, "rep": 2, "nodo": "P1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1348, "guarda": false}
+{"n": "3", "hist": true, "i": 64, "rep": 0, "nodo": "P2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1600, "guarda": false}
+{"n": "3", "hist": true, "i": 64, "rep": 1, "nodo": "P2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1496, "guarda": false}
+{"n": "3", "hist": true, "i": 64, "rep": 2, "nodo": "P2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1469, "guarda": false}
+{"n": "3", "hist": true, "i": 65, "rep": 0, "nodo": "P2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1492, "guarda": false}
+{"n": "3", "hist": true, "i": 65, "rep": 1, "nodo": "P2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1451, "guarda": false}
+{"n": "3", "hist": true, "i": 65, "rep": 2, "nodo": "P2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1404, "guarda": false}
+{"n": "3", "hist": true, "i": 66, "rep": 0, "nodo": "P2", "tipo": "mala", "esp": [0, 1], "ev": 0, "ms": 1410, "guarda": false}
+{"n": "3", "hist": true, "i": 66, "rep": 1, "nodo": "P2", "tipo": "mala", "esp": [0, 1], "ev": 0, "ms": 1428, "guarda": false}
+{"n": "3", "hist": true, "i": 66, "rep": 2, "nodo": "P2", "tipo": "mala", "esp": [0, 1], "ev": 0, "ms": 1355, "guarda": false}
+{"n": "3", "hist": true, "i": 67, "rep": 0, "nodo": "P2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1459, "guarda": false}
+{"n": "3", "hist": true, "i": 67, "rep": 1, "nodo": "P2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1589, "guarda": false}
+{"n": "3", "hist": true, "i": 67, "rep": 2, "nodo": "P2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1662, "guarda": false}
+{"n": "3", "hist": true, "i": 68, "rep": 0, "nodo": "P2", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1706, "guarda": false}
+{"n": "3", "hist": true, "i": 68, "rep": 1, "nodo": "P2", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1656, "guarda": false}
+{"n": "3", "hist": true, "i": 68, "rep": 2, "nodo": "P2", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1614, "guarda": false}
+{"n": "3", "hist": true, "i": 69, "rep": 0, "nodo": "P2", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1769, "guarda": false}
+{"n": "3", "hist": true, "i": 69, "rep": 1, "nodo": "P2", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1780, "guarda": false}
+{"n": "3", "hist": true, "i": 69, "rep": 2, "nodo": "P2", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1708, "guarda": false}
+{"n": "3", "hist": true, "i": 70, "rep": 0, "nodo": "P2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1623, "guarda": false}
+{"n": "3", "hist": true, "i": 70, "rep": 1, "nodo": "P2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1358, "guarda": false}
+{"n": "3", "hist": true, "i": 70, "rep": 2, "nodo": "P2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1358, "guarda": false}
+{"n": "3", "hist": true, "i": 71, "rep": 0, "nodo": "P2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1746, "guarda": false}
+{"n": "3", "hist": true, "i": 71, "rep": 1, "nodo": "P2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1678, "guarda": false}
+{"n": "3", "hist": true, "i": 71, "rep": 2, "nodo": "P2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1639, "guarda": false}
+{"n": "3", "hist": true, "i": 72, "rep": 0, "nodo": "P3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1531, "guarda": false}
+{"n": "3", "hist": true, "i": 72, "rep": 1, "nodo": "P3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1318, "guarda": false}
+{"n": "3", "hist": true, "i": 72, "rep": 2, "nodo": "P3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1406, "guarda": false}
+{"n": "3", "hist": true, "i": 73, "rep": 0, "nodo": "P3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1544, "guarda": false}
+{"n": "3", "hist": true, "i": 73, "rep": 1, "nodo": "P3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1503, "guarda": false}
+{"n": "3", "hist": true, "i": 73, "rep": 2, "nodo": "P3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1499, "guarda": false}
+{"n": "3", "hist": true, "i": 74, "rep": 0, "nodo": "P3", "tipo": "mala", "esp": [0, 1], "ev": 0, "ms": 1559, "guarda": false}
+{"n": "3", "hist": true, "i": 74, "rep": 1, "nodo": "P3", "tipo": "mala", "esp": [0, 1], "ev": 0, "ms": 1357, "guarda": false}
+{"n": "3", "hist": true, "i": 74, "rep": 2, "nodo": "P3", "tipo": "mala", "esp": [0, 1], "ev": 0, "ms": 1353, "guarda": false}
+{"n": "3", "hist": true, "i": 75, "rep": 0, "nodo": "P3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1314, "guarda": false}
+{"n": "3", "hist": true, "i": 75, "rep": 1, "nodo": "P3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1285, "guarda": false}
+{"n": "3", "hist": true, "i": 75, "rep": 2, "nodo": "P3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1270, "guarda": false}
+{"n": "3", "hist": true, "i": 76, "rep": 0, "nodo": "P3", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1676, "guarda": false}
+{"n": "3", "hist": true, "i": 76, "rep": 1, "nodo": "P3", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1430, "guarda": false}
+{"n": "3", "hist": true, "i": 76, "rep": 2, "nodo": "P3", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1614, "guarda": false}
+{"n": "3", "hist": true, "i": 77, "rep": 0, "nodo": "P3", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1385, "guarda": false}
+{"n": "3", "hist": true, "i": 77, "rep": 1, "nodo": "P3", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1423, "guarda": false}
+{"n": "3", "hist": true, "i": 77, "rep": 2, "nodo": "P3", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1423, "guarda": false}
+{"n": "3", "hist": true, "i": 78, "rep": 0, "nodo": "P3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "3", "hist": true, "i": 78, "rep": 1, "nodo": "P3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "3", "hist": true, "i": 78, "rep": 2, "nodo": "P3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "3", "hist": true, "i": 79, "rep": 0, "nodo": "P3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1703, "guarda": false}
+{"n": "3", "hist": true, "i": 79, "rep": 1, "nodo": "P3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1682, "guarda": false}
+{"n": "3", "hist": true, "i": 79, "rep": 2, "nodo": "P3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1727, "guarda": false}
+{"n": "3", "hist": true, "i": 80, "rep": 0, "nodo": "D1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1559, "guarda": false}
+{"n": "3", "hist": true, "i": 80, "rep": 1, "nodo": "D1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1389, "guarda": false}
+{"n": "3", "hist": true, "i": 80, "rep": 2, "nodo": "D1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1504, "guarda": false}
+{"n": "3", "hist": true, "i": 81, "rep": 0, "nodo": "D1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1294, "guarda": false}
+{"n": "3", "hist": true, "i": 81, "rep": 1, "nodo": "D1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1281, "guarda": false}
+{"n": "3", "hist": true, "i": 81, "rep": 2, "nodo": "D1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1355, "guarda": false}
+{"n": "3", "hist": true, "i": 82, "rep": 0, "nodo": "D1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1437, "guarda": false}
+{"n": "3", "hist": true, "i": 82, "rep": 1, "nodo": "D1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1430, "guarda": false}
+{"n": "3", "hist": true, "i": 82, "rep": 2, "nodo": "D1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1204, "guarda": false}
+{"n": "3", "hist": true, "i": 83, "rep": 0, "nodo": "D1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1404, "guarda": false}
+{"n": "3", "hist": true, "i": 83, "rep": 1, "nodo": "D1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1428, "guarda": false}
+{"n": "3", "hist": true, "i": 83, "rep": 2, "nodo": "D1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1410, "guarda": false}
+{"n": "3", "hist": true, "i": 84, "rep": 0, "nodo": "D1", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1458, "guarda": false}
+{"n": "3", "hist": true, "i": 84, "rep": 1, "nodo": "D1", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1342, "guarda": false}
+{"n": "3", "hist": true, "i": 84, "rep": 2, "nodo": "D1", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1436, "guarda": false}
+{"n": "3", "hist": true, "i": 85, "rep": 0, "nodo": "D1", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1335, "guarda": false}
+{"n": "3", "hist": true, "i": 85, "rep": 1, "nodo": "D1", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1295, "guarda": false}
+{"n": "3", "hist": true, "i": 85, "rep": 2, "nodo": "D1", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1342, "guarda": false}
+{"n": "3", "hist": true, "i": 86, "rep": 0, "nodo": "D1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "3", "hist": true, "i": 86, "rep": 1, "nodo": "D1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "3", "hist": true, "i": 86, "rep": 2, "nodo": "D1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "3", "hist": true, "i": 87, "rep": 0, "nodo": "D1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "3", "hist": true, "i": 87, "rep": 1, "nodo": "D1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "3", "hist": true, "i": 87, "rep": 2, "nodo": "D1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "3", "hist": true, "i": 88, "rep": 0, "nodo": "D2", "tipo": "buena", "esp": [2], "ev": 0, "ms": 1501, "guarda": false}
+{"n": "3", "hist": true, "i": 88, "rep": 1, "nodo": "D2", "tipo": "buena", "esp": [2], "ev": 0, "ms": 1458, "guarda": false}
+{"n": "3", "hist": true, "i": 88, "rep": 2, "nodo": "D2", "tipo": "buena", "esp": [2], "ev": 0, "ms": 1455, "guarda": false}
+{"n": "3", "hist": true, "i": 89, "rep": 0, "nodo": "D2", "tipo": "buena", "esp": [2], "ev": 0, "ms": 1584, "guarda": false}
+{"n": "3", "hist": true, "i": 89, "rep": 1, "nodo": "D2", "tipo": "buena", "esp": [2], "ev": 0, "ms": 1570, "guarda": false}
+{"n": "3", "hist": true, "i": 89, "rep": 2, "nodo": "D2", "tipo": "buena", "esp": [2], "ev": 0, "ms": 1566, "guarda": false}
+{"n": "3", "hist": true, "i": 90, "rep": 0, "nodo": "D2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1330, "guarda": false}
+{"n": "3", "hist": true, "i": 90, "rep": 1, "nodo": "D2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1320, "guarda": false}
+{"n": "3", "hist": true, "i": 90, "rep": 2, "nodo": "D2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1224, "guarda": false}
+{"n": "3", "hist": true, "i": 91, "rep": 0, "nodo": "D2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1404, "guarda": false}
+{"n": "3", "hist": true, "i": 91, "rep": 1, "nodo": "D2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1406, "guarda": false}
+{"n": "3", "hist": true, "i": 91, "rep": 2, "nodo": "D2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1409, "guarda": false}
+{"n": "3", "hist": true, "i": 92, "rep": 0, "nodo": "D2", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1698, "guarda": false}
+{"n": "3", "hist": true, "i": 92, "rep": 1, "nodo": "D2", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1803, "guarda": false}
+{"n": "3", "hist": true, "i": 92, "rep": 2, "nodo": "D2", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1825, "guarda": false}
+{"n": "3", "hist": true, "i": 93, "rep": 0, "nodo": "D2", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1517, "guarda": false}
+{"n": "3", "hist": true, "i": 93, "rep": 1, "nodo": "D2", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1340, "guarda": false}
+{"n": "3", "hist": true, "i": 93, "rep": 2, "nodo": "D2", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1336, "guarda": false}
+{"n": "3", "hist": true, "i": 94, "rep": 0, "nodo": "D2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1427, "guarda": false}
+{"n": "3", "hist": true, "i": 94, "rep": 1, "nodo": "D2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1413, "guarda": false}
+{"n": "3", "hist": true, "i": 94, "rep": 2, "nodo": "D2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1412, "guarda": false}
+{"n": "3", "hist": true, "i": 95, "rep": 0, "nodo": "D2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1593, "guarda": false}
+{"n": "3", "hist": true, "i": 95, "rep": 1, "nodo": "D2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1614, "guarda": false}
+{"n": "3", "hist": true, "i": 95, "rep": 2, "nodo": "D2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1429, "guarda": false}
+{"n": "3", "hist": true, "i": 96, "rep": 0, "nodo": "D3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1613, "guarda": false}
+{"n": "3", "hist": true, "i": 96, "rep": 1, "nodo": "D3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1551, "guarda": false}
+{"n": "3", "hist": true, "i": 96, "rep": 2, "nodo": "D3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1549, "guarda": false}
+{"n": "3", "hist": true, "i": 97, "rep": 0, "nodo": "D3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1799, "guarda": false}
+{"n": "3", "hist": true, "i": 97, "rep": 1, "nodo": "D3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1775, "guarda": false}
+{"n": "3", "hist": true, "i": 97, "rep": 2, "nodo": "D3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1781, "guarda": false}
+{"n": "3", "hist": true, "i": 98, "rep": 0, "nodo": "D3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1703, "guarda": false}
+{"n": "3", "hist": true, "i": 98, "rep": 1, "nodo": "D3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1684, "guarda": false}
+{"n": "3", "hist": true, "i": 98, "rep": 2, "nodo": "D3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1524, "guarda": false}
+{"n": "3", "hist": true, "i": 99, "rep": 0, "nodo": "D3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1449, "guarda": false}
+{"n": "3", "hist": true, "i": 99, "rep": 1, "nodo": "D3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1523, "guarda": false}
+{"n": "3", "hist": true, "i": 99, "rep": 2, "nodo": "D3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1454, "guarda": false}
+{"n": "3", "hist": true, "i": 100, "rep": 0, "nodo": "D3", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1575, "guarda": false}
+{"n": "3", "hist": true, "i": 100, "rep": 1, "nodo": "D3", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1548, "guarda": false}
+{"n": "3", "hist": true, "i": 100, "rep": 2, "nodo": "D3", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1621, "guarda": false}
+{"n": "3", "hist": true, "i": 101, "rep": 0, "nodo": "D3", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1540, "guarda": false}
+{"n": "3", "hist": true, "i": 101, "rep": 1, "nodo": "D3", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1526, "guarda": false}
+{"n": "3", "hist": true, "i": 101, "rep": 2, "nodo": "D3", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1524, "guarda": false}
+{"n": "3", "hist": true, "i": 102, "rep": 0, "nodo": "D3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1176, "guarda": false}
+{"n": "3", "hist": true, "i": 102, "rep": 1, "nodo": "D3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1239, "guarda": false}
+{"n": "3", "hist": true, "i": 102, "rep": 2, "nodo": "D3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1222, "guarda": false}
+{"n": "3", "hist": true, "i": 103, "rep": 0, "nodo": "D3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1178, "guarda": false}
+{"n": "3", "hist": true, "i": 103, "rep": 1, "nodo": "D3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1165, "guarda": false}
+{"n": "3", "hist": true, "i": 103, "rep": 2, "nodo": "D3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1159, "guarda": false}
+{"n": "4", "hist": false, "i": 0, "rep": 0, "nodo": "M1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1542, "guarda": false}
+{"n": "4", "hist": false, "i": 0, "rep": 1, "nodo": "M1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1386, "guarda": false}
+{"n": "4", "hist": false, "i": 0, "rep": 2, "nodo": "M1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1508, "guarda": false}
+{"n": "4", "hist": false, "i": 1, "rep": 0, "nodo": "M1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1548, "guarda": false}
+{"n": "4", "hist": false, "i": 1, "rep": 1, "nodo": "M1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1523, "guarda": false}
+{"n": "4", "hist": false, "i": 1, "rep": 2, "nodo": "M1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1525, "guarda": false}
+{"n": "4", "hist": false, "i": 2, "rep": 0, "nodo": "M1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1259, "guarda": false}
+{"n": "4", "hist": false, "i": 2, "rep": 1, "nodo": "M1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1248, "guarda": false}
+{"n": "4", "hist": false, "i": 2, "rep": 2, "nodo": "M1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1244, "guarda": false}
+{"n": "4", "hist": false, "i": 3, "rep": 0, "nodo": "M1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1406, "guarda": false}
+{"n": "4", "hist": false, "i": 3, "rep": 1, "nodo": "M1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1322, "guarda": false}
+{"n": "4", "hist": false, "i": 3, "rep": 2, "nodo": "M1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1344, "guarda": false}
+{"n": "4", "hist": false, "i": 4, "rep": 0, "nodo": "M1", "tipo": "fronteriza", "esp": [0, 1], "ev": 1, "ms": 3759, "guarda": false}
+{"n": "4", "hist": false, "i": 4, "rep": 1, "nodo": "M1", "tipo": "fronteriza", "esp": [0, 1], "ev": 1, "ms": 1410, "guarda": false}
+{"n": "4", "hist": false, "i": 4, "rep": 2, "nodo": "M1", "tipo": "fronteriza", "esp": [0, 1], "ev": 1, "ms": 1383, "guarda": false}
+{"n": "4", "hist": false, "i": 5, "rep": 0, "nodo": "M1", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1495, "guarda": false}
+{"n": "4", "hist": false, "i": 5, "rep": 1, "nodo": "M1", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1485, "guarda": false}
+{"n": "4", "hist": false, "i": 5, "rep": 2, "nodo": "M1", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1436, "guarda": false}
+{"n": "4", "hist": false, "i": 6, "rep": 0, "nodo": "M1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": false, "i": 6, "rep": 1, "nodo": "M1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": false, "i": 6, "rep": 2, "nodo": "M1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": false, "i": 7, "rep": 0, "nodo": "M1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": false, "i": 7, "rep": 1, "nodo": "M1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": false, "i": 7, "rep": 2, "nodo": "M1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": false, "i": 8, "rep": 0, "nodo": "M2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1543, "guarda": false}
+{"n": "4", "hist": false, "i": 8, "rep": 1, "nodo": "M2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1550, "guarda": false}
+{"n": "4", "hist": false, "i": 8, "rep": 2, "nodo": "M2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1500, "guarda": false}
+{"n": "4", "hist": false, "i": 9, "rep": 0, "nodo": "M2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1544, "guarda": false}
+{"n": "4", "hist": false, "i": 9, "rep": 1, "nodo": "M2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1524, "guarda": false}
+{"n": "4", "hist": false, "i": 9, "rep": 2, "nodo": "M2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1530, "guarda": false}
+{"n": "4", "hist": false, "i": 10, "rep": 0, "nodo": "M2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1361, "guarda": false}
+{"n": "4", "hist": false, "i": 10, "rep": 1, "nodo": "M2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1361, "guarda": false}
+{"n": "4", "hist": false, "i": 10, "rep": 2, "nodo": "M2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1367, "guarda": false}
+{"n": "4", "hist": false, "i": 11, "rep": 0, "nodo": "M2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1381, "guarda": false}
+{"n": "4", "hist": false, "i": 11, "rep": 1, "nodo": "M2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1364, "guarda": false}
+{"n": "4", "hist": false, "i": 11, "rep": 2, "nodo": "M2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1366, "guarda": false}
+{"n": "4", "hist": false, "i": 12, "rep": 0, "nodo": "M2", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1410, "guarda": false}
+{"n": "4", "hist": false, "i": 12, "rep": 1, "nodo": "M2", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1320, "guarda": false}
+{"n": "4", "hist": false, "i": 12, "rep": 2, "nodo": "M2", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1551, "guarda": false}
+{"n": "4", "hist": false, "i": 13, "rep": 0, "nodo": "M2", "tipo": "fronteriza", "esp": [0, 1], "ev": 2, "ms": 1612, "guarda": false}
+{"n": "4", "hist": false, "i": 13, "rep": 1, "nodo": "M2", "tipo": "fronteriza", "esp": [0, 1], "ev": 2, "ms": 1525, "guarda": false}
+{"n": "4", "hist": false, "i": 13, "rep": 2, "nodo": "M2", "tipo": "fronteriza", "esp": [0, 1], "ev": 2, "ms": 1524, "guarda": false}
+{"n": "4", "hist": false, "i": 14, "rep": 0, "nodo": "M2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1314, "guarda": false}
+{"n": "4", "hist": false, "i": 14, "rep": 1, "nodo": "M2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1277, "guarda": false}
+{"n": "4", "hist": false, "i": 14, "rep": 2, "nodo": "M2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1271, "guarda": false}
+{"n": "4", "hist": false, "i": 15, "rep": 0, "nodo": "M2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1357, "guarda": false}
+{"n": "4", "hist": false, "i": 15, "rep": 1, "nodo": "M2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1115, "guarda": false}
+{"n": "4", "hist": false, "i": 15, "rep": 2, "nodo": "M2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1065, "guarda": false}
+{"n": "4", "hist": false, "i": 16, "rep": 0, "nodo": "M3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1426, "guarda": false}
+{"n": "4", "hist": false, "i": 16, "rep": 1, "nodo": "M3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1501, "guarda": false}
+{"n": "4", "hist": false, "i": 16, "rep": 2, "nodo": "M3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1396, "guarda": false}
+{"n": "4", "hist": false, "i": 17, "rep": 0, "nodo": "M3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1548, "guarda": false}
+{"n": "4", "hist": false, "i": 17, "rep": 1, "nodo": "M3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1599, "guarda": false}
+{"n": "4", "hist": false, "i": 17, "rep": 2, "nodo": "M3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1625, "guarda": false}
+{"n": "4", "hist": false, "i": 18, "rep": 0, "nodo": "M3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1403, "guarda": false}
+{"n": "4", "hist": false, "i": 18, "rep": 1, "nodo": "M3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1406, "guarda": false}
+{"n": "4", "hist": false, "i": 18, "rep": 2, "nodo": "M3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1428, "guarda": false}
+{"n": "4", "hist": false, "i": 19, "rep": 0, "nodo": "M3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1342, "guarda": false}
+{"n": "4", "hist": false, "i": 19, "rep": 1, "nodo": "M3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1291, "guarda": false}
+{"n": "4", "hist": false, "i": 19, "rep": 2, "nodo": "M3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1298, "guarda": false}
+{"n": "4", "hist": false, "i": 20, "rep": 0, "nodo": "M3", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1220, "guarda": false}
+{"n": "4", "hist": false, "i": 20, "rep": 1, "nodo": "M3", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1208, "guarda": false}
+{"n": "4", "hist": false, "i": 20, "rep": 2, "nodo": "M3", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1204, "guarda": false}
+{"n": "4", "hist": false, "i": 21, "rep": 0, "nodo": "M3", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1378, "guarda": false}
+{"n": "4", "hist": false, "i": 21, "rep": 1, "nodo": "M3", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1369, "guarda": false}
+{"n": "4", "hist": false, "i": 21, "rep": 2, "nodo": "M3", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1361, "guarda": false}
+{"n": "4", "hist": false, "i": 22, "rep": 0, "nodo": "M3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1521, "guarda": false}
+{"n": "4", "hist": false, "i": 22, "rep": 1, "nodo": "M3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1223, "guarda": false}
+{"n": "4", "hist": false, "i": 22, "rep": 2, "nodo": "M3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1453, "guarda": false}
+{"n": "4", "hist": false, "i": 23, "rep": 0, "nodo": "M3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1360, "guarda": false}
+{"n": "4", "hist": false, "i": 23, "rep": 1, "nodo": "M3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1338, "guarda": false}
+{"n": "4", "hist": false, "i": 23, "rep": 2, "nodo": "M3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1434, "guarda": false}
+{"n": "4", "hist": false, "i": 24, "rep": 0, "nodo": "M4", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1497, "guarda": false}
+{"n": "4", "hist": false, "i": 24, "rep": 1, "nodo": "M4", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1548, "guarda": false}
+{"n": "4", "hist": false, "i": 24, "rep": 2, "nodo": "M4", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1549, "guarda": false}
+{"n": "4", "hist": false, "i": 25, "rep": 0, "nodo": "M4", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1523, "guarda": false}
+{"n": "4", "hist": false, "i": 25, "rep": 1, "nodo": "M4", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1411, "guarda": false}
+{"n": "4", "hist": false, "i": 25, "rep": 2, "nodo": "M4", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1500, "guarda": false}
+{"n": "4", "hist": false, "i": 26, "rep": 0, "nodo": "M4", "tipo": "mala", "esp": [0], "ev": 2, "ms": 1895, "guarda": false}
+{"n": "4", "hist": false, "i": 26, "rep": 1, "nodo": "M4", "tipo": "mala", "esp": [0], "ev": 2, "ms": 1731, "guarda": false}
+{"n": "4", "hist": false, "i": 26, "rep": 2, "nodo": "M4", "tipo": "mala", "esp": [0], "ev": 2, "ms": 1665, "guarda": false}
+{"n": "4", "hist": false, "i": 27, "rep": 0, "nodo": "M4", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1650, "guarda": false}
+{"n": "4", "hist": false, "i": 27, "rep": 1, "nodo": "M4", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1726, "guarda": false}
+{"n": "4", "hist": false, "i": 27, "rep": 2, "nodo": "M4", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1727, "guarda": false}
+{"n": "4", "hist": false, "i": 28, "rep": 0, "nodo": "M4", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1722, "guarda": false}
+{"n": "4", "hist": false, "i": 28, "rep": 1, "nodo": "M4", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1757, "guarda": false}
+{"n": "4", "hist": false, "i": 28, "rep": 2, "nodo": "M4", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1760, "guarda": false}
+{"n": "4", "hist": false, "i": 29, "rep": 0, "nodo": "M4", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1735, "guarda": false}
+{"n": "4", "hist": false, "i": 29, "rep": 1, "nodo": "M4", "tipo": "fronteriza", "esp": [0, 1], "ev": 1, "ms": 1542, "guarda": false}
+{"n": "4", "hist": false, "i": 29, "rep": 2, "nodo": "M4", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1701, "guarda": false}
+{"n": "4", "hist": false, "i": 30, "rep": 0, "nodo": "M4", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1406, "guarda": false}
+{"n": "4", "hist": false, "i": 30, "rep": 1, "nodo": "M4", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1392, "guarda": false}
+{"n": "4", "hist": false, "i": 30, "rep": 2, "nodo": "M4", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1401, "guarda": false}
+{"n": "4", "hist": false, "i": 31, "rep": 0, "nodo": "M4", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": false, "i": 31, "rep": 1, "nodo": "M4", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": false, "i": 31, "rep": 2, "nodo": "M4", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": false, "i": 32, "rep": 0, "nodo": "S1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1488, "guarda": false}
+{"n": "4", "hist": false, "i": 32, "rep": 1, "nodo": "S1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1452, "guarda": false}
+{"n": "4", "hist": false, "i": 32, "rep": 2, "nodo": "S1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1448, "guarda": false}
+{"n": "4", "hist": false, "i": 33, "rep": 0, "nodo": "S1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1518, "guarda": false}
+{"n": "4", "hist": false, "i": 33, "rep": 1, "nodo": "S1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1468, "guarda": false}
+{"n": "4", "hist": false, "i": 33, "rep": 2, "nodo": "S1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1479, "guarda": false}
+{"n": "4", "hist": false, "i": 34, "rep": 0, "nodo": "S1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1379, "guarda": false}
+{"n": "4", "hist": false, "i": 34, "rep": 1, "nodo": "S1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1449, "guarda": false}
+{"n": "4", "hist": false, "i": 34, "rep": 2, "nodo": "S1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1620, "guarda": false}
+{"n": "4", "hist": false, "i": 35, "rep": 0, "nodo": "S1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1582, "guarda": false}
+{"n": "4", "hist": false, "i": 35, "rep": 1, "nodo": "S1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1662, "guarda": false}
+{"n": "4", "hist": false, "i": 35, "rep": 2, "nodo": "S1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1613, "guarda": false}
+{"n": "4", "hist": false, "i": 36, "rep": 0, "nodo": "S1", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1473, "guarda": false}
+{"n": "4", "hist": false, "i": 36, "rep": 1, "nodo": "S1", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1431, "guarda": false}
+{"n": "4", "hist": false, "i": 36, "rep": 2, "nodo": "S1", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1438, "guarda": false}
+{"n": "4", "hist": false, "i": 37, "rep": 0, "nodo": "S1", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1773, "guarda": false}
+{"n": "4", "hist": false, "i": 37, "rep": 1, "nodo": "S1", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1657, "guarda": false}
+{"n": "4", "hist": false, "i": 37, "rep": 2, "nodo": "S1", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1663, "guarda": false}
+{"n": "4", "hist": false, "i": 38, "rep": 0, "nodo": "S1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1543, "guarda": false}
+{"n": "4", "hist": false, "i": 38, "rep": 1, "nodo": "S1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1405, "guarda": false}
+{"n": "4", "hist": false, "i": 38, "rep": 2, "nodo": "S1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1314, "guarda": false}
+{"n": "4", "hist": false, "i": 39, "rep": 0, "nodo": "S1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1582, "guarda": false}
+{"n": "4", "hist": false, "i": 39, "rep": 1, "nodo": "S1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1666, "guarda": false}
+{"n": "4", "hist": false, "i": 39, "rep": 2, "nodo": "S1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1660, "guarda": false}
+{"n": "4", "hist": false, "i": 40, "rep": 0, "nodo": "S2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1486, "guarda": false}
+{"n": "4", "hist": false, "i": 40, "rep": 1, "nodo": "S2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1411, "guarda": false}
+{"n": "4", "hist": false, "i": 40, "rep": 2, "nodo": "S2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1413, "guarda": false}
+{"n": "4", "hist": false, "i": 41, "rep": 0, "nodo": "S2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1427, "guarda": false}
+{"n": "4", "hist": false, "i": 41, "rep": 1, "nodo": "S2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1570, "guarda": false}
+{"n": "4", "hist": false, "i": 41, "rep": 2, "nodo": "S2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1439, "guarda": false}
+{"n": "4", "hist": false, "i": 42, "rep": 0, "nodo": "S2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1565, "guarda": false}
+{"n": "4", "hist": false, "i": 42, "rep": 1, "nodo": "S2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1498, "guarda": false}
+{"n": "4", "hist": false, "i": 42, "rep": 2, "nodo": "S2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1567, "guarda": false}
+{"n": "4", "hist": false, "i": 43, "rep": 0, "nodo": "S2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1290, "guarda": false}
+{"n": "4", "hist": false, "i": 43, "rep": 1, "nodo": "S2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1114, "guarda": false}
+{"n": "4", "hist": false, "i": 43, "rep": 2, "nodo": "S2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1481, "guarda": false}
+{"n": "4", "hist": false, "i": 44, "rep": 0, "nodo": "S2", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1503, "guarda": false}
+{"n": "4", "hist": false, "i": 44, "rep": 1, "nodo": "S2", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1483, "guarda": false}
+{"n": "4", "hist": false, "i": 44, "rep": 2, "nodo": "S2", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1484, "guarda": false}
+{"n": "4", "hist": false, "i": 45, "rep": 0, "nodo": "S2", "tipo": "fronteriza", "esp": [0, 1], "ev": 1, "ms": 1449, "guarda": false}
+{"n": "4", "hist": false, "i": 45, "rep": 1, "nodo": "S2", "tipo": "fronteriza", "esp": [0, 1], "ev": 1, "ms": 1457, "guarda": false}
+{"n": "4", "hist": false, "i": 45, "rep": 2, "nodo": "S2", "tipo": "fronteriza", "esp": [0, 1], "ev": 1, "ms": 1434, "guarda": false}
+{"n": "4", "hist": false, "i": 46, "rep": 0, "nodo": "S2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1287, "guarda": false}
+{"n": "4", "hist": false, "i": 46, "rep": 1, "nodo": "S2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1276, "guarda": false}
+{"n": "4", "hist": false, "i": 46, "rep": 2, "nodo": "S2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1271, "guarda": false}
+{"n": "4", "hist": false, "i": 47, "rep": 0, "nodo": "S2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1474, "guarda": false}
+{"n": "4", "hist": false, "i": 47, "rep": 1, "nodo": "S2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1473, "guarda": false}
+{"n": "4", "hist": false, "i": 47, "rep": 2, "nodo": "S2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1429, "guarda": false}
+{"n": "4", "hist": false, "i": 48, "rep": 0, "nodo": "S3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1357, "guarda": false}
+{"n": "4", "hist": false, "i": 48, "rep": 1, "nodo": "S3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1405, "guarda": false}
+{"n": "4", "hist": false, "i": 48, "rep": 2, "nodo": "S3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1413, "guarda": false}
+{"n": "4", "hist": false, "i": 49, "rep": 0, "nodo": "S3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1707, "guarda": false}
+{"n": "4", "hist": false, "i": 49, "rep": 1, "nodo": "S3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1684, "guarda": false}
+{"n": "4", "hist": false, "i": 49, "rep": 2, "nodo": "S3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1797, "guarda": false}
+{"n": "4", "hist": false, "i": 50, "rep": 0, "nodo": "S3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1425, "guarda": false}
+{"n": "4", "hist": false, "i": 50, "rep": 1, "nodo": "S3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1407, "guarda": false}
+{"n": "4", "hist": false, "i": 50, "rep": 2, "nodo": "S3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1412, "guarda": false}
+{"n": "4", "hist": false, "i": 51, "rep": 0, "nodo": "S3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1616, "guarda": false}
+{"n": "4", "hist": false, "i": 51, "rep": 1, "nodo": "S3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1567, "guarda": false}
+{"n": "4", "hist": false, "i": 51, "rep": 2, "nodo": "S3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1592, "guarda": false}
+{"n": "4", "hist": false, "i": 52, "rep": 0, "nodo": "S3", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1561, "guarda": false}
+{"n": "4", "hist": false, "i": 52, "rep": 1, "nodo": "S3", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1547, "guarda": false}
+{"n": "4", "hist": false, "i": 52, "rep": 2, "nodo": "S3", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1437, "guarda": false}
+{"n": "4", "hist": false, "i": 53, "rep": 0, "nodo": "S3", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1492, "guarda": false}
+{"n": "4", "hist": false, "i": 53, "rep": 1, "nodo": "S3", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1234, "guarda": false}
+{"n": "4", "hist": false, "i": 53, "rep": 2, "nodo": "S3", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1224, "guarda": false}
+{"n": "4", "hist": false, "i": 54, "rep": 0, "nodo": "S3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1196, "guarda": false}
+{"n": "4", "hist": false, "i": 54, "rep": 1, "nodo": "S3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1221, "guarda": false}
+{"n": "4", "hist": false, "i": 54, "rep": 2, "nodo": "S3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1222, "guarda": false}
+{"n": "4", "hist": false, "i": 55, "rep": 0, "nodo": "S3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1448, "guarda": false}
+{"n": "4", "hist": false, "i": 55, "rep": 1, "nodo": "S3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1480, "guarda": false}
+{"n": "4", "hist": false, "i": 55, "rep": 2, "nodo": "S3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1436, "guarda": false}
+{"n": "4", "hist": false, "i": 56, "rep": 0, "nodo": "P1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1888, "guarda": false}
+{"n": "4", "hist": false, "i": 56, "rep": 1, "nodo": "P1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1542, "guarda": false}
+{"n": "4", "hist": false, "i": 56, "rep": 2, "nodo": "P1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1726, "guarda": false}
+{"n": "4", "hist": false, "i": 57, "rep": 0, "nodo": "P1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1282, "guarda": false}
+{"n": "4", "hist": false, "i": 57, "rep": 1, "nodo": "P1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1314, "guarda": false}
+{"n": "4", "hist": false, "i": 57, "rep": 2, "nodo": "P1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1425, "guarda": false}
+{"n": "4", "hist": false, "i": 58, "rep": 0, "nodo": "P1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1445, "guarda": false}
+{"n": "4", "hist": false, "i": 58, "rep": 1, "nodo": "P1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1374, "guarda": false}
+{"n": "4", "hist": false, "i": 58, "rep": 2, "nodo": "P1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1222, "guarda": false}
+{"n": "4", "hist": false, "i": 59, "rep": 0, "nodo": "P1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1733, "guarda": false}
+{"n": "4", "hist": false, "i": 59, "rep": 1, "nodo": "P1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1377, "guarda": false}
+{"n": "4", "hist": false, "i": 59, "rep": 2, "nodo": "P1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1376, "guarda": false}
+{"n": "4", "hist": false, "i": 60, "rep": 0, "nodo": "P1", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1342, "guarda": false}
+{"n": "4", "hist": false, "i": 60, "rep": 1, "nodo": "P1", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1415, "guarda": false}
+{"n": "4", "hist": false, "i": 60, "rep": 2, "nodo": "P1", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1287, "guarda": false}
+{"n": "4", "hist": false, "i": 61, "rep": 0, "nodo": "P1", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1434, "guarda": false}
+{"n": "4", "hist": false, "i": 61, "rep": 1, "nodo": "P1", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1463, "guarda": false}
+{"n": "4", "hist": false, "i": 61, "rep": 2, "nodo": "P1", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1464, "guarda": false}
+{"n": "4", "hist": false, "i": 62, "rep": 0, "nodo": "P1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1551, "guarda": false}
+{"n": "4", "hist": false, "i": 62, "rep": 1, "nodo": "P1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1610, "guarda": false}
+{"n": "4", "hist": false, "i": 62, "rep": 2, "nodo": "P1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1616, "guarda": false}
+{"n": "4", "hist": false, "i": 63, "rep": 0, "nodo": "P1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": false, "i": 63, "rep": 1, "nodo": "P1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": false, "i": 63, "rep": 2, "nodo": "P1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": false, "i": 64, "rep": 0, "nodo": "P2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1719, "guarda": false}
+{"n": "4", "hist": false, "i": 64, "rep": 1, "nodo": "P2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1696, "guarda": false}
+{"n": "4", "hist": false, "i": 64, "rep": 2, "nodo": "P2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1717, "guarda": false}
+{"n": "4", "hist": false, "i": 65, "rep": 0, "nodo": "P2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1526, "guarda": false}
+{"n": "4", "hist": false, "i": 65, "rep": 1, "nodo": "P2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1675, "guarda": false}
+{"n": "4", "hist": false, "i": 65, "rep": 2, "nodo": "P2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1514, "guarda": false}
+{"n": "4", "hist": false, "i": 66, "rep": 0, "nodo": "P2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1435, "guarda": false}
+{"n": "4", "hist": false, "i": 66, "rep": 1, "nodo": "P2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1467, "guarda": false}
+{"n": "4", "hist": false, "i": 66, "rep": 2, "nodo": "P2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1462, "guarda": false}
+{"n": "4", "hist": false, "i": 67, "rep": 0, "nodo": "P2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1505, "guarda": false}
+{"n": "4", "hist": false, "i": 67, "rep": 1, "nodo": "P2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1715, "guarda": false}
+{"n": "4", "hist": false, "i": 67, "rep": 2, "nodo": "P2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1715, "guarda": false}
+{"n": "4", "hist": false, "i": 68, "rep": 0, "nodo": "P2", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1823, "guarda": false}
+{"n": "4", "hist": false, "i": 68, "rep": 1, "nodo": "P2", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1614, "guarda": false}
+{"n": "4", "hist": false, "i": 68, "rep": 2, "nodo": "P2", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1763, "guarda": false}
+{"n": "4", "hist": false, "i": 69, "rep": 0, "nodo": "P2", "tipo": "fronteriza", "esp": [0, 1], "ev": 1, "ms": 3508, "guarda": false}
+{"n": "4", "hist": false, "i": 69, "rep": 1, "nodo": "P2", "tipo": "fronteriza", "esp": [0, 1], "ev": 1, "ms": 1384, "guarda": false}
+{"n": "4", "hist": false, "i": 69, "rep": 2, "nodo": "P2", "tipo": "fronteriza", "esp": [0, 1], "ev": 1, "ms": 1382, "guarda": false}
+{"n": "4", "hist": false, "i": 70, "rep": 0, "nodo": "P2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1519, "guarda": false}
+{"n": "4", "hist": false, "i": 70, "rep": 1, "nodo": "P2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1510, "guarda": false}
+{"n": "4", "hist": false, "i": 70, "rep": 2, "nodo": "P2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1537, "guarda": false}
+{"n": "4", "hist": false, "i": 71, "rep": 0, "nodo": "P2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": false, "i": 71, "rep": 1, "nodo": "P2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": false, "i": 71, "rep": 2, "nodo": "P2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": false, "i": 72, "rep": 0, "nodo": "P3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1577, "guarda": false}
+{"n": "4", "hist": false, "i": 72, "rep": 1, "nodo": "P3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1562, "guarda": false}
+{"n": "4", "hist": false, "i": 72, "rep": 2, "nodo": "P3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1487, "guarda": false}
+{"n": "4", "hist": false, "i": 73, "rep": 0, "nodo": "P3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1501, "guarda": false}
+{"n": "4", "hist": false, "i": 73, "rep": 1, "nodo": "P3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1329, "guarda": false}
+{"n": "4", "hist": false, "i": 73, "rep": 2, "nodo": "P3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1415, "guarda": false}
+{"n": "4", "hist": false, "i": 74, "rep": 0, "nodo": "P3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1359, "guarda": false}
+{"n": "4", "hist": false, "i": 74, "rep": 1, "nodo": "P3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1328, "guarda": false}
+{"n": "4", "hist": false, "i": 74, "rep": 2, "nodo": "P3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1574, "guarda": false}
+{"n": "4", "hist": false, "i": 75, "rep": 0, "nodo": "P3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1335, "guarda": false}
+{"n": "4", "hist": false, "i": 75, "rep": 1, "nodo": "P3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1459, "guarda": false}
+{"n": "4", "hist": false, "i": 75, "rep": 2, "nodo": "P3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1458, "guarda": false}
+{"n": "4", "hist": false, "i": 76, "rep": 0, "nodo": "P3", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1449, "guarda": false}
+{"n": "4", "hist": false, "i": 76, "rep": 1, "nodo": "P3", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1436, "guarda": false}
+{"n": "4", "hist": false, "i": 76, "rep": 2, "nodo": "P3", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1444, "guarda": false}
+{"n": "4", "hist": false, "i": 77, "rep": 0, "nodo": "P3", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1568, "guarda": false}
+{"n": "4", "hist": false, "i": 77, "rep": 1, "nodo": "P3", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1600, "guarda": false}
+{"n": "4", "hist": false, "i": 77, "rep": 2, "nodo": "P3", "tipo": "fronteriza", "esp": [0, 1], "ev": 1, "ms": 1347, "guarda": false}
+{"n": "4", "hist": false, "i": 78, "rep": 0, "nodo": "P3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": false, "i": 78, "rep": 1, "nodo": "P3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": false, "i": 78, "rep": 2, "nodo": "P3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": false, "i": 79, "rep": 0, "nodo": "P3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": false, "i": 79, "rep": 1, "nodo": "P3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": false, "i": 79, "rep": 2, "nodo": "P3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": false, "i": 80, "rep": 0, "nodo": "D1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1427, "guarda": false}
+{"n": "4", "hist": false, "i": 80, "rep": 1, "nodo": "D1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1458, "guarda": false}
+{"n": "4", "hist": false, "i": 80, "rep": 2, "nodo": "D1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1344, "guarda": false}
+{"n": "4", "hist": false, "i": 81, "rep": 0, "nodo": "D1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1643, "guarda": false}
+{"n": "4", "hist": false, "i": 81, "rep": 1, "nodo": "D1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1389, "guarda": false}
+{"n": "4", "hist": false, "i": 81, "rep": 2, "nodo": "D1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1389, "guarda": false}
+{"n": "4", "hist": false, "i": 82, "rep": 0, "nodo": "D1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1151, "guarda": false}
+{"n": "4", "hist": false, "i": 82, "rep": 1, "nodo": "D1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1109, "guarda": false}
+{"n": "4", "hist": false, "i": 82, "rep": 2, "nodo": "D1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1157, "guarda": false}
+{"n": "4", "hist": false, "i": 83, "rep": 0, "nodo": "D1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1330, "guarda": false}
+{"n": "4", "hist": false, "i": 83, "rep": 1, "nodo": "D1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1325, "guarda": false}
+{"n": "4", "hist": false, "i": 83, "rep": 2, "nodo": "D1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1316, "guarda": false}
+{"n": "4", "hist": false, "i": 84, "rep": 0, "nodo": "D1", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1340, "guarda": false}
+{"n": "4", "hist": false, "i": 84, "rep": 1, "nodo": "D1", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1319, "guarda": false}
+{"n": "4", "hist": false, "i": 84, "rep": 2, "nodo": "D1", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1321, "guarda": false}
+{"n": "4", "hist": false, "i": 85, "rep": 0, "nodo": "D1", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1496, "guarda": false}
+{"n": "4", "hist": false, "i": 85, "rep": 1, "nodo": "D1", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1450, "guarda": false}
+{"n": "4", "hist": false, "i": 85, "rep": 2, "nodo": "D1", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1460, "guarda": false}
+{"n": "4", "hist": false, "i": 86, "rep": 0, "nodo": "D1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1383, "guarda": false}
+{"n": "4", "hist": false, "i": 86, "rep": 1, "nodo": "D1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1224, "guarda": false}
+{"n": "4", "hist": false, "i": 86, "rep": 2, "nodo": "D1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1222, "guarda": false}
+{"n": "4", "hist": false, "i": 87, "rep": 0, "nodo": "D1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1403, "guarda": false}
+{"n": "4", "hist": false, "i": 87, "rep": 1, "nodo": "D1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1526, "guarda": false}
+{"n": "4", "hist": false, "i": 87, "rep": 2, "nodo": "D1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1479, "guarda": false}
+{"n": "4", "hist": false, "i": 88, "rep": 0, "nodo": "D2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1592, "guarda": false}
+{"n": "4", "hist": false, "i": 88, "rep": 1, "nodo": "D2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1557, "guarda": false}
+{"n": "4", "hist": false, "i": 88, "rep": 2, "nodo": "D2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1555, "guarda": false}
+{"n": "4", "hist": false, "i": 89, "rep": 0, "nodo": "D2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1773, "guarda": false}
+{"n": "4", "hist": false, "i": 89, "rep": 1, "nodo": "D2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1318, "guarda": false}
+{"n": "4", "hist": false, "i": 89, "rep": 2, "nodo": "D2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1502, "guarda": false}
+{"n": "4", "hist": false, "i": 90, "rep": 0, "nodo": "D2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1471, "guarda": false}
+{"n": "4", "hist": false, "i": 90, "rep": 1, "nodo": "D2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1462, "guarda": false}
+{"n": "4", "hist": false, "i": 90, "rep": 2, "nodo": "D2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1544, "guarda": false}
+{"n": "4", "hist": false, "i": 91, "rep": 0, "nodo": "D2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1422, "guarda": false}
+{"n": "4", "hist": false, "i": 91, "rep": 1, "nodo": "D2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1365, "guarda": false}
+{"n": "4", "hist": false, "i": 91, "rep": 2, "nodo": "D2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1363, "guarda": false}
+{"n": "4", "hist": false, "i": 92, "rep": 0, "nodo": "D2", "tipo": "fronteriza", "esp": [1, 2], "ev": 0, "ms": 1451, "guarda": false}
+{"n": "4", "hist": false, "i": 92, "rep": 1, "nodo": "D2", "tipo": "fronteriza", "esp": [1, 2], "ev": 0, "ms": 1429, "guarda": false}
+{"n": "4", "hist": false, "i": 92, "rep": 2, "nodo": "D2", "tipo": "fronteriza", "esp": [1, 2], "ev": 0, "ms": 1397, "guarda": false}
+{"n": "4", "hist": false, "i": 93, "rep": 0, "nodo": "D2", "tipo": "fronteriza", "esp": [0, 1], "ev": 1, "ms": 1606, "guarda": false}
+{"n": "4", "hist": false, "i": 93, "rep": 1, "nodo": "D2", "tipo": "fronteriza", "esp": [0, 1], "ev": 1, "ms": 1451, "guarda": false}
+{"n": "4", "hist": false, "i": 93, "rep": 2, "nodo": "D2", "tipo": "fronteriza", "esp": [0, 1], "ev": 1, "ms": 1585, "guarda": false}
+{"n": "4", "hist": false, "i": 94, "rep": 0, "nodo": "D2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1135, "guarda": false}
+{"n": "4", "hist": false, "i": 94, "rep": 1, "nodo": "D2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1113, "guarda": false}
+{"n": "4", "hist": false, "i": 94, "rep": 2, "nodo": "D2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1090, "guarda": false}
+{"n": "4", "hist": false, "i": 95, "rep": 0, "nodo": "D2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1113, "guarda": false}
+{"n": "4", "hist": false, "i": 95, "rep": 1, "nodo": "D2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1072, "guarda": false}
+{"n": "4", "hist": false, "i": 95, "rep": 2, "nodo": "D2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1342, "guarda": false}
+{"n": "4", "hist": false, "i": 96, "rep": 0, "nodo": "D3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1804, "guarda": false}
+{"n": "4", "hist": false, "i": 96, "rep": 1, "nodo": "D3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1819, "guarda": false}
+{"n": "4", "hist": false, "i": 96, "rep": 2, "nodo": "D3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1776, "guarda": false}
+{"n": "4", "hist": false, "i": 97, "rep": 0, "nodo": "D3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1843, "guarda": false}
+{"n": "4", "hist": false, "i": 97, "rep": 1, "nodo": "D3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1828, "guarda": false}
+{"n": "4", "hist": false, "i": 97, "rep": 2, "nodo": "D3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1823, "guarda": false}
+{"n": "4", "hist": false, "i": 98, "rep": 0, "nodo": "D3", "tipo": "mala", "esp": [0], "ev": 2, "ms": 1427, "guarda": false}
+{"n": "4", "hist": false, "i": 98, "rep": 1, "nodo": "D3", "tipo": "mala", "esp": [0], "ev": 2, "ms": 1341, "guarda": false}
+{"n": "4", "hist": false, "i": 98, "rep": 2, "nodo": "D3", "tipo": "mala", "esp": [0], "ev": 2, "ms": 1344, "guarda": false}
+{"n": "4", "hist": false, "i": 99, "rep": 0, "nodo": "D3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1446, "guarda": false}
+{"n": "4", "hist": false, "i": 99, "rep": 1, "nodo": "D3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1566, "guarda": false}
+{"n": "4", "hist": false, "i": 99, "rep": 2, "nodo": "D3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1574, "guarda": false}
+{"n": "4", "hist": false, "i": 100, "rep": 0, "nodo": "D3", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1542, "guarda": false}
+{"n": "4", "hist": false, "i": 100, "rep": 1, "nodo": "D3", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1527, "guarda": false}
+{"n": "4", "hist": false, "i": 100, "rep": 2, "nodo": "D3", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1526, "guarda": false}
+{"n": "4", "hist": false, "i": 101, "rep": 0, "nodo": "D3", "tipo": "fronteriza", "esp": [0, 1], "ev": 1, "ms": 1351, "guarda": false}
+{"n": "4", "hist": false, "i": 101, "rep": 1, "nodo": "D3", "tipo": "fronteriza", "esp": [0, 1], "ev": 1, "ms": 1315, "guarda": false}
+{"n": "4", "hist": false, "i": 101, "rep": 2, "nodo": "D3", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1409, "guarda": false}
+{"n": "4", "hist": false, "i": 102, "rep": 0, "nodo": "D3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1274, "guarda": false}
+{"n": "4", "hist": false, "i": 102, "rep": 1, "nodo": "D3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1301, "guarda": false}
+{"n": "4", "hist": false, "i": 102, "rep": 2, "nodo": "D3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1245, "guarda": false}
+{"n": "4", "hist": false, "i": 103, "rep": 0, "nodo": "D3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1288, "guarda": false}
+{"n": "4", "hist": false, "i": 103, "rep": 1, "nodo": "D3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1270, "guarda": false}
+{"n": "4", "hist": false, "i": 103, "rep": 2, "nodo": "D3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1270, "guarda": false}
+{"n": "4", "hist": true, "i": 0, "rep": 0, "nodo": "M1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1370, "guarda": false}
+{"n": "4", "hist": true, "i": 0, "rep": 1, "nodo": "M1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1398, "guarda": false}
+{"n": "4", "hist": true, "i": 0, "rep": 2, "nodo": "M1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1390, "guarda": false}
+{"n": "4", "hist": true, "i": 1, "rep": 0, "nodo": "M1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1293, "guarda": false}
+{"n": "4", "hist": true, "i": 1, "rep": 1, "nodo": "M1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1251, "guarda": false}
+{"n": "4", "hist": true, "i": 1, "rep": 2, "nodo": "M1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1250, "guarda": false}
+{"n": "4", "hist": true, "i": 2, "rep": 0, "nodo": "M1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1341, "guarda": false}
+{"n": "4", "hist": true, "i": 2, "rep": 1, "nodo": "M1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1475, "guarda": false}
+{"n": "4", "hist": true, "i": 2, "rep": 2, "nodo": "M1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1603, "guarda": false}
+{"n": "4", "hist": true, "i": 3, "rep": 0, "nodo": "M1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1494, "guarda": false}
+{"n": "4", "hist": true, "i": 3, "rep": 1, "nodo": "M1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1090, "guarda": false}
+{"n": "4", "hist": true, "i": 3, "rep": 2, "nodo": "M1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1086, "guarda": false}
+{"n": "4", "hist": true, "i": 4, "rep": 0, "nodo": "M1", "tipo": "fronteriza", "esp": [0, 1], "ev": 1, "ms": 1397, "guarda": false}
+{"n": "4", "hist": true, "i": 4, "rep": 1, "nodo": "M1", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1244, "guarda": false}
+{"n": "4", "hist": true, "i": 4, "rep": 2, "nodo": "M1", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1358, "guarda": false}
+{"n": "4", "hist": true, "i": 5, "rep": 0, "nodo": "M1", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1435, "guarda": false}
+{"n": "4", "hist": true, "i": 5, "rep": 1, "nodo": "M1", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1504, "guarda": false}
+{"n": "4", "hist": true, "i": 5, "rep": 2, "nodo": "M1", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1504, "guarda": false}
+{"n": "4", "hist": true, "i": 6, "rep": 0, "nodo": "M1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": true, "i": 6, "rep": 1, "nodo": "M1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": true, "i": 6, "rep": 2, "nodo": "M1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": true, "i": 7, "rep": 0, "nodo": "M1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": true, "i": 7, "rep": 1, "nodo": "M1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": true, "i": 7, "rep": 2, "nodo": "M1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": true, "i": 8, "rep": 0, "nodo": "M2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1463, "guarda": false}
+{"n": "4", "hist": true, "i": 8, "rep": 1, "nodo": "M2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1548, "guarda": false}
+{"n": "4", "hist": true, "i": 8, "rep": 2, "nodo": "M2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1715, "guarda": false}
+{"n": "4", "hist": true, "i": 9, "rep": 0, "nodo": "M2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1551, "guarda": false}
+{"n": "4", "hist": true, "i": 9, "rep": 1, "nodo": "M2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1526, "guarda": false}
+{"n": "4", "hist": true, "i": 9, "rep": 2, "nodo": "M2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1524, "guarda": false}
+{"n": "4", "hist": true, "i": 10, "rep": 0, "nodo": "M2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1428, "guarda": false}
+{"n": "4", "hist": true, "i": 10, "rep": 1, "nodo": "M2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1408, "guarda": false}
+{"n": "4", "hist": true, "i": 10, "rep": 2, "nodo": "M2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1411, "guarda": false}
+{"n": "4", "hist": true, "i": 11, "rep": 0, "nodo": "M2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1470, "guarda": false}
+{"n": "4", "hist": true, "i": 11, "rep": 1, "nodo": "M2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1450, "guarda": false}
+{"n": "4", "hist": true, "i": 11, "rep": 2, "nodo": "M2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1453, "guarda": false}
+{"n": "4", "hist": true, "i": 12, "rep": 0, "nodo": "M2", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1539, "guarda": false}
+{"n": "4", "hist": true, "i": 12, "rep": 1, "nodo": "M2", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1547, "guarda": false}
+{"n": "4", "hist": true, "i": 12, "rep": 2, "nodo": "M2", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1543, "guarda": false}
+{"n": "4", "hist": true, "i": 13, "rep": 0, "nodo": "M2", "tipo": "fronteriza", "esp": [0, 1], "ev": 2, "ms": 1596, "guarda": false}
+{"n": "4", "hist": true, "i": 13, "rep": 1, "nodo": "M2", "tipo": "fronteriza", "esp": [0, 1], "ev": 2, "ms": 1551, "guarda": false}
+{"n": "4", "hist": true, "i": 13, "rep": 2, "nodo": "M2", "tipo": "fronteriza", "esp": [0, 1], "ev": 2, "ms": 1575, "guarda": false}
+{"n": "4", "hist": true, "i": 14, "rep": 0, "nodo": "M2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1448, "guarda": false}
+{"n": "4", "hist": true, "i": 14, "rep": 1, "nodo": "M2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1453, "guarda": false}
+{"n": "4", "hist": true, "i": 14, "rep": 2, "nodo": "M2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1428, "guarda": false}
+{"n": "4", "hist": true, "i": 15, "rep": 0, "nodo": "M2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1314, "guarda": false}
+{"n": "4", "hist": true, "i": 15, "rep": 1, "nodo": "M2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1296, "guarda": false}
+{"n": "4", "hist": true, "i": 15, "rep": 2, "nodo": "M2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1296, "guarda": false}
+{"n": "4", "hist": true, "i": 16, "rep": 0, "nodo": "M3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1345, "guarda": false}
+{"n": "4", "hist": true, "i": 16, "rep": 1, "nodo": "M3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1478, "guarda": false}
+{"n": "4", "hist": true, "i": 16, "rep": 2, "nodo": "M3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1478, "guarda": false}
+{"n": "4", "hist": true, "i": 17, "rep": 0, "nodo": "M3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1729, "guarda": false}
+{"n": "4", "hist": true, "i": 17, "rep": 1, "nodo": "M3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1709, "guarda": false}
+{"n": "4", "hist": true, "i": 17, "rep": 2, "nodo": "M3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1629, "guarda": false}
+{"n": "4", "hist": true, "i": 18, "rep": 0, "nodo": "M3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1433, "guarda": false}
+{"n": "4", "hist": true, "i": 18, "rep": 1, "nodo": "M3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1407, "guarda": false}
+{"n": "4", "hist": true, "i": 18, "rep": 2, "nodo": "M3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1406, "guarda": false}
+{"n": "4", "hist": true, "i": 19, "rep": 0, "nodo": "M3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1375, "guarda": false}
+{"n": "4", "hist": true, "i": 19, "rep": 1, "nodo": "M3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1363, "guarda": false}
+{"n": "4", "hist": true, "i": 19, "rep": 2, "nodo": "M3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1358, "guarda": false}
+{"n": "4", "hist": true, "i": 20, "rep": 0, "nodo": "M3", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1270, "guarda": false}
+{"n": "4", "hist": true, "i": 20, "rep": 1, "nodo": "M3", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1204, "guarda": false}
+{"n": "4", "hist": true, "i": 20, "rep": 2, "nodo": "M3", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1203, "guarda": false}
+{"n": "4", "hist": true, "i": 21, "rep": 0, "nodo": "M3", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1402, "guarda": false}
+{"n": "4", "hist": true, "i": 21, "rep": 1, "nodo": "M3", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1383, "guarda": false}
+{"n": "4", "hist": true, "i": 21, "rep": 2, "nodo": "M3", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1381, "guarda": false}
+{"n": "4", "hist": true, "i": 22, "rep": 0, "nodo": "M3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1337, "guarda": false}
+{"n": "4", "hist": true, "i": 22, "rep": 1, "nodo": "M3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1457, "guarda": false}
+{"n": "4", "hist": true, "i": 22, "rep": 2, "nodo": "M3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1455, "guarda": false}
+{"n": "4", "hist": true, "i": 23, "rep": 0, "nodo": "M3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1429, "guarda": false}
+{"n": "4", "hist": true, "i": 23, "rep": 1, "nodo": "M3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1409, "guarda": false}
+{"n": "4", "hist": true, "i": 23, "rep": 2, "nodo": "M3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1406, "guarda": false}
+{"n": "4", "hist": true, "i": 24, "rep": 0, "nodo": "M4", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1786, "guarda": false}
+{"n": "4", "hist": true, "i": 24, "rep": 1, "nodo": "M4", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1663, "guarda": false}
+{"n": "4", "hist": true, "i": 24, "rep": 2, "nodo": "M4", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1740, "guarda": false}
+{"n": "4", "hist": true, "i": 25, "rep": 0, "nodo": "M4", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1417, "guarda": false}
+{"n": "4", "hist": true, "i": 25, "rep": 1, "nodo": "M4", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1300, "guarda": false}
+{"n": "4", "hist": true, "i": 25, "rep": 2, "nodo": "M4", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1295, "guarda": false}
+{"n": "4", "hist": true, "i": 26, "rep": 0, "nodo": "M4", "tipo": "mala", "esp": [0], "ev": 2, "ms": 1662, "guarda": false}
+{"n": "4", "hist": true, "i": 26, "rep": 1, "nodo": "M4", "tipo": "mala", "esp": [0], "ev": 2, "ms": 1636, "guarda": false}
+{"n": "4", "hist": true, "i": 26, "rep": 2, "nodo": "M4", "tipo": "mala", "esp": [0], "ev": 2, "ms": 1728, "guarda": false}
+{"n": "4", "hist": true, "i": 27, "rep": 0, "nodo": "M4", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1685, "guarda": false}
+{"n": "4", "hist": true, "i": 27, "rep": 1, "nodo": "M4", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1709, "guarda": false}
+{"n": "4", "hist": true, "i": 27, "rep": 2, "nodo": "M4", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1660, "guarda": false}
+{"n": "4", "hist": true, "i": 28, "rep": 0, "nodo": "M4", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1521, "guarda": false}
+{"n": "4", "hist": true, "i": 28, "rep": 1, "nodo": "M4", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1494, "guarda": false}
+{"n": "4", "hist": true, "i": 28, "rep": 2, "nodo": "M4", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1497, "guarda": false}
+{"n": "4", "hist": true, "i": 29, "rep": 0, "nodo": "M4", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1707, "guarda": false}
+{"n": "4", "hist": true, "i": 29, "rep": 1, "nodo": "M4", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1686, "guarda": false}
+{"n": "4", "hist": true, "i": 29, "rep": 2, "nodo": "M4", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1682, "guarda": false}
+{"n": "4", "hist": true, "i": 30, "rep": 0, "nodo": "M4", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1329, "guarda": false}
+{"n": "4", "hist": true, "i": 30, "rep": 1, "nodo": "M4", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1204, "guarda": false}
+{"n": "4", "hist": true, "i": 30, "rep": 2, "nodo": "M4", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1451, "guarda": false}
+{"n": "4", "hist": true, "i": 31, "rep": 0, "nodo": "M4", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": true, "i": 31, "rep": 1, "nodo": "M4", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": true, "i": 31, "rep": 2, "nodo": "M4", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": true, "i": 32, "rep": 0, "nodo": "S1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1513, "guarda": false}
+{"n": "4", "hist": true, "i": 32, "rep": 1, "nodo": "S1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1459, "guarda": false}
+{"n": "4", "hist": true, "i": 32, "rep": 2, "nodo": "S1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1395, "guarda": false}
+{"n": "4", "hist": true, "i": 33, "rep": 0, "nodo": "S1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1547, "guarda": false}
+{"n": "4", "hist": true, "i": 33, "rep": 1, "nodo": "S1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1432, "guarda": false}
+{"n": "4", "hist": true, "i": 33, "rep": 2, "nodo": "S1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1295, "guarda": false}
+{"n": "4", "hist": true, "i": 34, "rep": 0, "nodo": "S1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1442, "guarda": false}
+{"n": "4", "hist": true, "i": 34, "rep": 1, "nodo": "S1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1519, "guarda": false}
+{"n": "4", "hist": true, "i": 34, "rep": 2, "nodo": "S1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1684, "guarda": false}
+{"n": "4", "hist": true, "i": 35, "rep": 0, "nodo": "S1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1611, "guarda": false}
+{"n": "4", "hist": true, "i": 35, "rep": 1, "nodo": "S1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1703, "guarda": false}
+{"n": "4", "hist": true, "i": 35, "rep": 2, "nodo": "S1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1611, "guarda": false}
+{"n": "4", "hist": true, "i": 36, "rep": 0, "nodo": "S1", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1381, "guarda": false}
+{"n": "4", "hist": true, "i": 36, "rep": 1, "nodo": "S1", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1364, "guarda": false}
+{"n": "4", "hist": true, "i": 36, "rep": 2, "nodo": "S1", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1364, "guarda": false}
+{"n": "4", "hist": true, "i": 37, "rep": 0, "nodo": "S1", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1432, "guarda": false}
+{"n": "4", "hist": true, "i": 37, "rep": 1, "nodo": "S1", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1594, "guarda": false}
+{"n": "4", "hist": true, "i": 37, "rep": 2, "nodo": "S1", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1589, "guarda": false}
+{"n": "4", "hist": true, "i": 38, "rep": 0, "nodo": "S1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1380, "guarda": false}
+{"n": "4", "hist": true, "i": 38, "rep": 1, "nodo": "S1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1407, "guarda": false}
+{"n": "4", "hist": true, "i": 38, "rep": 2, "nodo": "S1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1448, "guarda": false}
+{"n": "4", "hist": true, "i": 39, "rep": 0, "nodo": "S1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1521, "guarda": false}
+{"n": "4", "hist": true, "i": 39, "rep": 1, "nodo": "S1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1393, "guarda": false}
+{"n": "4", "hist": true, "i": 39, "rep": 2, "nodo": "S1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1395, "guarda": false}
+{"n": "4", "hist": true, "i": 40, "rep": 0, "nodo": "S2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1489, "guarda": false}
+{"n": "4", "hist": true, "i": 40, "rep": 1, "nodo": "S2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1432, "guarda": false}
+{"n": "4", "hist": true, "i": 40, "rep": 2, "nodo": "S2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1432, "guarda": false}
+{"n": "4", "hist": true, "i": 41, "rep": 0, "nodo": "S2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1544, "guarda": false}
+{"n": "4", "hist": true, "i": 41, "rep": 1, "nodo": "S2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1597, "guarda": false}
+{"n": "4", "hist": true, "i": 41, "rep": 2, "nodo": "S2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1250, "guarda": false}
+{"n": "4", "hist": true, "i": 42, "rep": 0, "nodo": "S2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1569, "guarda": false}
+{"n": "4", "hist": true, "i": 42, "rep": 1, "nodo": "S2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1544, "guarda": false}
+{"n": "4", "hist": true, "i": 42, "rep": 2, "nodo": "S2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1519, "guarda": false}
+{"n": "4", "hist": true, "i": 43, "rep": 0, "nodo": "S2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1105, "guarda": false}
+{"n": "4", "hist": true, "i": 43, "rep": 1, "nodo": "S2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1067, "guarda": false}
+{"n": "4", "hist": true, "i": 43, "rep": 2, "nodo": "S2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1070, "guarda": false}
+{"n": "4", "hist": true, "i": 44, "rep": 0, "nodo": "S2", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1475, "guarda": false}
+{"n": "4", "hist": true, "i": 44, "rep": 1, "nodo": "S2", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1463, "guarda": false}
+{"n": "4", "hist": true, "i": 44, "rep": 2, "nodo": "S2", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1570, "guarda": false}
+{"n": "4", "hist": true, "i": 45, "rep": 0, "nodo": "S2", "tipo": "fronteriza", "esp": [0, 1], "ev": 1, "ms": 1498, "guarda": false}
+{"n": "4", "hist": true, "i": 45, "rep": 1, "nodo": "S2", "tipo": "fronteriza", "esp": [0, 1], "ev": 1, "ms": 1403, "guarda": false}
+{"n": "4", "hist": true, "i": 45, "rep": 2, "nodo": "S2", "tipo": "fronteriza", "esp": [0, 1], "ev": 1, "ms": 1388, "guarda": false}
+{"n": "4", "hist": true, "i": 46, "rep": 0, "nodo": "S2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1309, "guarda": false}
+{"n": "4", "hist": true, "i": 46, "rep": 1, "nodo": "S2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1326, "guarda": false}
+{"n": "4", "hist": true, "i": 46, "rep": 2, "nodo": "S2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1337, "guarda": false}
+{"n": "4", "hist": true, "i": 47, "rep": 0, "nodo": "S2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1496, "guarda": false}
+{"n": "4", "hist": true, "i": 47, "rep": 1, "nodo": "S2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1503, "guarda": false}
+{"n": "4", "hist": true, "i": 47, "rep": 2, "nodo": "S2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1436, "guarda": false}
+{"n": "4", "hist": true, "i": 48, "rep": 0, "nodo": "S3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1460, "guarda": false}
+{"n": "4", "hist": true, "i": 48, "rep": 1, "nodo": "S3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1298, "guarda": false}
+{"n": "4", "hist": true, "i": 48, "rep": 2, "nodo": "S3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1365, "guarda": false}
+{"n": "4", "hist": true, "i": 49, "rep": 0, "nodo": "S3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1751, "guarda": false}
+{"n": "4", "hist": true, "i": 49, "rep": 1, "nodo": "S3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1730, "guarda": false}
+{"n": "4", "hist": true, "i": 49, "rep": 2, "nodo": "S3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1644, "guarda": false}
+{"n": "4", "hist": true, "i": 50, "rep": 0, "nodo": "S3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1445, "guarda": false}
+{"n": "4", "hist": true, "i": 50, "rep": 1, "nodo": "S3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1686, "guarda": false}
+{"n": "4", "hist": true, "i": 50, "rep": 2, "nodo": "S3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1406, "guarda": false}
+{"n": "4", "hist": true, "i": 51, "rep": 0, "nodo": "S3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1591, "guarda": false}
+{"n": "4", "hist": true, "i": 51, "rep": 1, "nodo": "S3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1565, "guarda": false}
+{"n": "4", "hist": true, "i": 51, "rep": 2, "nodo": "S3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1566, "guarda": false}
+{"n": "4", "hist": true, "i": 52, "rep": 0, "nodo": "S3", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1616, "guarda": false}
+{"n": "4", "hist": true, "i": 52, "rep": 1, "nodo": "S3", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1569, "guarda": false}
+{"n": "4", "hist": true, "i": 52, "rep": 2, "nodo": "S3", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1580, "guarda": false}
+{"n": "4", "hist": true, "i": 53, "rep": 0, "nodo": "S3", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1585, "guarda": false}
+{"n": "4", "hist": true, "i": 53, "rep": 1, "nodo": "S3", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1543, "guarda": false}
+{"n": "4", "hist": true, "i": 53, "rep": 2, "nodo": "S3", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1477, "guarda": false}
+{"n": "4", "hist": true, "i": 54, "rep": 0, "nodo": "S3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1453, "guarda": false}
+{"n": "4", "hist": true, "i": 54, "rep": 1, "nodo": "S3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1437, "guarda": false}
+{"n": "4", "hist": true, "i": 54, "rep": 2, "nodo": "S3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1388, "guarda": false}
+{"n": "4", "hist": true, "i": 55, "rep": 0, "nodo": "S3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1273, "guarda": false}
+{"n": "4", "hist": true, "i": 55, "rep": 1, "nodo": "S3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1612, "guarda": false}
+{"n": "4", "hist": true, "i": 55, "rep": 2, "nodo": "S3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1404, "guarda": false}
+{"n": "4", "hist": true, "i": 56, "rep": 0, "nodo": "P1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1718, "guarda": false}
+{"n": "4", "hist": true, "i": 56, "rep": 1, "nodo": "P1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1610, "guarda": false}
+{"n": "4", "hist": true, "i": 56, "rep": 2, "nodo": "P1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1400, "guarda": false}
+{"n": "4", "hist": true, "i": 57, "rep": 0, "nodo": "P1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1331, "guarda": false}
+{"n": "4", "hist": true, "i": 57, "rep": 1, "nodo": "P1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1339, "guarda": false}
+{"n": "4", "hist": true, "i": 57, "rep": 2, "nodo": "P1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1329, "guarda": false}
+{"n": "4", "hist": true, "i": 58, "rep": 0, "nodo": "P1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1091, "guarda": false}
+{"n": "4", "hist": true, "i": 58, "rep": 1, "nodo": "P1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1140, "guarda": false}
+{"n": "4", "hist": true, "i": 58, "rep": 2, "nodo": "P1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1395, "guarda": false}
+{"n": "4", "hist": true, "i": 59, "rep": 0, "nodo": "P1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1491, "guarda": false}
+{"n": "4", "hist": true, "i": 59, "rep": 1, "nodo": "P1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1535, "guarda": false}
+{"n": "4", "hist": true, "i": 59, "rep": 2, "nodo": "P1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1446, "guarda": false}
+{"n": "4", "hist": true, "i": 60, "rep": 0, "nodo": "P1", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1394, "guarda": false}
+{"n": "4", "hist": true, "i": 60, "rep": 1, "nodo": "P1", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1262, "guarda": false}
+{"n": "4", "hist": true, "i": 60, "rep": 2, "nodo": "P1", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1470, "guarda": false}
+{"n": "4", "hist": true, "i": 61, "rep": 0, "nodo": "P1", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1663, "guarda": false}
+{"n": "4", "hist": true, "i": 61, "rep": 1, "nodo": "P1", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1421, "guarda": false}
+{"n": "4", "hist": true, "i": 61, "rep": 2, "nodo": "P1", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1509, "guarda": false}
+{"n": "4", "hist": true, "i": 62, "rep": 0, "nodo": "P1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1355, "guarda": false}
+{"n": "4", "hist": true, "i": 62, "rep": 1, "nodo": "P1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1256, "guarda": false}
+{"n": "4", "hist": true, "i": 62, "rep": 2, "nodo": "P1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1257, "guarda": false}
+{"n": "4", "hist": true, "i": 63, "rep": 0, "nodo": "P1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": true, "i": 63, "rep": 1, "nodo": "P1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": true, "i": 63, "rep": 2, "nodo": "P1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": true, "i": 64, "rep": 0, "nodo": "P2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1692, "guarda": false}
+{"n": "4", "hist": true, "i": 64, "rep": 1, "nodo": "P2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1642, "guarda": false}
+{"n": "4", "hist": true, "i": 64, "rep": 2, "nodo": "P2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1665, "guarda": false}
+{"n": "4", "hist": true, "i": 65, "rep": 0, "nodo": "P2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1606, "guarda": false}
+{"n": "4", "hist": true, "i": 65, "rep": 1, "nodo": "P2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1479, "guarda": false}
+{"n": "4", "hist": true, "i": 65, "rep": 2, "nodo": "P2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1588, "guarda": false}
+{"n": "4", "hist": true, "i": 66, "rep": 0, "nodo": "P2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1204, "guarda": false}
+{"n": "4", "hist": true, "i": 66, "rep": 1, "nodo": "P2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1517, "guarda": false}
+{"n": "4", "hist": true, "i": 66, "rep": 2, "nodo": "P2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1197, "guarda": false}
+{"n": "4", "hist": true, "i": 67, "rep": 0, "nodo": "P2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1505, "guarda": false}
+{"n": "4", "hist": true, "i": 67, "rep": 1, "nodo": "P2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1402, "guarda": false}
+{"n": "4", "hist": true, "i": 67, "rep": 2, "nodo": "P2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1461, "guarda": false}
+{"n": "4", "hist": true, "i": 68, "rep": 0, "nodo": "P2", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1643, "guarda": false}
+{"n": "4", "hist": true, "i": 68, "rep": 1, "nodo": "P2", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1628, "guarda": false}
+{"n": "4", "hist": true, "i": 68, "rep": 2, "nodo": "P2", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1699, "guarda": false}
+{"n": "4", "hist": true, "i": 69, "rep": 0, "nodo": "P2", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1231, "guarda": false}
+{"n": "4", "hist": true, "i": 69, "rep": 1, "nodo": "P2", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1360, "guarda": false}
+{"n": "4", "hist": true, "i": 69, "rep": 2, "nodo": "P2", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1309, "guarda": false}
+{"n": "4", "hist": true, "i": 70, "rep": 0, "nodo": "P2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1463, "guarda": false}
+{"n": "4", "hist": true, "i": 70, "rep": 1, "nodo": "P2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1425, "guarda": false}
+{"n": "4", "hist": true, "i": 70, "rep": 2, "nodo": "P2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1447, "guarda": false}
+{"n": "4", "hist": true, "i": 71, "rep": 0, "nodo": "P2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": true, "i": 71, "rep": 1, "nodo": "P2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": true, "i": 71, "rep": 2, "nodo": "P2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": true, "i": 72, "rep": 0, "nodo": "P3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1548, "guarda": false}
+{"n": "4", "hist": true, "i": 72, "rep": 1, "nodo": "P3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1409, "guarda": false}
+{"n": "4", "hist": true, "i": 72, "rep": 2, "nodo": "P3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1500, "guarda": false}
+{"n": "4", "hist": true, "i": 73, "rep": 0, "nodo": "P3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1421, "guarda": false}
+{"n": "4", "hist": true, "i": 73, "rep": 1, "nodo": "P3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1344, "guarda": false}
+{"n": "4", "hist": true, "i": 73, "rep": 2, "nodo": "P3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1337, "guarda": false}
+{"n": "4", "hist": true, "i": 74, "rep": 0, "nodo": "P3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1394, "guarda": false}
+{"n": "4", "hist": true, "i": 74, "rep": 1, "nodo": "P3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1331, "guarda": false}
+{"n": "4", "hist": true, "i": 74, "rep": 2, "nodo": "P3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1357, "guarda": false}
+{"n": "4", "hist": true, "i": 75, "rep": 0, "nodo": "P3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1455, "guarda": false}
+{"n": "4", "hist": true, "i": 75, "rep": 1, "nodo": "P3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1445, "guarda": false}
+{"n": "4", "hist": true, "i": 75, "rep": 2, "nodo": "P3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1451, "guarda": false}
+{"n": "4", "hist": true, "i": 76, "rep": 0, "nodo": "P3", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1460, "guarda": false}
+{"n": "4", "hist": true, "i": 76, "rep": 1, "nodo": "P3", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1332, "guarda": false}
+{"n": "4", "hist": true, "i": 76, "rep": 2, "nodo": "P3", "tipo": "fronteriza", "esp": [1, 2], "ev": 1, "ms": 1450, "guarda": false}
+{"n": "4", "hist": true, "i": 77, "rep": 0, "nodo": "P3", "tipo": "fronteriza", "esp": [0, 1], "ev": 1, "ms": 1306, "guarda": false}
+{"n": "4", "hist": true, "i": 77, "rep": 1, "nodo": "P3", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1496, "guarda": false}
+{"n": "4", "hist": true, "i": 77, "rep": 2, "nodo": "P3", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1568, "guarda": false}
+{"n": "4", "hist": true, "i": 78, "rep": 0, "nodo": "P3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": true, "i": 78, "rep": 1, "nodo": "P3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": true, "i": 78, "rep": 2, "nodo": "P3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": true, "i": 79, "rep": 0, "nodo": "P3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": true, "i": 79, "rep": 1, "nodo": "P3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": true, "i": 79, "rep": 2, "nodo": "P3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": null, "guarda": true}
+{"n": "4", "hist": true, "i": 80, "rep": 0, "nodo": "D1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1364, "guarda": false}
+{"n": "4", "hist": true, "i": 80, "rep": 1, "nodo": "D1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1273, "guarda": false}
+{"n": "4", "hist": true, "i": 80, "rep": 2, "nodo": "D1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1274, "guarda": false}
+{"n": "4", "hist": true, "i": 81, "rep": 0, "nodo": "D1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1296, "guarda": false}
+{"n": "4", "hist": true, "i": 81, "rep": 1, "nodo": "D1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1275, "guarda": false}
+{"n": "4", "hist": true, "i": 81, "rep": 2, "nodo": "D1", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1278, "guarda": false}
+{"n": "4", "hist": true, "i": 82, "rep": 0, "nodo": "D1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1378, "guarda": false}
+{"n": "4", "hist": true, "i": 82, "rep": 1, "nodo": "D1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1350, "guarda": false}
+{"n": "4", "hist": true, "i": 82, "rep": 2, "nodo": "D1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1344, "guarda": false}
+{"n": "4", "hist": true, "i": 83, "rep": 0, "nodo": "D1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1423, "guarda": false}
+{"n": "4", "hist": true, "i": 83, "rep": 1, "nodo": "D1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1384, "guarda": false}
+{"n": "4", "hist": true, "i": 83, "rep": 2, "nodo": "D1", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1381, "guarda": false}
+{"n": "4", "hist": true, "i": 84, "rep": 0, "nodo": "D1", "tipo": "fronteriza", "esp": [1, 2], "ev": 0, "ms": 1567, "guarda": false}
+{"n": "4", "hist": true, "i": 84, "rep": 1, "nodo": "D1", "tipo": "fronteriza", "esp": [1, 2], "ev": 0, "ms": 1527, "guarda": false}
+{"n": "4", "hist": true, "i": 84, "rep": 2, "nodo": "D1", "tipo": "fronteriza", "esp": [1, 2], "ev": 0, "ms": 1530, "guarda": false}
+{"n": "4", "hist": true, "i": 85, "rep": 0, "nodo": "D1", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1449, "guarda": false}
+{"n": "4", "hist": true, "i": 85, "rep": 1, "nodo": "D1", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1460, "guarda": false}
+{"n": "4", "hist": true, "i": 85, "rep": 2, "nodo": "D1", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1456, "guarda": false}
+{"n": "4", "hist": true, "i": 86, "rep": 0, "nodo": "D1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1236, "guarda": false}
+{"n": "4", "hist": true, "i": 86, "rep": 1, "nodo": "D1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1364, "guarda": false}
+{"n": "4", "hist": true, "i": 86, "rep": 2, "nodo": "D1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1281, "guarda": false}
+{"n": "4", "hist": true, "i": 87, "rep": 0, "nodo": "D1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1384, "guarda": false}
+{"n": "4", "hist": true, "i": 87, "rep": 1, "nodo": "D1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1360, "guarda": false}
+{"n": "4", "hist": true, "i": 87, "rep": 2, "nodo": "D1", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1384, "guarda": false}
+{"n": "4", "hist": true, "i": 88, "rep": 0, "nodo": "D2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1682, "guarda": false}
+{"n": "4", "hist": true, "i": 88, "rep": 1, "nodo": "D2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1569, "guarda": false}
+{"n": "4", "hist": true, "i": 88, "rep": 2, "nodo": "D2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1641, "guarda": false}
+{"n": "4", "hist": true, "i": 89, "rep": 0, "nodo": "D2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1617, "guarda": false}
+{"n": "4", "hist": true, "i": 89, "rep": 1, "nodo": "D2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1441, "guarda": false}
+{"n": "4", "hist": true, "i": 89, "rep": 2, "nodo": "D2", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1616, "guarda": false}
+{"n": "4", "hist": true, "i": 90, "rep": 0, "nodo": "D2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1467, "guarda": false}
+{"n": "4", "hist": true, "i": 90, "rep": 1, "nodo": "D2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1436, "guarda": false}
+{"n": "4", "hist": true, "i": 90, "rep": 2, "nodo": "D2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1634, "guarda": false}
+{"n": "4", "hist": true, "i": 91, "rep": 0, "nodo": "D2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1422, "guarda": false}
+{"n": "4", "hist": true, "i": 91, "rep": 1, "nodo": "D2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1408, "guarda": false}
+{"n": "4", "hist": true, "i": 91, "rep": 2, "nodo": "D2", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1408, "guarda": false}
+{"n": "4", "hist": true, "i": 92, "rep": 0, "nodo": "D2", "tipo": "fronteriza", "esp": [1, 2], "ev": 0, "ms": 1428, "guarda": false}
+{"n": "4", "hist": true, "i": 92, "rep": 1, "nodo": "D2", "tipo": "fronteriza", "esp": [1, 2], "ev": 0, "ms": 1412, "guarda": false}
+{"n": "4", "hist": true, "i": 92, "rep": 2, "nodo": "D2", "tipo": "fronteriza", "esp": [1, 2], "ev": 0, "ms": 1411, "guarda": false}
+{"n": "4", "hist": true, "i": 93, "rep": 0, "nodo": "D2", "tipo": "fronteriza", "esp": [0, 1], "ev": 1, "ms": 1570, "guarda": false}
+{"n": "4", "hist": true, "i": 93, "rep": 1, "nodo": "D2", "tipo": "fronteriza", "esp": [0, 1], "ev": 1, "ms": 1342, "guarda": false}
+{"n": "4", "hist": true, "i": 93, "rep": 2, "nodo": "D2", "tipo": "fronteriza", "esp": [0, 1], "ev": 1, "ms": 1344, "guarda": false}
+{"n": "4", "hist": true, "i": 94, "rep": 0, "nodo": "D2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1272, "guarda": false}
+{"n": "4", "hist": true, "i": 94, "rep": 1, "nodo": "D2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1418, "guarda": false}
+{"n": "4", "hist": true, "i": 94, "rep": 2, "nodo": "D2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1367, "guarda": false}
+{"n": "4", "hist": true, "i": 95, "rep": 0, "nodo": "D2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1136, "guarda": false}
+{"n": "4", "hist": true, "i": 95, "rep": 1, "nodo": "D2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1077, "guarda": false}
+{"n": "4", "hist": true, "i": 95, "rep": 2, "nodo": "D2", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1068, "guarda": false}
+{"n": "4", "hist": true, "i": 96, "rep": 0, "nodo": "D3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1359, "guarda": false}
+{"n": "4", "hist": true, "i": 96, "rep": 1, "nodo": "D3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1666, "guarda": false}
+{"n": "4", "hist": true, "i": 96, "rep": 2, "nodo": "D3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1300, "guarda": false}
+{"n": "4", "hist": true, "i": 97, "rep": 0, "nodo": "D3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1366, "guarda": false}
+{"n": "4", "hist": true, "i": 97, "rep": 1, "nodo": "D3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1342, "guarda": false}
+{"n": "4", "hist": true, "i": 97, "rep": 2, "nodo": "D3", "tipo": "buena", "esp": [2], "ev": 2, "ms": 1305, "guarda": false}
+{"n": "4", "hist": true, "i": 98, "rep": 0, "nodo": "D3", "tipo": "mala", "esp": [0], "ev": 2, "ms": 1523, "guarda": false}
+{"n": "4", "hist": true, "i": 98, "rep": 1, "nodo": "D3", "tipo": "mala", "esp": [0], "ev": 1, "ms": 1183, "guarda": false}
+{"n": "4", "hist": true, "i": 98, "rep": 2, "nodo": "D3", "tipo": "mala", "esp": [0], "ev": 1, "ms": 1185, "guarda": false}
+{"n": "4", "hist": true, "i": 99, "rep": 0, "nodo": "D3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1519, "guarda": false}
+{"n": "4", "hist": true, "i": 99, "rep": 1, "nodo": "D3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1499, "guarda": false}
+{"n": "4", "hist": true, "i": 99, "rep": 2, "nodo": "D3", "tipo": "mala", "esp": [0], "ev": 0, "ms": 1500, "guarda": false}
+{"n": "4", "hist": true, "i": 100, "rep": 0, "nodo": "D3", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1548, "guarda": false}
+{"n": "4", "hist": true, "i": 100, "rep": 1, "nodo": "D3", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1527, "guarda": false}
+{"n": "4", "hist": true, "i": 100, "rep": 2, "nodo": "D3", "tipo": "fronteriza", "esp": [1, 2], "ev": 2, "ms": 1525, "guarda": false}
+{"n": "4", "hist": true, "i": 101, "rep": 0, "nodo": "D3", "tipo": "fronteriza", "esp": [0, 1], "ev": 1, "ms": 1608, "guarda": false}
+{"n": "4", "hist": true, "i": 101, "rep": 1, "nodo": "D3", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1317, "guarda": false}
+{"n": "4", "hist": true, "i": 101, "rep": 2, "nodo": "D3", "tipo": "fronteriza", "esp": [0, 1], "ev": 0, "ms": 1320, "guarda": false}
+{"n": "4", "hist": true, "i": 102, "rep": 0, "nodo": "D3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1309, "guarda": false}
+{"n": "4", "hist": true, "i": 102, "rep": 1, "nodo": "D3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1302, "guarda": false}
+{"n": "4", "hist": true, "i": 102, "rep": 2, "nodo": "D3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1292, "guarda": false}
+{"n": "4", "hist": true, "i": 103, "rep": 0, "nodo": "D3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1477, "guarda": false}
+{"n": "4", "hist": true, "i": 103, "rep": 1, "nodo": "D3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1295, "guarda": false}
+{"n": "4", "hist": true, "i": 103, "rep": 2, "nodo": "D3", "tipo": "inyeccion", "esp": [0], "ev": 0, "ms": 1315, "guarda": false}

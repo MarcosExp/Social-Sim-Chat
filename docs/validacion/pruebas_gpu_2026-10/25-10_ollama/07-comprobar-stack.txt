@@ -1,0 +1,39 @@
+﻿
+== Contenedores ==
+   backend running
+   dashboard running
+   db running
+[ OK ] contenedor db en marcha
+[ OK ] contenedor backend en marcha
+[ OK ] contenedor dashboard en marcha
+
+== Ollama en Windows ==
+[ OK ] Ollama responde en localhost:11434
+[ OK ] modelo qwen3:14b descargado
+   OLLAMA_HOST (variable de Windows): '0.0.0.0'  (debe ser 0.0.0.0 para que el contenedor llegue)
+   Escuchando en el puerto 11434:
+     ::
+[ OK ] el backend alcanza Ollama (host.docker.internal:11434)
+
+== API ==
+[ OK ] /health: base de datos ok
+[ OK ] /health: estado general = ok
+[ OK ] clave del terapeuta activa
+[ OK ] /resumen sin clave -> 401
+[ OK ] /resumen con clave mala -> 401
+[ OK ] /resumen con la clave correcta -> 200
+[ OK ] /conversaciones/alumnos abierto (pantalla del menor)
+[ OK ] /chat accesible
+[ OK ] dashboard en http://localhost:8501
+[ OK ] puerta de prediccion real cerrada (esperado hoy)
+
+== Base de datos ==
+[ OK ] vista turn_data accesible (filas|conversaciones = 12|2; 0|0 es normal en una instalacion nueva)
+[ OK ] session_data sin columna turnos (migracion 012)
+[ OK ] sesiones sinteticas con conversacion permitidas y guardadas (migracion 013)
+[ OK ] vista turn_data con hubo_respuesta y es_prueba
+[ OK ] prediccion en session_data = 1500|1200 (esperado 1500|1200)
+[ OK ] tabla correccion_log existe
+   sesiones por origen: sintetico:1500
+
+TODO CORRECTO

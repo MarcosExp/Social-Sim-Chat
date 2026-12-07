@@ -1,0 +1,3 @@
+﻿tabbyapi puerto 5000: OK, modelo Qwen3-Coder-30B-A3B-EXL3-3.34bpw-uniform, con clave: True. /v1/models: Qwen3-Coder-30B-A3B-EXL3-3.34bpw-uniform
+lmstudio puerto 1234: no responde  [con clave: False; WebException: No es posible conectar con el servidor remoto]
+vllm puerto 8000: no responde  [con clave: False; WebException: No es posible conectar con el servidor remoto]

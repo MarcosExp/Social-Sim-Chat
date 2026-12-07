@@ -45,10 +45,10 @@ La primera pantalla la rellena una persona adulta, no el menor.
 - El chat **nunca enseña la puntuación** al menor.
 - Al terminar aparece «Hemos terminado por hoy». Un adulto puede empezar otra conversación con el botón.
 
-**Ajustes de lectura** (arriba a la derecha, se recuerdan en ese navegador):
+**Ajustes de lectura** (en la cabecera, se recuerdan en ese navegador):
 
 - **A− / A+:** tres tamaños de letra.
-- **Alto contraste:** se activa solo si el sistema operativo lo pide.
+- **Alto contraste:** botón que lo activa y lo desactiva. Si el sistema operativo pide más contraste y aún no se ha elegido nada, empieza activado.
 - **Saltar al contenido:** enlace para teclado y lectores de pantalla (aparece con la tecla Tab).
 
 ## 5. Si algo falla en el chat
@@ -82,6 +82,7 @@ Seis pestañas:
 
 - Las etiquetas predichas (progreso, estancamiento, regresión) del corpus sintético salen de validación cruzada. Sobre **sesiones reales** hay una predicción **orientativa**: aparece en la pestaña «Alumno» cuando el alumno tiene 4 sesiones reales en una misma competencia (las 3 primeras no se predicen). El modelo se entrenó solo con datos sintéticos, no usa %DET y las escalas reales pueden no coincidir: **no está validada con menores reales** y no sustituye el criterio del terapeuta. «fuera de rango» marca las métricas que el modelo no había visto.
 - La **alerta** salta con 3 sesiones seguidas predichas como no-progreso. El aviso amarillo solo aparece mientras la **última sesión** sigue cumpliéndolo; si el alumno ya ha vuelto a progreso, el panel lo dice con un aviso informativo e indica en qué sesión fue la última alerta. Las primeras sesiones de cada alumno salen como «datos insuficientes».
+- **Si el menor falla todas las figuras de una sesión, esa sesión se queda sin aMLU** (no hay ninguna respuesta válida que medir) y **no se predice**; tampoco las tres siguientes de esa competencia, porque comparten ventana. El panel lo indica como «sin predicción» con su motivo. Es justo el caso que más interesa vigilar: **no esperes la alerta, mira PEPE y las puntuaciones de la sesión**.
 - En «Sesiones reales», **aMLU, PEPE e IRC son provisionales** (dependen de un evaluador aún sin validar con conversaciones reales) y **%DET es un proxy** pendiente de un experto.
 - Cada sesión muestra el número de figuras (`n_figuras`): con 3–4 figuras, PEPE y %DET dan saltos de 25–33 puntos. Una sola sesión es ruidosa.
 - Con menos de 20 sesiones reales la comparación con el corpus es orientativa.

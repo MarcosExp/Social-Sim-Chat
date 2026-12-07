@@ -1,0 +1,2 @@
+﻿index, name, memory.used [MiB], memory.total [MiB]
+0, NVIDIA GeForce RTX 5060 Ti, 1302 MiB, 16311 MiB

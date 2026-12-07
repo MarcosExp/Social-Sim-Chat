@@ -1,0 +1,21 @@
+﻿RESUMEN pruebas GPU sobre nf3 integrado
+
+Fecha: 2026-10-25 22:14
+Ollama: ollama version is 0.40.11
+Modelo: qwen3:14b                  8d6c98e1c8db    9.3 GB    7 weeks ago    
+GPU: NVIDIA GeForce RTX 5060 Ti, 617.42
+Docker: Docker Desktop: Docker Desktop 4.75.0 (227598) / motor 29.5.2
+Rama: integracion/pr-1-a-6   Commit: 224791e Merge remote-tracking branch 'origin/chore/requirements-nf2' into orden
+Duración total: 40 min
+Stack social-sim-chat (Soultech) estaba en marcha y se ha vuelto a arrancar: True
+
+Pasos (código de salida 0 = bien):
+  Clonar nf3 y pasar a la rama de integración                código   0      3 s  01-git.txt
+  Levantar el stack (setup-local.ps1 -SinModelo)             código   0    123 s  02-setup.txt
+  Humo de la conversación real (ollama)                      código   0     20 s  03-humo.txt
+  Batería 4 x3 con qwen3:14b                                 código   0    922 s  04-bateria4.txt
+  Batería 3 x3 con qwen3:14b                                 código   0    972 s  05-bateria3.txt
+  Recrear backend con LLM_PROVIDER=openai                    código   0      2 s  06a-recrear-openai.txt
+  Humo de la conversación real (openai)                      código   0     24 s  06-humo-openai.txt
+  Recrear backend con LLM_PROVIDER=ollama (restaurado)       código   0      1 s  06b-recrear-ollama.txt
+  comprobar-stack.ps1                                        código   0      7 s  07-comprobar-stack.txt
