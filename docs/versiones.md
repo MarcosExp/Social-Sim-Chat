@@ -184,3 +184,19 @@ ollama list | Select-String "qwen3:14b"                             # ID del mod
 nvidia-smi --query-gpu=name,driver_version --format=csv,noheader    # controlador NVIDIA
 docker version --format "Docker Desktop: {{.Server.Platform.Name}} · motor {{.Server.Version}}"
 ```
+
+## 10. Etiquetas del repositorio de entrega
+
+Registro de lo que contiene cada etiqueta (pedido por el docente el 07/12/2026). **Una vez entregado el PDF (10/12/2026), la etiqueta de la entrega queda fijada** y no se modifica sin autorización del docente.
+
+| Etiqueta | Commit | Fecha | Contenido |
+|---|---|---|---|
+| `v1.0.0` | `3b6997a` (PR n.º 9) | creada el 02/12/2026 | Entrega de NF4: clave del terapeuta sin valor por defecto, precalentamiento del modelo, errores en un solo formato y validaciones, chat accesible, predicción sobre sesiones reales con un modelo de servicio sin %DET, diseños históricos en `docs/historico/` y guías de usuario y técnica. 335 pruebas pasan |
+| `v1.0.1` | el de la página de la etiqueta | por crear antes del 10/12/2026 | `v1.0.0` más lo de la lista siguiente; si no llega a crearse, la entrega es `v1.0.0` |
+
+**Qué añade `v1.0.1` sobre `v1.0.0`** (no cambia migraciones, dependencias, imágenes ni lógica):
+
+- **Documentación:** `README.md`, `CONTRIBUIR.md`, `src/generador/ORIGEN.md` y `docs/guia-usuario.md` corregidos (el alto contraste es un botón, dónde están los ajustes y el aviso de que una sesión con todas las figuras falladas se queda sin predicción); y este documento, que recoge Ollama 0.40.18 (remedición del 02/12/2026) y 0.40.21 (instalada el 06/12/2026, sin medir) y este registro.
+- **Dos textos en ficheros `.py`, sin cambiar la lógica:** el aviso de métricas provisionales de la pestaña «Sesiones reales» (`src/dashboard/app.py`) y la descripción de la API (`src/app/main.py`).
+- **Datos y scripts de medición en `docs/validacion/`** (no forman parte de la aplicación): `remedicion_2026-12-02/` (1.248 valoraciones del evaluador, script y resumen), `pruebas_gpu_2026-10/` (salidas y scripts de las pruebas con GPU de octubre) y `escala_2026-12-06/` (`medir_escala.py` y su resultado: coste de generar, calcular features y validar el clasificador con 1×, 5× y 10× el corpus).
+- **Pruebas:** la suite se repite sobre la etiqueta antes de entregar; sobre `v1.0.0` pasan 335.
